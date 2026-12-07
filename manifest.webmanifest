@@ -1,0 +1,13 @@
+{
+  "name": "台股 IPO 抽籤追蹤器",
+  "short_name": "IPO追蹤",
+  "lang": "zh-TW",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f6fb",
+  "theme_color": "#12345a",
+  "icons": [
+    {"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}
