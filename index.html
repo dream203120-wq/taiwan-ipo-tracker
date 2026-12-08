@@ -22,7 +22,7 @@ main{max-width:1240px;margin:22px auto;padding:0 16px}.stats{display:grid;grid-t
 <div class="stat"><small>公開申購標的</small><strong id="n">—</strong></div><div class="stat"><small>已取得行情</small><strong id="q">—</strong></div><div class="stat"><small>最大參考價差</small><strong id="best">—</strong></div><div class="stat"><small>資料更新時間</small><strong id="updated" style="font-size:15px">—</strong></div>
 </div>
 <section class="panel" style="margin-top:14px"><b>股票抽籤清單</b>
-<div class="toolbar"><input id="search" placeholder="搜尋股票代號或名稱"><select id="market"><option value="">全部市場</option><option>初上市</option><option>初上櫃</option><option>第一上市</option><option>第一上櫃</option></select><select id="sort"><option value="draw">抽籤日（近到遠）</option><option value="spread">價差（高到低）</option><option value="premium">溢價率（高到低）</option></select></div>
+<div class="toolbar"><input id="search" placeholder="搜尋股票代號或名稱"><select id="market"><option value="">全部市場</option><option>初上市</option><option>初上櫃</option><option>第一上市</option><option>第一上櫃</option></select><select id="sort"><option value="draw">即將抽籤優先</option><option value="spread">價差（高到低）</option><option value="premium">溢價率（高到低）</option></select></div>
 <div class="table-wrap"><table><thead><tr><th>抽籤日</th><th>股票</th><th>市場別</th><th>申購期間</th><th>承銷價</th><th>市價</th><th>價差</th><th>溢價差</th><th>撥券日</th><th>主辦券商</th></tr></thead><tbody id="rows"></tbody></table></div></section>
 <h2 style="font-size:18px;margin:22px 0 10px">個股詳細資料與分析</h2><div class="muted" style="font-size:12px">點開各檔股票可查看基本資料、歷年股利、EPS 與籌碼分布。尚未取得的資料會明確標示，不以推測值填補。</div><div class="cards" id="cards"></div>
 <div class="note"><b>資料與風險說明：</b>價差＝市價－承銷價；溢價差（溢價率）＝價差÷承銷價。行情可能延遲或暫無報價，空白不代表價格為零。未扣除申購手續費、交易稅及券商費用，也不代表實際獲利。<br>歷年股利合計＝現金股利＋股票股利（以每股元數呈現）；EPS 以每股盈餘呈現。資料僅顯示來源已提供的年度。<br><a href="https://www.twse.com.tw/zh/announcement/public.html" target="_blank" rel="noopener">證交所公開申購公告</a>｜<a href="https://mops.twse.com.tw/IPO/imformationhub.html" target="_blank" rel="noopener">IPO 資訊揭露專區</a></div>
@@ -47,7 +47,14 @@ function infoField(label,value){return '<div class="field"><small>'+label+'</sma
 function render(){
  const s=document.getElementById("search").value.trim().toLowerCase(),m=document.getElementById("market").value,sort=document.getElementById("sort").value;
  const a=all.filter(x=>(!s||(String(x.code)+x.name).toLowerCase().includes(s))&&(!m||x.market===m));
- a.sort((x,y)=>sort==="spread"?(y.spread??-Infinity)-(x.spread??-Infinity):sort==="premium"?(y.premium??-Infinity)-(x.premium??-Infinity):(x.draw_date||"").localeCompare(y.draw_date||""));
+ const today=new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Taipei",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
+ a.sort((x,y)=>{
+  if(sort==="spread")return (y.spread??-Infinity)-(x.spread??-Infinity);
+  if(sort==="premium")return (y.premium??-Infinity)-(x.premium??-Infinity);
+  const dx=x.draw_date||"",dy=y.draw_date||"",xp=dx>=today,yp=dy>=today;
+  if(xp!==yp)return xp?-1:1;
+  return xp?dx.localeCompare(dy):dy.localeCompare(dx);
+ });
  document.getElementById("rows").innerHTML=a.map(x=>'<tr><td>'+val(x.draw_date)+'</td><td><b>'+val(x.name)+'</b><br>'+val(x.code)+'</td><td><span class="pill">'+val(x.market)+'</span></td><td>'+val(x.subscribe_start)+'～'+val(x.subscribe_end)+'</td><td>'+money(x.offer_price)+'</td><td>'+money(x.market_price)+'</td><td class="'+(x.spread<0?"neg":"pos")+'">'+money(x.spread)+'</td><td>'+pct(x.premium)+'</td><td>'+val(x.listing_date)+'</td><td>'+val(x.underwriter)+'</td></tr>').join("")||'<tr><td colspan="10">目前沒有資料或沒有符合條件的項目</td></tr>';
  document.getElementById("cards").innerHTML=a.map((x,i)=>{
  const own=x.ownership||{};
