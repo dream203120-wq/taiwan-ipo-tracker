@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 05:17:38 UTC+08:00",
+  "updated_at": "2026-12-08 09:44:12 UTC+08:00",
   "source": "TWSE 公開申購公告＋公開行情介面（需以執行結果驗證）",
   "items": [
     {
@@ -149,10 +149,10 @@
       "offer_price": 46.0,
       "listing_date": "2026-12-07",
       "underwriter": "凱基",
-      "market_price": 45.25,
-      "quote_time": "13:30:00",
-      "spread": -0.75,
-      "premium": -1.63,
+      "market_price": null,
+      "quote_time": null,
+      "spread": null,
+      "premium": null,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
     {
@@ -167,7 +167,7 @@
       "listing_date": "2026-12-03",
       "underwriter": "兆豐",
       "market_price": 32.8,
-      "quote_time": "13:30:00",
+      "quote_time": "09:37:35",
       "spread": -1.2,
       "premium": -3.53,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -184,7 +184,7 @@
       "listing_date": "2026-12-01",
       "underwriter": "凱基",
       "market_price": 45.85,
-      "quote_time": "13:30:00",
+      "quote_time": "09:36:52",
       "spread": -1.34,
       "premium": -2.84,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -201,7 +201,7 @@
       "listing_date": "2026-11-26",
       "underwriter": "大",
       "market_price": 158.0,
-      "quote_time": "13:30:00",
+      "quote_time": "09:36:31",
       "spread": -43.11,
       "premium": -21.44,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -218,7 +218,7 @@
       "listing_date": "2026-11-25",
       "underwriter": "宏遠",
       "market_price": 127.0,
-      "quote_time": "13:30:00",
+      "quote_time": "09:35:59",
       "spread": 47.0,
       "premium": 58.75,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -235,7 +235,7 @@
       "listing_date": "2026-11-25",
       "underwriter": "台新",
       "market_price": 98.1,
-      "quote_time": "13:30:00",
+      "quote_time": "09:35:58",
       "spread": 18.1,
       "premium": 22.62,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -286,7 +286,7 @@
       "listing_date": "2026-11-19",
       "underwriter": "富邦",
       "market_price": 38.95,
-      "quote_time": "13:30:00",
+      "quote_time": "09:37:51",
       "spread": 3.8,
       "premium": 10.81,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -303,7 +303,7 @@
       "listing_date": "2026-11-19",
       "underwriter": "富邦",
       "market_price": 81.9,
-      "quote_time": "13:30:00",
+      "quote_time": "09:37:57",
       "spread": -16.1,
       "premium": -16.43,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -320,7 +320,7 @@
       "listing_date": "2026-11-16",
       "underwriter": "永豐金",
       "market_price": 200.0,
-      "quote_time": "13:30:00",
+      "quote_time": "09:36:25",
       "spread": -49.65,
       "premium": -19.89,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -337,7 +337,7 @@
       "listing_date": "2026-11-11",
       "underwriter": "永豐金",
       "market_price": 11.1,
-      "quote_time": "13:30:00",
+      "quote_time": "09:38:03",
       "spread": -1.7,
       "premium": -13.28,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -354,7 +354,7 @@
       "listing_date": "2026-11-09",
       "underwriter": "福邦",
       "market_price": 10.45,
-      "quote_time": "13:30:00",
+      "quote_time": "09:37:57",
       "spread": -1.3,
       "premium": -11.06,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -371,7 +371,7 @@
       "listing_date": "2026-11-06",
       "underwriter": "福邦",
       "market_price": 273.0,
-      "quote_time": "13:30:00",
+      "quote_time": "09:37:58",
       "spread": -115.0,
       "premium": -29.64,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -388,7 +388,7 @@
       "listing_date": "2026-10-30",
       "underwriter": "宏遠",
       "market_price": 17.1,
-      "quote_time": "13:30:00",
+      "quote_time": "09:31:45",
       "spread": -5.71,
       "premium": -25.03,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -404,10 +404,10 @@
       "offer_price": 44.06,
       "listing_date": "2026-10-30",
       "underwriter": "福邦",
-      "market_price": 42.55,
-      "quote_time": "13:30:00",
-      "spread": -1.51,
-      "premium": -3.43,
+      "market_price": 42.85,
+      "quote_time": "09:29:56",
+      "spread": -1.21,
+      "premium": -2.75,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
     {
@@ -422,7 +422,7 @@
       "listing_date": "2026-11-03",
       "underwriter": "富邦",
       "market_price": 235.0,
-      "quote_time": "13:30:00",
+      "quote_time": "09:38:03",
       "spread": 40.0,
       "premium": 20.51,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -439,7 +439,7 @@
       "listing_date": "2026-10-27",
       "underwriter": "大",
       "market_price": 103.0,
-      "quote_time": "13:30:00",
+      "quote_time": "09:37:36",
       "spread": -35.0,
       "premium": -25.36,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -456,7 +456,7 @@
       "listing_date": "2026-10-23",
       "underwriter": "兆豐",
       "market_price": 62.0,
-      "quote_time": "13:30:00",
+      "quote_time": "09:37:22",
       "spread": 2.0,
       "premium": 3.33,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -472,10 +472,10 @@
       "offer_price": 68.0,
       "listing_date": "2026-10-23",
       "underwriter": "國票",
-      "market_price": 91.5,
-      "quote_time": "13:30:00",
-      "spread": 23.5,
-      "premium": 34.56,
+      "market_price": 82.4,
+      "quote_time": "09:37:59",
+      "spread": 14.4,
+      "premium": 21.18,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
     {
@@ -490,7 +490,7 @@
       "listing_date": "2026-10-22",
       "underwriter": "凱基",
       "market_price": 57.2,
-      "quote_time": "13:30:00",
+      "quote_time": "09:36:33",
       "spread": -8.8,
       "premium": -13.33,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -507,7 +507,7 @@
       "listing_date": "2026-10-22",
       "underwriter": "凱基",
       "market_price": 17.9,
-      "quote_time": "13:30:00",
+      "quote_time": "09:37:32",
       "spread": -2.1,
       "premium": -10.5,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -524,7 +524,7 @@
       "listing_date": "2026-10-20",
       "underwriter": "大",
       "market_price": 209.5,
-      "quote_time": "13:30:00",
+      "quote_time": "09:37:43",
       "spread": 103.9,
       "premium": 98.39,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -541,7 +541,7 @@
       "listing_date": "2026-10-19",
       "underwriter": "群益金鼎",
       "market_price": 269.0,
-      "quote_time": "13:30:00",
+      "quote_time": "09:38:00",
       "spread": -21.0,
       "premium": -7.24,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -557,10 +557,10 @@
       "offer_price": 55.0,
       "listing_date": "2026-10-15",
       "underwriter": "永豐金",
-      "market_price": 39.5,
-      "quote_time": "13:30:00",
-      "spread": -15.5,
-      "premium": -28.18,
+      "market_price": 38.85,
+      "quote_time": "09:37:25",
+      "spread": -16.15,
+      "premium": -29.36,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
     {
@@ -575,7 +575,7 @@
       "listing_date": "2026-10-15",
       "underwriter": "台新",
       "market_price": 356.0,
-      "quote_time": "13:30:00",
+      "quote_time": "09:38:01",
       "spread": -144.0,
       "premium": -28.8,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -592,7 +592,7 @@
       "listing_date": "2026-10-14",
       "underwriter": "富邦",
       "market_price": 52.7,
-      "quote_time": "13:30:00",
+      "quote_time": "09:38:02",
       "spread": -5.3,
       "premium": -9.14,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -609,7 +609,7 @@
       "listing_date": "2026-10-13",
       "underwriter": "兆豐",
       "market_price": 27.3,
-      "quote_time": "13:30:00",
+      "quote_time": "09:34:15",
       "spread": 1.8,
       "premium": 7.06,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -626,7 +626,7 @@
       "listing_date": "2026-10-12",
       "underwriter": "凱基",
       "market_price": 41.95,
-      "quote_time": "13:30:00",
+      "quote_time": "09:38:01",
       "spread": -8.05,
       "premium": -16.1,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -642,10 +642,10 @@
       "offer_price": 24.0,
       "listing_date": "2026-10-06",
       "underwriter": "永豐金",
-      "market_price": 22.35,
-      "quote_time": "13:30:00",
-      "spread": -1.65,
-      "premium": -6.87,
+      "market_price": 22.0,
+      "quote_time": "09:20:28",
+      "spread": -2.0,
+      "premium": -8.33,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
     {
@@ -660,7 +660,7 @@
       "listing_date": "2026-10-01",
       "underwriter": "中國信託",
       "market_price": 168.0,
-      "quote_time": "13:30:00",
+      "quote_time": "09:38:01",
       "spread": 30.0,
       "premium": 21.74,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -677,7 +677,7 @@
       "listing_date": "2026-09-30",
       "underwriter": "凱基",
       "market_price": 123.0,
-      "quote_time": "13:30:00",
+      "quote_time": "09:38:00",
       "spread": 18.0,
       "premium": 17.14,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -694,7 +694,7 @@
       "listing_date": "2026-09-24",
       "underwriter": "第一金",
       "market_price": 125.0,
-      "quote_time": "13:30:00",
+      "quote_time": "09:38:05",
       "spread": 15.0,
       "premium": 13.64,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -711,7 +711,7 @@
       "listing_date": "2026-09-22",
       "underwriter": "永豐金",
       "market_price": 1720.0,
-      "quote_time": "13:30:00",
+      "quote_time": "09:38:03",
       "spread": -530.0,
       "premium": -23.56,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -728,7 +728,7 @@
       "listing_date": "2026-09-22",
       "underwriter": "第一金",
       "market_price": 105.0,
-      "quote_time": "13:30:00",
+      "quote_time": "09:37:32",
       "spread": 87.35,
       "premium": 494.9,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -762,7 +762,7 @@
       "listing_date": "2026-09-22",
       "underwriter": "凱基",
       "market_price": 87.2,
-      "quote_time": "13:30:00",
+      "quote_time": "09:38:00",
       "spread": 5.2,
       "premium": 6.34,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -778,10 +778,10 @@
       "offer_price": 250.0,
       "listing_date": "2026-09-22",
       "underwriter": "凱基",
-      "market_price": 200.0,
-      "quote_time": "13:30:00",
-      "spread": -50.0,
-      "premium": -20.0,
+      "market_price": 180.0,
+      "quote_time": "09:37:13",
+      "spread": -70.0,
+      "premium": -28.0,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
     {
@@ -796,7 +796,7 @@
       "listing_date": "2026-09-21",
       "underwriter": "富邦",
       "market_price": 257.0,
-      "quote_time": "13:30:00",
+      "quote_time": "09:37:45",
       "spread": 92.0,
       "premium": 55.76,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -813,7 +813,7 @@
       "listing_date": "2026-09-18",
       "underwriter": "合庫",
       "market_price": 29.25,
-      "quote_time": "13:30:00",
+      "quote_time": "09:37:41",
       "spread": 0.75,
       "premium": 2.63,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -830,7 +830,7 @@
       "listing_date": "2026-09-18",
       "underwriter": "第一金",
       "market_price": 23.65,
-      "quote_time": "13:30:00",
+      "quote_time": "09:38:06",
       "spread": -5.15,
       "premium": -17.88,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -846,10 +846,10 @@
       "offer_price": 18.0,
       "listing_date": "2026-09-16",
       "underwriter": "統一",
-      "market_price": 15.5,
-      "quote_time": "13:30:00",
-      "spread": -2.5,
-      "premium": -13.89,
+      "market_price": 15.65,
+      "quote_time": "09:25:14",
+      "spread": -2.35,
+      "premium": -13.06,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
     {
@@ -864,7 +864,7 @@
       "listing_date": "2026-09-17",
       "underwriter": "凱基",
       "market_price": 92.7,
-      "quote_time": "13:30:00",
+      "quote_time": "09:38:04",
       "spread": -76.3,
       "premium": -45.15,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -881,7 +881,7 @@
       "listing_date": "2026-09-16",
       "underwriter": "統一",
       "market_price": 10.8,
-      "quote_time": "13:30:00",
+      "quote_time": "09:37:50",
       "spread": -3.2,
       "premium": -22.86,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -898,7 +898,7 @@
       "listing_date": "2026-09-16",
       "underwriter": "中國信託",
       "market_price": 275.0,
-      "quote_time": "13:30:00",
+      "quote_time": "09:37:43",
       "spread": -35.0,
       "premium": -11.29,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -915,7 +915,7 @@
       "listing_date": "2026-09-16",
       "underwriter": "永豐金",
       "market_price": 54.8,
-      "quote_time": "13:30:00",
+      "quote_time": "09:37:32",
       "spread": -28.2,
       "premium": -33.98,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -932,7 +932,7 @@
       "listing_date": "2026-09-15",
       "underwriter": "國泰",
       "market_price": 22.5,
-      "quote_time": "13:30:00",
+      "quote_time": "09:38:24",
       "spread": 2.5,
       "premium": 12.5,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -948,10 +948,10 @@
       "offer_price": 48.88,
       "listing_date": "2026-09-10",
       "underwriter": "群益金鼎",
-      "market_price": 38.35,
-      "quote_time": "13:30:00",
-      "spread": -10.53,
-      "premium": -21.54,
+      "market_price": null,
+      "quote_time": null,
+      "spread": null,
+      "premium": null,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
     {
@@ -965,10 +965,10 @@
       "offer_price": 55.0,
       "listing_date": "2026-09-10",
       "underwriter": "台新",
-      "market_price": 60.3,
-      "quote_time": "13:30:00",
-      "spread": 5.3,
-      "premium": 9.64,
+      "market_price": null,
+      "quote_time": null,
+      "spread": null,
+      "premium": null,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
     {
@@ -982,10 +982,10 @@
       "offer_price": 11.0,
       "listing_date": "2026-09-07",
       "underwriter": "台中銀",
-      "market_price": 13.75,
-      "quote_time": "13:30:00",
-      "spread": 2.75,
-      "premium": 25.0,
+      "market_price": null,
+      "quote_time": null,
+      "spread": null,
+      "premium": null,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
     {
@@ -999,10 +999,10 @@
       "offer_price": 73.5,
       "listing_date": "2026-09-07",
       "underwriter": "中國信託",
-      "market_price": 81.7,
-      "quote_time": "13:30:00",
-      "spread": 8.2,
-      "premium": 11.16,
+      "market_price": null,
+      "quote_time": null,
+      "spread": null,
+      "premium": null,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
     {
@@ -1017,7 +1017,7 @@
       "listing_date": "2026-08-28",
       "underwriter": "福邦",
       "market_price": 64.1,
-      "quote_time": "13:30:00",
+      "quote_time": "09:38:03",
       "spread": -12.9,
       "premium": -16.75,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -1033,10 +1033,10 @@
       "offer_price": 85.8,
       "listing_date": "2026-08-21",
       "underwriter": "兆豐",
-      "market_price": 77.9,
-      "quote_time": "13:30:00",
-      "spread": -7.9,
-      "premium": -9.21,
+      "market_price": null,
+      "quote_time": null,
+      "spread": null,
+      "premium": null,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
     {
@@ -1051,7 +1051,7 @@
       "listing_date": "2026-08-21",
       "underwriter": "國泰",
       "market_price": 27.45,
-      "quote_time": "13:30:00",
+      "quote_time": "09:39:00",
       "spread": -6.55,
       "premium": -19.26,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -1068,7 +1068,7 @@
       "listing_date": "2026-08-18",
       "underwriter": "台新",
       "market_price": 39.7,
-      "quote_time": "13:30:00",
+      "quote_time": "09:39:46",
       "spread": -5.3,
       "premium": -11.78,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -1085,7 +1085,7 @@
       "listing_date": "2026-08-18",
       "underwriter": "台新",
       "market_price": 70.5,
-      "quote_time": "13:30:00",
+      "quote_time": "09:39:58",
       "spread": -17.5,
       "premium": -19.89,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -1102,7 +1102,7 @@
       "listing_date": "2026-08-11",
       "underwriter": "台新",
       "market_price": 37.9,
-      "quote_time": "13:30:00",
+      "quote_time": "09:33:35",
       "spread": -4.1,
       "premium": -9.76,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -1118,10 +1118,10 @@
       "offer_price": 26.66,
       "listing_date": "2026-08-10",
       "underwriter": "群益金鼎",
-      "market_price": 18.6,
-      "quote_time": "13:30:00",
-      "spread": -8.06,
-      "premium": -30.23,
+      "market_price": null,
+      "quote_time": null,
+      "spread": null,
+      "premium": null,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
     {
@@ -1136,7 +1136,7 @@
       "listing_date": "2026-08-12",
       "underwriter": "台新",
       "market_price": 60.2,
-      "quote_time": "13:30:00",
+      "quote_time": "09:40:02",
       "spread": -0.8,
       "premium": -1.31,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -1153,7 +1153,7 @@
       "listing_date": "2026-08-06",
       "underwriter": "兆豐",
       "market_price": 621.0,
-      "quote_time": "13:30:00",
+      "quote_time": "09:39:59",
       "spread": -124.0,
       "premium": -16.64,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -1170,7 +1170,7 @@
       "listing_date": "2026-08-05",
       "underwriter": "富邦",
       "market_price": 22.3,
-      "quote_time": "13:30:00",
+      "quote_time": "09:31:39",
       "spread": -7.7,
       "premium": -25.67,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -1187,7 +1187,7 @@
       "listing_date": "2026-08-03",
       "underwriter": "凱基",
       "market_price": 76.8,
-      "quote_time": "13:30:00",
+      "quote_time": "09:39:55",
       "spread": 10.8,
       "premium": 16.36,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -1204,7 +1204,7 @@
       "listing_date": "2026-08-03",
       "underwriter": "大",
       "market_price": 43.95,
-      "quote_time": "13:30:00",
+      "quote_time": "09:39:57",
       "spread": -16.05,
       "premium": -26.75,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -1221,7 +1221,7 @@
       "listing_date": "2026-07-28",
       "underwriter": "富邦",
       "market_price": 126.0,
-      "quote_time": "13:30:00",
+      "quote_time": "09:39:54",
       "spread": -54.53,
       "premium": -30.21,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -1237,10 +1237,10 @@
       "offer_price": 205.0,
       "listing_date": "2026-07-27",
       "underwriter": "凱基",
-      "market_price": 217.0,
-      "quote_time": "13:30:00",
-      "spread": 12.0,
-      "premium": 5.85,
+      "market_price": 219.0,
+      "quote_time": "09:40:03",
+      "spread": 14.0,
+      "premium": 6.83,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
     {
@@ -1255,7 +1255,7 @@
       "listing_date": "2026-07-23",
       "underwriter": "永豐金",
       "market_price": 52.1,
-      "quote_time": "13:30:00",
+      "quote_time": "09:40:08",
       "spread": -13.9,
       "premium": -21.06,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -1272,7 +1272,7 @@
       "listing_date": "2026-07-27",
       "underwriter": "台新",
       "market_price": 50.6,
-      "quote_time": "13:30:00",
+      "quote_time": "09:39:57",
       "spread": 0.6,
       "premium": 1.2,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -1289,7 +1289,7 @@
       "listing_date": "2026-07-24",
       "underwriter": "大",
       "market_price": 11.8,
-      "quote_time": "13:30:00",
+      "quote_time": "09:39:30",
       "spread": -5.0,
       "premium": -29.76,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -1306,7 +1306,7 @@
       "listing_date": "2026-07-23",
       "underwriter": "統一",
       "market_price": 37.0,
-      "quote_time": "13:30:00",
+      "quote_time": "09:40:12",
       "spread": -9.7,
       "premium": -20.77,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -1323,7 +1323,7 @@
       "listing_date": "2026-07-23",
       "underwriter": "華南永昌",
       "market_price": 23.7,
-      "quote_time": "13:30:00",
+      "quote_time": "09:40:34",
       "spread": -2.8,
       "premium": -10.57,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -1340,7 +1340,7 @@
       "listing_date": "2026-07-21",
       "underwriter": "大",
       "market_price": 50.3,
-      "quote_time": "13:30:00",
+      "quote_time": "09:40:08",
       "spread": -20.7,
       "premium": -29.15,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -1357,7 +1357,7 @@
       "listing_date": "2026-07-20",
       "underwriter": "群益金鼎",
       "market_price": 16.6,
-      "quote_time": "13:30:00",
+      "quote_time": "09:38:30",
       "spread": -0.6,
       "premium": -3.49,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -1374,7 +1374,7 @@
       "listing_date": "2026-07-16",
       "underwriter": "永豐金",
       "market_price": 25.4,
-      "quote_time": "13:30:00",
+      "quote_time": "09:18:19",
       "spread": -3.07,
       "premium": -10.78,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -1391,7 +1391,7 @@
       "listing_date": "2026-07-16",
       "underwriter": "統一",
       "market_price": 41.8,
-      "quote_time": "13:30:00",
+      "quote_time": "09:39:32",
       "spread": -11.2,
       "premium": -21.13,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -1407,10 +1407,10 @@
       "offer_price": 50.0,
       "listing_date": "2026-07-15",
       "underwriter": "第一金",
-      "market_price": 46.0,
-      "quote_time": "13:30:00",
-      "spread": -4.0,
-      "premium": -8.0,
+      "market_price": 45.0,
+      "quote_time": "09:31:44",
+      "spread": -5.0,
+      "premium": -10.0,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
     {
@@ -1425,7 +1425,7 @@
       "listing_date": "2026-07-16",
       "underwriter": "台新",
       "market_price": 8.88,
-      "quote_time": "13:30:00",
+      "quote_time": "09:40:01",
       "spread": -2.12,
       "premium": -19.27,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -1442,7 +1442,7 @@
       "listing_date": "2026-07-14",
       "underwriter": "福邦",
       "market_price": 19.25,
-      "quote_time": "13:30:00",
+      "quote_time": "09:37:46",
       "spread": -1.75,
       "premium": -8.33,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -1459,7 +1459,7 @@
       "listing_date": "2026-07-14",
       "underwriter": "台新",
       "market_price": 10.05,
-      "quote_time": "13:30:00",
+      "quote_time": "09:39:50",
       "spread": -3.95,
       "premium": -28.21,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -1492,10 +1492,10 @@
       "offer_price": 43.91,
       "listing_date": "2026-06-26",
       "underwriter": "台新",
-      "market_price": 33.9,
-      "quote_time": "13:30:00",
-      "spread": -10.01,
-      "premium": -22.8,
+      "market_price": 32.5,
+      "quote_time": "09:38:05",
+      "spread": -11.41,
+      "premium": -25.98,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
     {
@@ -1510,7 +1510,7 @@
       "listing_date": "2026-06-26",
       "underwriter": "福邦",
       "market_price": 39.3,
-      "quote_time": "13:30:00",
+      "quote_time": "09:40:05",
       "spread": -10.7,
       "premium": -21.4,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -1527,7 +1527,7 @@
       "listing_date": "2026-06-17",
       "underwriter": "台新",
       "market_price": 24.4,
-      "quote_time": "13:30:00",
+      "quote_time": "09:36:55",
       "spread": 5.52,
       "premium": 29.24,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -1544,7 +1544,7 @@
       "listing_date": "2026-06-18",
       "underwriter": "國泰",
       "market_price": 18.8,
-      "quote_time": "13:30:00",
+      "quote_time": "09:40:00",
       "spread": -1.2,
       "premium": -6.0,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -1560,10 +1560,10 @@
       "offer_price": 36.0,
       "listing_date": "2026-06-15",
       "underwriter": "福邦",
-      "market_price": 41.2,
-      "quote_time": "13:30:00",
-      "spread": 5.2,
-      "premium": 14.44,
+      "market_price": 40.8,
+      "quote_time": "09:18:04",
+      "spread": 4.8,
+      "premium": 13.33,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
     {
@@ -1578,7 +1578,7 @@
       "listing_date": "2026-06-10",
       "underwriter": "福邦",
       "market_price": 106.5,
-      "quote_time": "13:30:00",
+      "quote_time": "09:40:03",
       "spread": -1.5,
       "premium": -1.39,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -1595,7 +1595,7 @@
       "listing_date": "2026-06-10",
       "underwriter": "富邦",
       "market_price": 62.9,
-      "quote_time": "13:30:00",
+      "quote_time": "09:39:56",
       "spread": 35.1,
       "premium": 126.26,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -1612,7 +1612,7 @@
       "listing_date": "2026-06-05",
       "underwriter": "大",
       "market_price": 102.0,
-      "quote_time": "13:30:00",
+      "quote_time": "09:39:53",
       "spread": -3.4,
       "premium": -3.23,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -1629,7 +1629,7 @@
       "listing_date": "2026-06-04",
       "underwriter": "中國信託",
       "market_price": 90.0,
-      "quote_time": "13:30:00",
+      "quote_time": "09:40:02",
       "spread": -2.0,
       "premium": -2.17,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -1646,7 +1646,7 @@
       "listing_date": "2026-05-27",
       "underwriter": "大",
       "market_price": 32.4,
-      "quote_time": "13:30:00",
+      "quote_time": "09:39:12",
       "spread": -18.1,
       "premium": -35.84,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -1663,7 +1663,7 @@
       "listing_date": "2026-05-25",
       "underwriter": "福邦",
       "market_price": 229.0,
-      "quote_time": "13:30:00",
+      "quote_time": "09:32:35",
       "spread": 144.0,
       "premium": 169.41,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -1680,7 +1680,7 @@
       "listing_date": "2026-05-25",
       "underwriter": "臺銀證券",
       "market_price": 46.85,
-      "quote_time": "13:30:00",
+      "quote_time": "09:39:58",
       "spread": 14.12,
       "premium": 43.14,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -1697,7 +1697,7 @@
       "listing_date": "2026-05-22",
       "underwriter": "凱基",
       "market_price": 112.5,
-      "quote_time": "13:30:00",
+      "quote_time": "09:40:02",
       "spread": 54.5,
       "premium": 93.97,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -1713,10 +1713,10 @@
       "offer_price": 70.0,
       "listing_date": "2026-05-18",
       "underwriter": "凱基",
-      "market_price": 50.9,
-      "quote_time": "13:30:00",
-      "spread": -19.1,
-      "premium": -27.29,
+      "market_price": null,
+      "quote_time": null,
+      "spread": null,
+      "premium": null,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
     {
@@ -1730,10 +1730,10 @@
       "offer_price": 22.06,
       "listing_date": "2026-05-11",
       "underwriter": "台中銀",
-      "market_price": 11.95,
-      "quote_time": "13:30:00",
-      "spread": -10.11,
-      "premium": -45.83,
+      "market_price": 11.5,
+      "quote_time": "09:39:32",
+      "spread": -10.56,
+      "premium": -47.87,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
     {
@@ -1747,10 +1747,10 @@
       "offer_price": 108.0,
       "listing_date": "2026-05-11",
       "underwriter": "永豐金",
-      "market_price": 86.7,
-      "quote_time": "13:30:00",
-      "spread": -21.3,
-      "premium": -19.72,
+      "market_price": 86.5,
+      "quote_time": "09:40:55",
+      "spread": -21.5,
+      "premium": -19.91,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
     {
@@ -1765,7 +1765,7 @@
       "listing_date": "2026-05-08",
       "underwriter": "台新",
       "market_price": 77.2,
-      "quote_time": "13:30:00",
+      "quote_time": "09:39:18",
       "spread": 24.2,
       "premium": 45.66,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -1781,10 +1781,10 @@
       "offer_price": 258.0,
       "listing_date": "2026-05-07",
       "underwriter": "大",
-      "market_price": 234.0,
-      "quote_time": "13:30:00",
-      "spread": -24.0,
-      "premium": -9.3,
+      "market_price": 211.0,
+      "quote_time": "09:40:27",
+      "spread": -47.0,
+      "premium": -18.22,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
     {
@@ -1799,7 +1799,7 @@
       "listing_date": "2026-05-06",
       "underwriter": "富邦",
       "market_price": 159.0,
-      "quote_time": "13:30:00",
+      "quote_time": "09:41:25",
       "spread": 31.0,
       "premium": 24.22,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -1816,7 +1816,7 @@
       "listing_date": "2026-04-30",
       "underwriter": "台新",
       "market_price": 12.4,
-      "quote_time": "13:30:00",
+      "quote_time": "09:35:22",
       "spread": -6.75,
       "premium": -35.25,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -1832,10 +1832,10 @@
       "offer_price": 30.0,
       "listing_date": "2026-04-28",
       "underwriter": "台新",
-      "market_price": 32.0,
-      "quote_time": "13:30:00",
-      "spread": 2.0,
-      "premium": 6.67,
+      "market_price": 31.75,
+      "quote_time": "09:38:12",
+      "spread": 1.75,
+      "premium": 5.83,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
     {
@@ -1849,10 +1849,10 @@
       "offer_price": 120.0,
       "listing_date": "2026-04-27",
       "underwriter": "大",
-      "market_price": 89.5,
-      "quote_time": "13:30:00",
-      "spread": -30.5,
-      "premium": -25.42,
+      "market_price": 87.8,
+      "quote_time": "09:38:05",
+      "spread": -32.2,
+      "premium": -26.83,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
     {
@@ -1867,7 +1867,7 @@
       "listing_date": "2026-04-22",
       "underwriter": "凱基",
       "market_price": 1255.0,
-      "quote_time": "13:30:00",
+      "quote_time": "09:40:51",
       "spread": 627.0,
       "premium": 99.84,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -1884,7 +1884,7 @@
       "listing_date": "2026-04-20",
       "underwriter": "大",
       "market_price": 30.4,
-      "quote_time": "13:30:00",
+      "quote_time": "09:41:57",
       "spread": -8.1,
       "premium": -21.04,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -1901,7 +1901,7 @@
       "listing_date": "2026-04-20",
       "underwriter": "台新",
       "market_price": 25.6,
-      "quote_time": "13:30:00",
+      "quote_time": "09:39:38",
       "spread": -5.4,
       "premium": -17.42,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -1917,10 +1917,10 @@
       "offer_price": 10.3,
       "listing_date": "2026-04-20",
       "underwriter": "台新",
-      "market_price": 8.59,
-      "quote_time": "13:30:00",
-      "spread": -1.71,
-      "premium": -16.6,
+      "market_price": 8.6,
+      "quote_time": "09:41:54",
+      "spread": -1.7,
+      "premium": -16.5,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
     {
@@ -1935,7 +1935,7 @@
       "listing_date": "2026-04-15",
       "underwriter": "大",
       "market_price": 159.5,
-      "quote_time": "13:30:00",
+      "quote_time": "09:42:00",
       "spread": -0.5,
       "premium": -0.31,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -1951,10 +1951,10 @@
       "offer_price": 102.0,
       "listing_date": "2026-04-08",
       "underwriter": "大",
-      "market_price": 103.5,
-      "quote_time": "13:30:00",
-      "spread": 1.5,
-      "premium": 1.47,
+      "market_price": 105.5,
+      "quote_time": "09:38:31",
+      "spread": 3.5,
+      "premium": 3.43,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
     {
@@ -1969,7 +1969,7 @@
       "listing_date": "2026-04-08",
       "underwriter": "德信",
       "market_price": 6.87,
-      "quote_time": "13:30:00",
+      "quote_time": "09:42:05",
       "spread": -4.26,
       "premium": -38.27,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -1985,10 +1985,10 @@
       "offer_price": 72.0,
       "listing_date": "2026-03-30",
       "underwriter": "台新",
-      "market_price": 99.9,
-      "quote_time": "13:30:00",
-      "spread": 27.9,
-      "premium": 38.75,
+      "market_price": 97.4,
+      "quote_time": "09:41:10",
+      "spread": 25.4,
+      "premium": 35.28,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
     {
@@ -2003,7 +2003,7 @@
       "listing_date": "2026-03-30",
       "underwriter": "凱基",
       "market_price": 492.5,
-      "quote_time": "13:30:00",
+      "quote_time": "09:42:00",
       "spread": -287.5,
       "premium": -36.86,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -2020,7 +2020,7 @@
       "listing_date": "2026-03-30",
       "underwriter": "富",
       "market_price": 29.6,
-      "quote_time": "13:30:00",
+      "quote_time": "09:41:45",
       "spread": 15.4,
       "premium": 108.45,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -2037,7 +2037,7 @@
       "listing_date": "2026-03-26",
       "underwriter": "永豐金",
       "market_price": 74.3,
-      "quote_time": "13:30:00",
+      "quote_time": "09:42:05",
       "spread": -111.7,
       "premium": -60.05,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -2053,10 +2053,10 @@
       "offer_price": 38.66,
       "listing_date": "2026-03-25",
       "underwriter": "富邦",
-      "market_price": 30.0,
-      "quote_time": "13:30:00",
-      "spread": -8.66,
-      "premium": -22.4,
+      "market_price": 27.0,
+      "quote_time": "09:42:01",
+      "spread": -11.66,
+      "premium": -30.16,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
     {
@@ -2071,7 +2071,7 @@
       "listing_date": "2026-03-25",
       "underwriter": "富邦",
       "market_price": 72.0,
-      "quote_time": "13:30:00",
+      "quote_time": "09:35:47",
       "spread": -21.33,
       "premium": -22.85,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -2088,7 +2088,7 @@
       "listing_date": "2026-03-25",
       "underwriter": "群益金鼎",
       "market_price": 65.0,
-      "quote_time": "13:30:00",
+      "quote_time": "09:41:59",
       "spread": 5.0,
       "premium": 8.33,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -2105,7 +2105,7 @@
       "listing_date": "2026-03-23",
       "underwriter": "富",
       "market_price": 19.8,
-      "quote_time": "13:30:00",
+      "quote_time": "09:29:43",
       "spread": -16.2,
       "premium": -45.0,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -2122,7 +2122,7 @@
       "listing_date": "2026-03-23",
       "underwriter": "凱基",
       "market_price": 44.6,
-      "quote_time": "13:30:00",
+      "quote_time": "09:42:06",
       "spread": -21.4,
       "premium": -32.42,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -2139,7 +2139,7 @@
       "listing_date": "2026-03-20",
       "underwriter": "台新",
       "market_price": 119.5,
-      "quote_time": "13:30:00",
+      "quote_time": "09:41:56",
       "spread": -5.5,
       "premium": -4.4,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -2155,10 +2155,10 @@
       "offer_price": 50.0,
       "listing_date": "2026-03-20",
       "underwriter": "台新",
-      "market_price": 56.8,
-      "quote_time": "13:30:00",
-      "spread": 6.8,
-      "premium": 13.6,
+      "market_price": null,
+      "quote_time": null,
+      "spread": null,
+      "premium": null,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
     {
@@ -2173,7 +2173,7 @@
       "listing_date": "2026-03-19",
       "underwriter": "國泰",
       "market_price": 33.3,
-      "quote_time": "13:30:00",
+      "quote_time": "09:42:39",
       "spread": 1.3,
       "premium": 4.06,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -2189,10 +2189,10 @@
       "offer_price": 145.0,
       "listing_date": "2026-03-19",
       "underwriter": "富邦",
-      "market_price": 520.0,
-      "quote_time": "13:30:00",
-      "spread": 375.0,
-      "premium": 258.62,
+      "market_price": 498.5,
+      "quote_time": "09:42:37",
+      "spread": 353.5,
+      "premium": 243.79,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
     {
@@ -2206,10 +2206,10 @@
       "offer_price": 22.5,
       "listing_date": "2026-03-18",
       "underwriter": "富邦",
-      "market_price": 27.75,
-      "quote_time": "13:30:00",
-      "spread": 5.25,
-      "premium": 23.33,
+      "market_price": 28.9,
+      "quote_time": "09:41:57",
+      "spread": 6.4,
+      "premium": 28.44,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
     {
@@ -2224,7 +2224,7 @@
       "listing_date": "2026-03-16",
       "underwriter": "福邦",
       "market_price": 45.75,
-      "quote_time": "13:30:00",
+      "quote_time": "09:41:11",
       "spread": 10.75,
       "premium": 30.71,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -2241,7 +2241,7 @@
       "listing_date": "2026-03-11",
       "underwriter": "凱基",
       "market_price": 30.75,
-      "quote_time": "13:30:00",
+      "quote_time": "09:42:00",
       "spread": -2.25,
       "premium": -6.82,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -2258,7 +2258,7 @@
       "listing_date": "2026-03-10",
       "underwriter": "台中銀",
       "market_price": 19.8,
-      "quote_time": "13:30:00",
+      "quote_time": "09:42:03",
       "spread": -8.2,
       "premium": -29.29,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -2274,10 +2274,10 @@
       "offer_price": 20.0,
       "listing_date": "2026-03-06",
       "underwriter": "康和",
-      "market_price": 12.65,
-      "quote_time": "13:30:00",
-      "spread": -7.35,
-      "premium": -36.75,
+      "market_price": 12.9,
+      "quote_time": "09:35:38",
+      "spread": -7.1,
+      "premium": -35.5,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
     {
@@ -2292,7 +2292,7 @@
       "listing_date": "2026-02-11",
       "underwriter": "台新",
       "market_price": 273.0,
-      "quote_time": "13:30:00",
+      "quote_time": "09:42:00",
       "spread": -43.0,
       "premium": -13.61,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -2309,7 +2309,7 @@
       "listing_date": "2026-02-10",
       "underwriter": "福邦",
       "market_price": 273.0,
-      "quote_time": "13:30:00",
+      "quote_time": "09:42:51",
       "spread": 146.0,
       "premium": 114.96,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -2325,10 +2325,10 @@
       "offer_price": 16.8,
       "listing_date": "2026-02-10",
       "underwriter": "兆豐",
-      "market_price": 13.7,
-      "quote_time": "13:30:00",
-      "spread": -3.1,
-      "premium": -18.45,
+      "market_price": 13.95,
+      "quote_time": "09:33:31",
+      "spread": -2.85,
+      "premium": -16.96,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
     {
@@ -2343,7 +2343,7 @@
       "listing_date": "2026-02-10",
       "underwriter": "台新",
       "market_price": 60.0,
-      "quote_time": "13:30:00",
+      "quote_time": "09:30:45",
       "spread": 10.0,
       "premium": 20.0,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -2376,10 +2376,10 @@
       "offer_price": 20.4,
       "listing_date": "2026-02-03",
       "underwriter": "康和",
-      "market_price": 19.9,
-      "quote_time": "13:30:00",
-      "spread": -0.5,
-      "premium": -2.45,
+      "market_price": 20.2,
+      "quote_time": "09:41:55",
+      "spread": -0.2,
+      "premium": -0.98,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
     {
@@ -2393,10 +2393,10 @@
       "offer_price": 15.5,
       "listing_date": "2026-02-04",
       "underwriter": "兆豐",
-      "market_price": 10.0,
-      "quote_time": "13:30:00",
-      "spread": -5.5,
-      "premium": -35.48,
+      "market_price": 9.97,
+      "quote_time": "09:41:45",
+      "spread": -5.53,
+      "premium": -35.68,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
     {
@@ -2411,7 +2411,7 @@
       "listing_date": "2026-02-02",
       "underwriter": "大",
       "market_price": 72.2,
-      "quote_time": "13:30:00",
+      "quote_time": "09:41:44",
       "spread": 24.2,
       "premium": 50.42,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -2428,7 +2428,7 @@
       "listing_date": "2026-02-03",
       "underwriter": "合庫",
       "market_price": 69.9,
-      "quote_time": "13:30:00",
+      "quote_time": "09:41:11",
       "spread": 9.9,
       "premium": 16.5,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -2445,7 +2445,7 @@
       "listing_date": "2026-01-29",
       "underwriter": "宏遠",
       "market_price": 97.6,
-      "quote_time": "13:30:00",
+      "quote_time": "09:42:08",
       "spread": 67.6,
       "premium": 225.33,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -2462,7 +2462,7 @@
       "listing_date": "2026-01-30",
       "underwriter": "富邦",
       "market_price": 10.85,
-      "quote_time": "13:30:00",
+      "quote_time": "09:41:08",
       "spread": -9.65,
       "premium": -47.07,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -2479,7 +2479,7 @@
       "listing_date": "2026-01-28",
       "underwriter": "大",
       "market_price": 207.0,
-      "quote_time": "13:30:00",
+      "quote_time": "09:42:03",
       "spread": 73.2,
       "premium": 54.71,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -2495,10 +2495,10 @@
       "offer_price": 22.0,
       "listing_date": "2026-01-29",
       "underwriter": "台新",
-      "market_price": 20.45,
-      "quote_time": "13:30:00",
-      "spread": -1.55,
-      "premium": -7.05,
+      "market_price": 20.5,
+      "quote_time": "09:39:11",
+      "spread": -1.5,
+      "premium": -6.82,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
     {
@@ -2513,7 +2513,7 @@
       "listing_date": "2026-01-29",
       "underwriter": "富邦",
       "market_price": 41.25,
-      "quote_time": "13:30:00",
+      "quote_time": "09:31:32",
       "spread": -25.95,
       "premium": -38.62,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -2530,7 +2530,7 @@
       "listing_date": "2026-01-22",
       "underwriter": "福邦",
       "market_price": 38.0,
-      "quote_time": "13:30:00",
+      "quote_time": "09:33:34",
       "spread": -17.0,
       "premium": -30.91,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -2547,7 +2547,7 @@
       "listing_date": "2026-01-22",
       "underwriter": "兆豐",
       "market_price": 70.7,
-      "quote_time": "13:30:00",
+      "quote_time": "09:41:17",
       "spread": 10.7,
       "premium": 17.83,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -2564,7 +2564,7 @@
       "listing_date": "2026-01-22",
       "underwriter": "國泰",
       "market_price": 172.5,
-      "quote_time": "13:30:00",
+      "quote_time": "09:43:15",
       "spread": -15.5,
       "premium": -8.24,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -2581,7 +2581,7 @@
       "listing_date": "2026-01-23",
       "underwriter": "大",
       "market_price": 254.5,
-      "quote_time": "13:30:00",
+      "quote_time": "09:43:16",
       "spread": 123.5,
       "premium": 94.27,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -2598,7 +2598,7 @@
       "listing_date": "2026-01-22",
       "underwriter": "福邦",
       "market_price": 64.1,
-      "quote_time": "13:30:00",
+      "quote_time": "09:43:20",
       "spread": 6.1,
       "premium": 10.52,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -2615,7 +2615,7 @@
       "listing_date": "2026-01-21",
       "underwriter": "台新",
       "market_price": 10.05,
-      "quote_time": "13:30:00",
+      "quote_time": "09:41:30",
       "spread": -2.95,
       "premium": -22.69,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -2631,10 +2631,10 @@
       "offer_price": 40.0,
       "listing_date": "2026-01-16",
       "underwriter": "富邦",
-      "market_price": 29.2,
-      "quote_time": "13:30:00",
-      "spread": -10.8,
-      "premium": -27.0,
+      "market_price": 29.1,
+      "quote_time": "09:27:06",
+      "spread": -10.9,
+      "premium": -27.25,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
     {
@@ -2649,7 +2649,7 @@
       "listing_date": "2026-01-16",
       "underwriter": "大",
       "market_price": 279.5,
-      "quote_time": "13:30:00",
+      "quote_time": "09:42:03",
       "spread": 154.5,
       "premium": 123.6,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -2666,7 +2666,7 @@
       "listing_date": "2026-01-16",
       "underwriter": "中國信託",
       "market_price": 710.0,
-      "quote_time": "13:30:00",
+      "quote_time": "09:43:56",
       "spread": 594.0,
       "premium": 512.07,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -2683,7 +2683,7 @@
       "listing_date": "2026-01-16",
       "underwriter": "福邦",
       "market_price": 41.0,
-      "quote_time": "13:30:00",
+      "quote_time": "09:44:07",
       "spread": 6.0,
       "premium": 17.14,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
@@ -2700,7 +2700,7 @@
       "listing_date": "2026-01-13",
       "underwriter": "台新",
       "market_price": 36.8,
-      "quote_time": "13:30:00",
+      "quote_time": "09:44:05",
       "spread": -273.2,
       "premium": -88.13,
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
