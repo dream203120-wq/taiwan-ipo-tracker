@@ -240,7 +240,7 @@ def decode_mops_html(response):
     if decoded.count("\ufffd") > 5 or "主要經營業務" not in decoded:
         for encoding in ("cp950", "big5"):
             candidate = raw.decode(encoding, errors="replace")
-            if candidate.count("\\ufffd") < decoded.count("\\ufffd"):
+            if candidate.count("\ufffd") < decoded.count("\\ufffd"):
                 decoded = candidate
             if "主要經營業務" in candidate:
                 decoded = candidate
