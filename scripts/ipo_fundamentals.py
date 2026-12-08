@@ -471,6 +471,171 @@ def current_dividend_rows(session):
     return output
 
 
+def flatten_mops_titles(nodes, parents=()):
+    columns = []
+    for node in nodes or []:
+        if isinstance(node, dict):
+            main = normalize_text(node.get("main") or node.get("title") or "")
+            subs = node.get("sub") or []
+            if subs:
+                columns.extend(flatten_mops_titles(subs, parents + ((main,) if main else ())))
+            else:
+                columns.append(" ".join(x for x in parents + ((main,) if main else ()) if x))
+        else:
+            columns.append(" ".join(x for x in parents + (normalize_text(node),) if x))
+    return columns
+
+
+def annual_eps_from_mops_result(payload, gregorian_year):
+    result = payload.get("result") if isinstance(payload, dict) else None
+    if not isinstance(result, dict):
+        return None
+    titles = flatten_mops_titles(result.get("titles") or [])
+    try:
+        item_index = next(i for i, title in enumerate(titles) if title.replace(" ", "") in ("會計項目", "項目"))
+    except StopIteration:
+        raise RuntimeError("MOPS 年度財報標題缺少會計項目欄")
+
+    roc_year = gregorian_year - 1911
+    annual_tag = f"{roc_year}年度"
+    candidates = []
+    for i, title in enumerate(titles):
+        compact = title.replace(" ", "")
+        if annual_tag not in compact or "%" in compact:
+            continue
+        # In annual Q4 statements, prefer the explicitly labelled annual amount column.
+        priority = 2 if ("金額" in compact or compact.endswith("年度")) else 1
+        candidates.append((priority, i))
+    if not candidates:
+        raise RuntimeError(f"MOPS {gregorian_year} 年第 4 季報表找不到 {annual_tag} 欄")
+    value_index = max(candidates)[1]
+
+    eps_values = []
+    for row in result.get("reportList") or []:
+        if not isinstance(row, list) or item_index >= len(row) or value_index >= len(row):
+            continue
+        label = normalize_text(row[item_index]).replace(" ", "")
+        if label not in ("基本每股盈餘", "每股盈餘"):
+            continue
+        eps = number(row[value_index])
+        if eps is not None:
+            eps_values.append(eps)
+    if not eps_values:
+        raise RuntimeError(f"MOPS {gregorian_year} 年報找不到基本每股盈餘數值")
+    return {
+        "year": gregorian_year,
+        "value": eps_values[-1],
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": normalize_text(result.get("reportType")),
+        "report_date": f"{gregorian_year}-12-31"
+    }
+
+
+def fetch_mops_annual_eps(session, items, cache, max_requests=220):
+    """Retrieve the official annual EPS column from each company's Q4 MOPS income statement."""
+    endpoint = "https://mops.twse.com.tw/mops/api/t164sb04"
+    history = cache.setdefault("mops_eps", {})
+    processed = cache.setdefault("processed", {})
+    current_year = datetime.now(TZ).year - 1
+    years = list(range(current_year, 2012, -1))
+    seen = set()
+    codes = []
+    for item in sorted(items, key=lambda x: str(x.get("draw_date") or ""), reverse=True):
+        code = code_text(item.get("code"))
+        if code and code not in seen:
+            seen.add(code)
+            codes.append(code)
+
+    requests_used = 0
+    obtained = 0
+    empty = 0
+    errors = 0
+    consecutive_errors = 0
+    for code in codes:
+        for year in years:
+            key = f"mops_annual_eps:{code}:{year}"
+            state = processed.get(key) or {}
+            if state.get("status") in ("ok", "empty"):
+                continue
+            if recent_attempt(processed, key, days=14):
+                continue
+            if requests_used >= max_requests:
+                cache_write(cache)
+                print(f"[fundamentals] MOPS annual EPS budget reached ({requests_used}/{max_requests}); remaining company-years continue next run")
+                print(f"[fundamentals] MOPS annual EPS partial: obtained={obtained}, empty={empty}, errors={errors}")
+                return
+
+            body = {
+                "companyId": code,
+                "dataType": "2",
+                "year": str(year - 1911),
+                "season": "4",
+                "subsidiaryCompanyId": ""
+            }
+            try:
+                response = session.post(
+                    endpoint,
+                    json=body,
+                    timeout=25,
+                    headers={
+                        "User-Agent": USER_AGENT,
+                        "Content-Type": "application/json",
+                        "Accept": "application/json,text/plain,*/*",
+                        "Accept-Encoding": "gzip",
+                        "Referer": "https://mops.twse.com.tw/mops/#/web/t164sb04",
+                        "Origin": "https://mops.twse.com.tw"
+                    }
+                )
+                response.raise_for_status()
+                payload = response.json()
+                response_code = payload.get("code") if isinstance(payload, dict) else None
+                if response_code in (406, 404):
+                    empty += 1
+                    processed[key] = {
+                        "status": "empty", "reason": normalize_text(payload.get("message") or "無該年度公開財報"),
+                        "attempted_at": datetime.now(TZ).isoformat(timespec="seconds")
+                    }
+                    consecutive_errors = 0
+                elif response_code == 200:
+                    record = annual_eps_from_mops_result(payload, year)
+                    if record is None:
+                        empty += 1
+                        processed[key] = {
+                            "status": "empty", "reason": "該年度尚無財報資料",
+                            "attempted_at": datetime.now(TZ).isoformat(timespec="seconds")
+                        }
+                    else:
+                        history.setdefault(code, {})[str(year)] = record
+                        obtained += 1
+                        processed[key] = {
+                            "status": "ok", "value": record["value"],
+                            "attempted_at": datetime.now(TZ).isoformat(timespec="seconds")
+                        }
+                    consecutive_errors = 0
+                else:
+                    message = normalize_text(payload.get("message") if isinstance(payload, dict) else "")
+                    raise RuntimeError(f"MOPS API code={response_code}: {message[:180]}")
+            except Exception as exc:
+                errors += 1
+                consecutive_errors += 1
+                processed[key] = {
+                    "status": "retry", "error": str(exc)[:240],
+                    "attempted_at": datetime.now(TZ).isoformat(timespec="seconds")
+                }
+                print(f"[fundamentals] MOPS annual EPS {code} {year} unavailable: {exc}")
+                if consecutive_errors >= 3:
+                    cache_write(cache)
+                    print("[fundamentals] MOPS annual EPS halted after 3 consecutive upstream errors; remaining work continues next schedule")
+                    return
+            requests_used += 1
+            if requests_used % 20 == 0:
+                cache_write(cache)
+            time.sleep(0.25)
+        # Newer fiscal years are most useful for IPO reviews; move to the next symbol after its history.
+    cache_write(cache)
+    print(f"[fundamentals] MOPS annual EPS complete: requests={requests_used}, obtained={obtained}, empty={empty}, errors={errors}, symbols={len(codes)}")
+
+
 def finmind_year(value, fallback_date=None):
     text = normalize_text(value)
     match = re.search(r"(\d{3,4})", text)
@@ -726,11 +891,10 @@ def enrich_items(items):
     for code, profile in profiles.items():
         cache.setdefault("profiles", {})[code] = profile
 
-    # Backfill per-symbol historical annual EPS/dividends from FinMind (personal non-commercial use).
+    # Use the official MOPS annual Q4 income statement EPS column, not a sum of standalone quarterly EPS.
+    fetch_mops_annual_eps(session, items, cache, max_requests=220)
+    # FinMind is retained for historical dividend supplements only; quarterly EPS is not used as annual EPS.
     fetch_finmind_history(session, items, cache, max_requests=250)
-    # Current official TWSE/TPEx OpenAPI snapshots take precedence over the third-party history cache.
-    fetch_eps_openapi(session, cache)
-
     current_dividends = current_dividend_rows(session)
     dividends_cache = cache.setdefault("dividends", {})
     for code, years in current_dividends.items():
@@ -739,7 +903,7 @@ def enrich_items(items):
             per_code[year] = record
     cache_write(cache)
     historical_dividends = cache.get("dividends", {})
-    eps_history = cache.get("eps", {})
+    eps_history = cache.get("mops_eps", {})
     director_shares, ownership_dates = holdings_sources(session)
     foreign_pct = foreign_holdings(session)
 
