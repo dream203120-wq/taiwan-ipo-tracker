@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 19:06:52 UTC+08:00",
+  "updated_at": "2026-12-08 19:36:07 UTC+08:00",
   "source": "TWSE 公開申購公告＋公開行情介面；基本面歷史資料待整合",
   "items": [
     {
@@ -18,17 +18,21 @@
       "spread": null,
       "premium": null,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "其他",
+      "capital": 270000000.0,
+      "auditor": "資誠聯合會計師事務所",
       "dividends": [],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 8.83,
+        "directors_shares": 2384057.0,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "20"
     },
     {
       "draw_date": "2026-12-14",
@@ -53,8 +57,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -81,8 +87,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -109,8 +117,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -137,8 +147,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -165,8 +177,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -193,8 +207,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -221,8 +237,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -245,12 +263,23 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2025,
+          "cash": 3.0,
+          "stock": 0.0,
+          "total": 3.0,
+          "name": "精技",
+          "source": "TWSE 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -277,8 +306,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -305,8 +336,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": null,
+        "foreign": 0.0,
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -333,8 +366,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": null,
+        "foreign": 0.08,
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -357,12 +392,31 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2019,
+          "cash": 2.0,
+          "stock": 0.0,
+          "total": 2.0,
+          "name": "碩禾",
+          "source": "TPEx 股利分派"
+        },
+        {
+          "year": 2020,
+          "cash": 2.0,
+          "stock": 0.0,
+          "total": 2.0,
+          "name": "碩禾",
+          "source": "TPEx 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 47836462.0,
+        "foreign": 6.77,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -385,12 +439,23 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2025,
+          "cash": 0.4,
+          "stock": 0.0,
+          "total": 0.4,
+          "name": "天二科技",
+          "source": "TWSE 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -417,8 +482,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -445,8 +512,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -469,12 +538,23 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2025,
+          "cash": 1.1,
+          "stock": 0.2,
+          "total": 1.3,
+          "name": "永豐金",
+          "source": "TWSE 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -497,12 +577,39 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2018,
+          "cash": 2.0,
+          "stock": 0.0,
+          "total": 2.0,
+          "name": "金山電",
+          "source": "TPEx 股利分派"
+        },
+        {
+          "year": 2019,
+          "cash": 0.0,
+          "stock": 0.3,
+          "total": 0.3,
+          "name": "金山電",
+          "source": "TPEx 股利分派"
+        },
+        {
+          "year": 2020,
+          "cash": 0.7,
+          "stock": 0.0,
+          "total": 0.7,
+          "name": "金山電",
+          "source": "TPEx 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 13966324.0,
+        "foreign": 5.68,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -529,8 +636,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 5060166.0,
+        "foreign": 0.19,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -553,12 +662,23 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2025,
+          "cash": 0.4,
+          "stock": 0.8,
+          "total": 1.2000000000000002,
+          "name": "東森",
+          "source": "TWSE 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -585,8 +705,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 20786331.0,
+        "foreign": 0.88,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -609,12 +731,23 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2025,
+          "cash": 2.0,
+          "stock": 0.0,
+          "total": 2.0,
+          "name": "尖點",
+          "source": "TWSE 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -641,8 +774,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 17287361.0,
+        "foreign": 0.32,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -665,12 +800,23 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2025,
+          "cash": 2.43087805,
+          "stock": 0.0,
+          "total": 2.43087805,
+          "name": "特力屋",
+          "source": "TWSE 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -697,8 +843,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -721,12 +869,23 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2025,
+          "cash": 2.95,
+          "stock": 0.0,
+          "total": 2.95,
+          "name": "東擎科技",
+          "source": "TWSE 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -753,8 +912,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 4567615.0,
+        "foreign": 0.18,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -781,8 +942,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 6957224.0,
+        "foreign": 0.54,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -809,8 +972,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 5968204.0,
+        "foreign": 10.15,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -837,8 +1002,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -865,8 +1032,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -889,12 +1058,39 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2018,
+          "cash": 0.2,
+          "stock": 0.0,
+          "total": 0.2,
+          "name": "威剛",
+          "source": "TPEx 股利分派"
+        },
+        {
+          "year": 2019,
+          "cash": 1.4,
+          "stock": 0.0,
+          "total": 1.4,
+          "name": "威剛",
+          "source": "TPEx 股利分派"
+        },
+        {
+          "year": 2020,
+          "cash": 3.5,
+          "stock": 0.0,
+          "total": 3.5,
+          "name": "威剛",
+          "source": "TPEx 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 18963275.0,
+        "foreign": 14.48,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -921,8 +1117,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 10047701.0,
+        "foreign": 1.7,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -945,12 +1143,23 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2025,
+          "cash": 1.0,
+          "stock": 0.0,
+          "total": 1.0,
+          "name": "汎銓",
+          "source": "TWSE 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -973,12 +1182,23 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2025,
+          "cash": 3.0,
+          "stock": 0.0,
+          "total": 3.0,
+          "name": "增你強",
+          "source": "TWSE 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -1001,12 +1221,23 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2025,
+          "cash": 0.5,
+          "stock": 0.0,
+          "total": 0.5,
+          "name": "旭暉應材",
+          "source": "TWSE 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -1029,12 +1260,31 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2018,
+          "cash": 1.1,
+          "stock": 0.0,
+          "total": 1.1,
+          "name": "晟田",
+          "source": "TPEx 股利分派"
+        },
+        {
+          "year": 2019,
+          "cash": 0.7,
+          "stock": 0.0,
+          "total": 0.7,
+          "name": "晟田",
+          "source": "TPEx 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 8803705.0,
+        "foreign": 12.13,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -1061,8 +1311,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 26738891.0,
+        "foreign": 0.04,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -1085,12 +1337,23 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2025,
+          "cash": 0.5,
+          "stock": 0.0,
+          "total": 0.5,
+          "name": "盟立",
+          "source": "TWSE 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -1113,12 +1376,23 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2025,
+          "cash": 2.25,
+          "stock": 0.0,
+          "total": 2.25,
+          "name": "眾達-KY",
+          "source": "TWSE 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -1145,8 +1419,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 15253244.0,
+        "foreign": 4.29,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -1173,8 +1449,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 8430844.0,
+        "foreign": 18.54,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -1201,8 +1479,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -1229,8 +1509,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": 3680000.0,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -1253,12 +1535,23 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2025,
+          "cash": 0.5,
+          "stock": 0.0,
+          "total": 0.5,
+          "name": "嘉晶",
+          "source": "TWSE 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -1281,12 +1574,23 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2025,
+          "cash": 5.0,
+          "stock": 0.0,
+          "total": 5.0,
+          "name": "jpp-KY",
+          "source": "TWSE 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -1309,12 +1613,39 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2018,
+          "cash": 2.8,
+          "stock": 0.0,
+          "total": 2.8,
+          "name": "信紘科",
+          "source": "TPEx 股利分派"
+        },
+        {
+          "year": 2019,
+          "cash": 2.0,
+          "stock": 0.0,
+          "total": 2.0,
+          "name": "信紘科",
+          "source": "TPEx 股利分派"
+        },
+        {
+          "year": 2020,
+          "cash": 1.66,
+          "stock": 0.0,
+          "total": 1.66,
+          "name": "信紘科",
+          "source": "TPEx 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 7298051.0,
+        "foreign": 7.18,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -1337,12 +1668,39 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2018,
+          "cash": 1.0,
+          "stock": 0.0,
+          "total": 1.0,
+          "name": "新潤",
+          "source": "TPEx 股利分派"
+        },
+        {
+          "year": 2019,
+          "cash": 3.0,
+          "stock": 0.0,
+          "total": 3.0,
+          "name": "新潤",
+          "source": "TPEx 股利分派"
+        },
+        {
+          "year": 2020,
+          "cash": 1.25,
+          "stock": 0.5,
+          "total": 1.75,
+          "name": "新潤",
+          "source": "TPEx 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 59221112.0,
+        "foreign": 4.27,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -1369,8 +1727,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 88505381.0,
+        "foreign": 1.41,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -1397,8 +1757,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 4359200.0,
+        "foreign": 0.13,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -1421,12 +1783,23 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2025,
+          "cash": 1.0,
+          "stock": 0.0,
+          "total": 1.0,
+          "name": "雙鍵",
+          "source": "TWSE 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -1449,12 +1822,23 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2025,
+          "cash": 0.5,
+          "stock": 0.5,
+          "total": 1.0,
+          "name": "樂事綠能",
+          "source": "TWSE 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -1477,12 +1861,23 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2025,
+          "cash": 2.0,
+          "stock": 0.0,
+          "total": 2.0,
+          "name": "嘉基",
+          "source": "TWSE 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -1505,12 +1900,23 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2025,
+          "cash": 4.5,
+          "stock": 0.0,
+          "total": 4.5,
+          "name": "世紀鋼",
+          "source": "TWSE 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -1533,12 +1939,39 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2018,
+          "cash": 0.7,
+          "stock": 0.0,
+          "total": 0.7,
+          "name": "坤悅",
+          "source": "TPEx 股利分派"
+        },
+        {
+          "year": 2019,
+          "cash": 0.5,
+          "stock": 0.5,
+          "total": 1.0,
+          "name": "坤悅",
+          "source": "TPEx 股利分派"
+        },
+        {
+          "year": 2020,
+          "cash": 1.3,
+          "stock": 0.0,
+          "total": 1.3,
+          "name": "坤悅",
+          "source": "TPEx 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 12806640.0,
+        "foreign": 6.53,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -1565,8 +1998,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 3527000.0,
+        "foreign": 1.52,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -1593,8 +2028,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 5722538.0,
+        "foreign": 1.9,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -1617,12 +2054,23 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2018,
+          "cash": 0.35000006,
+          "stock": 0.24999992,
+          "total": 0.59999998,
+          "name": "旭源",
+          "source": "TPEx 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 21053851.0,
+        "foreign": 5.68,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -1645,12 +2093,39 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2018,
+          "cash": 2.8,
+          "stock": 0.0,
+          "total": 2.8,
+          "name": "元大期貨",
+          "source": "TPEx 股利分派"
+        },
+        {
+          "year": 2019,
+          "cash": 3.2,
+          "stock": 0.0,
+          "total": 3.2,
+          "name": "元大期貨",
+          "source": "TPEx 股利分派"
+        },
+        {
+          "year": 2020,
+          "cash": 2.8,
+          "stock": 0.0,
+          "total": 2.8,
+          "name": "元大期貨",
+          "source": "TPEx 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 282560912.0,
+        "foreign": 2.29,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -1673,12 +2148,31 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2018,
+          "cash": 1.0,
+          "stock": 0.0,
+          "total": 1.0,
+          "name": "安國",
+          "source": "TPEx 股利分派"
+        },
+        {
+          "year": 2019,
+          "cash": 0.5,
+          "stock": 0.0,
+          "total": 0.5,
+          "name": "安國",
+          "source": "TPEx 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 22113094.0,
+        "foreign": 7.37,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -1701,12 +2195,31 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2018,
+          "cash": 4.0,
+          "stock": 0.5,
+          "total": 4.5,
+          "name": "智崴",
+          "source": "TPEx 股利分派"
+        },
+        {
+          "year": 2019,
+          "cash": 5.6,
+          "stock": 0.0,
+          "total": 5.6,
+          "name": "智崴",
+          "source": "TPEx 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 9341338.0,
+        "foreign": 14.0,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -1733,8 +2246,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 9121583.0,
+        "foreign": 8.88,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -1761,8 +2276,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 5708033.0,
+        "foreign": 1.42,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -1785,12 +2302,39 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2018,
+          "cash": 6.5,
+          "stock": 1.0,
+          "total": 7.5,
+          "name": "醫揚",
+          "source": "TPEx 股利分派"
+        },
+        {
+          "year": 2019,
+          "cash": 6.0,
+          "stock": 2.5,
+          "total": 8.5,
+          "name": "醫揚",
+          "source": "TPEx 股利分派"
+        },
+        {
+          "year": 2020,
+          "cash": 4.5,
+          "stock": 1.0,
+          "total": 5.5,
+          "name": "醫揚",
+          "source": "TPEx 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 20471612.0,
+        "foreign": 2.88,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -1813,12 +2357,23 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2025,
+          "cash": 3.22,
+          "stock": 0.0,
+          "total": 3.22,
+          "name": "和運租車",
+          "source": "TWSE 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -1845,8 +2400,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -1873,8 +2430,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -1901,8 +2460,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 11205380.0,
+        "foreign": 14.41,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -1929,8 +2490,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 14416389.0,
+        "foreign": 8.3,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -1953,12 +2516,23 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2025,
+          "cash": 3.80055821,
+          "stock": 0.0,
+          "total": 3.80055821,
+          "name": "至上",
+          "source": "TWSE 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -1985,8 +2559,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -2009,12 +2585,23 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2025,
+          "cash": 5.5,
+          "stock": 0.0,
+          "total": 5.5,
+          "name": "大鵬科CLMX",
+          "source": "TWSE 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -2037,12 +2624,23 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2025,
+          "cash": 2.8,
+          "stock": 0.0,
+          "total": 2.8,
+          "name": "華通",
+          "source": "TWSE 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -2065,12 +2663,23 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2025,
+          "cash": 0.6,
+          "stock": 0.0,
+          "total": 0.6,
+          "name": "台鎔科技",
+          "source": "TWSE 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -2093,12 +2702,23 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2025,
+          "cash": 1.0,
+          "stock": 0.0,
+          "total": 1.0,
+          "name": "長興",
+          "source": "TWSE 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -2125,8 +2745,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 15377814.0,
+        "foreign": 0.85,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -2149,12 +2771,23 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2018,
+          "cash": 1.0,
+          "stock": 0.0,
+          "total": 1.0,
+          "name": "威潤",
+          "source": "TPEx 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 14603771.0,
+        "foreign": 1.49,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -2181,8 +2814,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 564574.0,
+        "foreign": 15.42,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -2205,12 +2840,39 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2018,
+          "cash": 0.7,
+          "stock": 0.0,
+          "total": 0.7,
+          "name": "鑫聯大投控",
+          "source": "TPEx 股利分派"
+        },
+        {
+          "year": 2019,
+          "cash": 1.0,
+          "stock": 0.0,
+          "total": 1.0,
+          "name": "鑫聯大投控",
+          "source": "TPEx 股利分派"
+        },
+        {
+          "year": 2020,
+          "cash": 1.4,
+          "stock": 0.0,
+          "total": 1.4,
+          "name": "鑫聯大投控",
+          "source": "TPEx 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 84518169.0,
+        "foreign": 5.75,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -2233,12 +2895,39 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2018,
+          "cash": 0.5,
+          "stock": 0.5,
+          "total": 1.0,
+          "name": "和勤",
+          "source": "TPEx 股利分派"
+        },
+        {
+          "year": 2019,
+          "cash": 0.06,
+          "stock": 0.48,
+          "total": 0.54,
+          "name": "和勤",
+          "source": "TPEx 股利分派"
+        },
+        {
+          "year": 2020,
+          "cash": 0.8,
+          "stock": 0.2,
+          "total": 1.0,
+          "name": "和勤",
+          "source": "TPEx 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 13000000.0,
+        "foreign": 2.42,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -2265,8 +2954,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 30634000.0,
+        "foreign": 0.11,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -2289,12 +2980,31 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2018,
+          "cash": 0.8,
+          "stock": 0.0,
+          "total": 0.8,
+          "name": "邑昇",
+          "source": "TPEx 股利分派"
+        },
+        {
+          "year": 2019,
+          "cash": 1.2,
+          "stock": 0.0,
+          "total": 1.2,
+          "name": "邑昇",
+          "source": "TPEx 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 5824922.0,
+        "foreign": 10.68,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -2321,8 +3031,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 8022428.0,
+        "foreign": 0.02,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -2345,12 +3057,23 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2018,
+          "cash": 1.58529,
+          "stock": 0.0,
+          "total": 1.58529,
+          "name": "永捷",
+          "source": "TPEx 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 22676152.0,
+        "foreign": 7.43,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -2373,12 +3096,39 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2018,
+          "cash": 1.5,
+          "stock": 0.0,
+          "total": 1.5,
+          "name": "曜越",
+          "source": "TPEx 股利分派"
+        },
+        {
+          "year": 2019,
+          "cash": 0.75,
+          "stock": 0.0,
+          "total": 0.75,
+          "name": "曜越",
+          "source": "TPEx 股利分派"
+        },
+        {
+          "year": 2020,
+          "cash": 3.5,
+          "stock": 1.0,
+          "total": 4.5,
+          "name": "曜越",
+          "source": "TPEx 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 14883847.0,
+        "foreign": 4.27,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -2405,8 +3155,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -2433,8 +3185,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 30634000.0,
+        "foreign": 0.11,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -2461,8 +3215,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 8197200.0,
+        "foreign": 1.6,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -2485,12 +3241,39 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2018,
+          "cash": 1.24,
+          "stock": 0.0,
+          "total": 1.24,
+          "name": "鉅橡",
+          "source": "TPEx 股利分派"
+        },
+        {
+          "year": 2019,
+          "cash": 1.0,
+          "stock": 0.0,
+          "total": 1.0,
+          "name": "鉅橡",
+          "source": "TPEx 股利分派"
+        },
+        {
+          "year": 2020,
+          "cash": 1.0,
+          "stock": 0.0,
+          "total": 1.0,
+          "name": "鉅橡",
+          "source": "TPEx 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 9429524.0,
+        "foreign": 6.73,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -2517,8 +3300,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 34566721.0,
+        "foreign": 0.87,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -2541,12 +3326,23 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2025,
+          "cash": 0.2,
+          "stock": 0.0,
+          "total": 0.2,
+          "name": "聯嘉投控",
+          "source": "TWSE 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -2573,8 +3369,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 9113477.0,
+        "foreign": 6.98,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -2601,8 +3399,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -2625,12 +3425,39 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2018,
+          "cash": 2.5,
+          "stock": 0.0,
+          "total": 2.5,
+          "name": "合晶",
+          "source": "TPEx 股利分派"
+        },
+        {
+          "year": 2019,
+          "cash": 1.8,
+          "stock": 0.0,
+          "total": 1.8,
+          "name": "合晶",
+          "source": "TPEx 股利分派"
+        },
+        {
+          "year": 2020,
+          "cash": 1.1,
+          "stock": 0.0,
+          "total": 1.1,
+          "name": "合晶",
+          "source": "TPEx 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 21860032.0,
+        "foreign": 25.53,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -2657,8 +3484,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 27110573.0,
+        "foreign": 3.06,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -2681,12 +3510,23 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2018,
+          "cash": 0.5,
+          "stock": 0.2,
+          "total": 0.7,
+          "name": "先進光",
+          "source": "TPEx 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 20837789.0,
+        "foreign": 7.92,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -2713,8 +3553,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 13996500.0,
+        "foreign": 1.25,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -2741,8 +3583,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 3974517.0,
+        "foreign": 0.93,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -2765,12 +3609,23 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2025,
+          "cash": 2.41,
+          "stock": 0.0,
+          "total": 2.41,
+          "name": "台汽電",
+          "source": "TWSE 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -2793,12 +3648,23 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2025,
+          "cash": 1.57203283,
+          "stock": 0.0,
+          "total": 1.57203283,
+          "name": "宏致",
+          "source": "TWSE 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -2821,12 +3687,23 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2025,
+          "cash": 2.24008643,
+          "stock": 0.0,
+          "total": 2.24008643,
+          "name": "溢泰實業",
+          "source": "TWSE 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -2853,8 +3730,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -2881,8 +3760,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 11636000.0,
+        "foreign": 0.42,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -2909,8 +3790,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 7389737.0,
+        "foreign": 2.39,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -2933,12 +3816,23 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2025,
+          "cash": 3.939,
+          "stock": 0.0,
+          "total": 3.939,
+          "name": "頌勝科技",
+          "source": "TWSE 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -2965,8 +3859,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 6402067.0,
+        "foreign": 0.59,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -2993,8 +3889,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -3017,12 +3915,23 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2025,
+          "cash": 2.2016,
+          "stock": 0.0,
+          "total": 2.2016,
+          "name": "享溫馨",
+          "source": "TWSE 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -3049,8 +3958,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 14281359.0,
+        "foreign": 0.19,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -3077,8 +3988,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 12193349.0,
+        "foreign": 28.05,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -3101,12 +4014,23 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2025,
+          "cash": 2.0,
+          "stock": 0.0,
+          "total": 2.0,
+          "name": "神數",
+          "source": "TWSE 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -3133,8 +4057,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 14138000.0,
+        "foreign": 1.55,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -3157,12 +4083,23 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2018,
+          "cash": 0.1,
+          "stock": 0.0,
+          "total": 0.1,
+          "name": "亞元",
+          "source": "TPEx 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 11935908.0,
+        "foreign": 2.56,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -3185,12 +4122,39 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2018,
+          "cash": 3.0,
+          "stock": 0.0,
+          "total": 3.0,
+          "name": "閎康",
+          "source": "TPEx 股利分派"
+        },
+        {
+          "year": 2019,
+          "cash": 3.0,
+          "stock": 0.0,
+          "total": 3.0,
+          "name": "閎康",
+          "source": "TPEx 股利分派"
+        },
+        {
+          "year": 2020,
+          "cash": 4.5,
+          "stock": 0.0,
+          "total": 4.5,
+          "name": "閎康",
+          "source": "TPEx 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 14303992.0,
+        "foreign": 15.71,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -3213,12 +4177,23 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2025,
+          "cash": 0.36,
+          "stock": 0.0,
+          "total": 0.36,
+          "name": "泰宗",
+          "source": "TWSE 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -3241,12 +4216,23 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2018,
+          "cash": 0.25,
+          "stock": 0.0,
+          "total": 0.25,
+          "name": "建舜電",
+          "source": "TPEx 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 11487309.0,
+        "foreign": 4.31,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -3273,8 +4259,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 5799615.0,
+        "foreign": 0.08,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -3297,12 +4285,23 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2025,
+          "cash": 7.0,
+          "stock": 0.0,
+          "total": 7.0,
+          "name": "倍利科",
+          "source": "TWSE 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -3329,8 +4328,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -3353,12 +4354,31 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2025,
+          "cash": 8.0,
+          "stock": 0.0,
+          "total": 8.0,
+          "name": "世紀能源",
+          "source": "TWSE 股利分派"
+        },
+        {
+          "year": 2026,
+          "cash": 6.0,
+          "stock": 0.0,
+          "total": 6.0,
+          "name": "世紀能源",
+          "source": "TWSE 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -3381,12 +4401,23 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2025,
+          "cash": 1.24,
+          "stock": 0.0,
+          "total": 1.24,
+          "name": "宏碁遊戲-創",
+          "source": "TWSE 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -3413,8 +4444,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 20768784.0,
+        "foreign": 0.35,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -3437,12 +4470,23 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2025,
+          "cash": 5.5,
+          "stock": 0.0,
+          "total": 5.5,
+          "name": "長虹",
+          "source": "TWSE 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -3469,8 +4513,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 49156243.0,
+        "foreign": 0.36,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -3493,12 +4539,23 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2025,
+          "cash": 2.0,
+          "stock": 0.0,
+          "total": 2.0,
+          "name": "佳能",
+          "source": "TWSE 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -3521,12 +4578,23 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2025,
+          "cash": 5.5,
+          "stock": 0.0,
+          "total": 5.5,
+          "name": "建準",
+          "source": "TWSE 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -3553,8 +4621,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 53312728.0,
+        "foreign": 51.94,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -3581,8 +4651,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -3605,12 +4677,23 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2025,
+          "cash": 1.75,
+          "stock": 0.0,
+          "total": 1.75,
+          "name": "景碩",
+          "source": "TWSE 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -3633,12 +4716,39 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2018,
+          "cash": 1.49999999,
+          "stock": 0.0,
+          "total": 1.49999999,
+          "name": "亞通",
+          "source": "TPEx 股利分派"
+        },
+        {
+          "year": 2019,
+          "cash": 1.5,
+          "stock": 0.0,
+          "total": 1.5,
+          "name": "亞通",
+          "source": "TPEx 股利分派"
+        },
+        {
+          "year": 2020,
+          "cash": 1.87970108,
+          "stock": 0.0,
+          "total": 1.87970108,
+          "name": "亞通",
+          "source": "TPEx 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 11000726.0,
+        "foreign": 15.01,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -3661,12 +4771,31 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2018,
+          "cash": 2.0,
+          "stock": 0.0,
+          "total": 2.0,
+          "name": "精湛",
+          "source": "TPEx 股利分派"
+        },
+        {
+          "year": 2019,
+          "cash": 1.0,
+          "stock": 0.0,
+          "total": 1.0,
+          "name": "精湛",
+          "source": "TPEx 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 8142905.0,
+        "foreign": 3.4,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -3689,12 +4818,31 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2019,
+          "cash": 0.5,
+          "stock": 0.0,
+          "total": 0.5,
+          "name": "宣德",
+          "source": "TPEx 股利分派"
+        },
+        {
+          "year": 2020,
+          "cash": 2.1,
+          "stock": 0.0,
+          "total": 2.1,
+          "name": "宣德",
+          "source": "TPEx 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 52446920.0,
+        "foreign": 23.5,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -3721,8 +4869,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -3745,12 +4895,39 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2018,
+          "cash": 10.0,
+          "stock": 0.0,
+          "total": 10.0,
+          "name": "來思達",
+          "source": "TPEx 股利分派"
+        },
+        {
+          "year": 2019,
+          "cash": 6.0,
+          "stock": 0.0,
+          "total": 6.0,
+          "name": "來思達",
+          "source": "TPEx 股利分派"
+        },
+        {
+          "year": 2020,
+          "cash": 3.0,
+          "stock": 0.0,
+          "total": 3.0,
+          "name": "來思達",
+          "source": "TPEx 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 6067198.0,
+        "foreign": 3.34,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -3773,12 +4950,39 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2018,
+          "cash": 1.5,
+          "stock": 0.0,
+          "total": 1.5,
+          "name": "上詮",
+          "source": "TPEx 股利分派"
+        },
+        {
+          "year": 2019,
+          "cash": 0.8,
+          "stock": 0.0,
+          "total": 0.8,
+          "name": "上詮",
+          "source": "TPEx 股利分派"
+        },
+        {
+          "year": 2020,
+          "cash": 1.0,
+          "stock": 0.0,
+          "total": 1.0,
+          "name": "上詮",
+          "source": "TPEx 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 10613482.0,
+        "foreign": 27.64,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -3801,12 +5005,23 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2025,
+          "cash": 2.0,
+          "stock": 0.0,
+          "total": 2.0,
+          "name": "尖點",
+          "source": "TWSE 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -3833,8 +5048,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 7509293.0,
+        "foreign": 4.56,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -3861,8 +5078,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -3885,12 +5104,39 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2018,
+          "cash": 0.3,
+          "stock": 0.5,
+          "total": 0.8,
+          "name": "健亞",
+          "source": "TPEx 股利分派"
+        },
+        {
+          "year": 2019,
+          "cash": 0.465,
+          "stock": 0.2,
+          "total": 0.665,
+          "name": "健亞",
+          "source": "TPEx 股利分派"
+        },
+        {
+          "year": 2020,
+          "cash": 0.41,
+          "stock": 0.2,
+          "total": 0.61,
+          "name": "健亞",
+          "source": "TPEx 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -3917,8 +5163,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 8073275.0,
+        "foreign": 0.03,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -3945,8 +5193,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 12907664.0,
+        "foreign": 0.29,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -3973,8 +5223,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -3997,12 +5249,23 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2025,
+          "cash": 4.3,
+          "stock": 0.0,
+          "total": 4.3,
+          "name": "佳醫",
+          "source": "TWSE 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -4029,8 +5292,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 36489000.0,
+        "foreign": 55.3,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -4053,12 +5318,23 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2025,
+          "cash": 2.0,
+          "stock": 0.7,
+          "total": 2.7,
+          "name": "新美齊",
+          "source": "TWSE 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -4085,8 +5361,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 13584884.0,
+        "foreign": 21.9,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -4109,12 +5387,39 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2018,
+          "cash": 0.5,
+          "stock": 0.0,
+          "total": 0.5,
+          "name": "老爺知",
+          "source": "TPEx 股利分派"
+        },
+        {
+          "year": 2019,
+          "cash": 0.8,
+          "stock": 0.0,
+          "total": 0.8,
+          "name": "老爺知",
+          "source": "TPEx 股利分派"
+        },
+        {
+          "year": 2020,
+          "cash": 2.2,
+          "stock": 0.0,
+          "total": 2.2,
+          "name": "老爺知",
+          "source": "TPEx 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 24527067.0,
+        "foreign": 0.27,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -4137,12 +5442,23 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2025,
+          "cash": 0.25,
+          "stock": 0.0,
+          "total": 0.25,
+          "name": "晉弘",
+          "source": "TWSE 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -4169,8 +5485,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 9717250.0,
+        "foreign": 0.72,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -4197,8 +5515,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 5468666.0,
+        "foreign": 6.95,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -4221,12 +5541,23 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2025,
+          "cash": 8.0,
+          "stock": 0.0,
+          "total": 8.0,
+          "name": "大東電",
+          "source": "TWSE 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -4249,12 +5580,31 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2018,
+          "cash": 1.2,
+          "stock": 0.0,
+          "total": 1.2,
+          "name": "環宇-KY",
+          "source": "TPEx 股利分派"
+        },
+        {
+          "year": 2019,
+          "cash": 0.51,
+          "stock": 0.0,
+          "total": 0.51,
+          "name": "環宇-KY",
+          "source": "TPEx 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 20843.0,
+        "foreign": 25.26,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -4277,12 +5627,23 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2025,
+          "cash": 1.0,
+          "stock": 0.0,
+          "total": 1.0,
+          "name": "康普",
+          "source": "TWSE 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -4305,12 +5666,31 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2019,
+          "cash": 0.7,
+          "stock": 0.0,
+          "total": 0.7,
+          "name": "旭品",
+          "source": "TPEx 股利分派"
+        },
+        {
+          "year": 2020,
+          "cash": 1.21668991,
+          "stock": 0.0,
+          "total": 1.21668991,
+          "name": "旭品",
+          "source": "TPEx 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
-        "foreign": null,
-        "other": null
+        "directors_shares": 11437187.0,
+        "foreign": 0.87,
+        "other": null,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -4333,12 +5713,23 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2025,
+          "cash": 2.0,
+          "stock": 0.0,
+          "total": 2.0,
+          "name": "輝創",
+          "source": "TWSE 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -4361,12 +5752,23 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2025,
+          "cash": 2.15,
+          "stock": 0.0,
+          "total": 2.15,
+          "name": "長廣",
+          "source": "TWSE 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -4389,12 +5791,23 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2025,
+          "cash": 2.0,
+          "stock": 0.0,
+          "total": 2.0,
+          "name": "欣興",
+          "source": "TWSE 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -4417,12 +5830,23 @@
       "industry": null,
       "capital": null,
       "auditor": null,
-      "dividends": [],
+      "dividends": [
+        {
+          "year": 2025,
+          "cash": 0.6,
+          "stock": 0.0,
+          "total": 0.6,
+          "name": "州巧",
+          "source": "TWSE 股利分派"
+        }
+      ],
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     },
@@ -4449,8 +5873,10 @@
       "eps": [],
       "ownership": {
         "directors": null,
+        "directors_shares": null,
         "foreign": null,
-        "other": null
+        "other": null,
+        "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
     }
