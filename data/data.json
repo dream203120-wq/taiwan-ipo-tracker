@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 22:50:46 UTC+08:00",
+  "updated_at": "2026-12-09 01:27:55 UTC+08:00",
   "source": "TWSE/TPEx 公開申購與行情資料；主要經營業務：MOPS 公司基本資料；年度 EPS：MOPS 年度財報；歷年股利：TWSE/TPEx OpenAPI 與 FinMind",
   "items": [
     {
@@ -792,8 +792,8 @@
       "ownership": {
         "directors": 33.51,
         "directors_shares": 54205681.0,
-        "foreign": 3.73,
-        "other": 62.76,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -1037,8 +1037,8 @@
       "ownership": {
         "directors": 18.94,
         "directors_shares": 103729260.0,
-        "foreign": 5.58,
-        "other": 75.48,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -1419,8 +1419,8 @@
       "ownership": {
         "directors": 13.52,
         "directors_shares": 13312000.0,
-        "foreign": 14.79,
-        "other": 71.69,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -1901,8 +1901,8 @@
       "ownership": {
         "directors": 2.47,
         "directors_shares": 381388484.0,
-        "foreign": 26.61,
-        "other": 70.92,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -2406,8 +2406,8 @@
       "ownership": {
         "directors": 5.56,
         "directors_shares": 19643468.0,
-        "foreign": 2.63,
-        "other": 91.81,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -2834,8 +2834,8 @@
       "ownership": {
         "directors": 8.1,
         "directors_shares": 12258852.0,
-        "foreign": 12.17,
-        "other": 79.73,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -2992,8 +2992,8 @@
       "ownership": {
         "directors": 19.47,
         "directors_shares": 20674625.0,
-        "foreign": 2.93,
-        "other": 77.6,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -3141,8 +3141,8 @@
       "ownership": {
         "directors": 12.92,
         "directors_shares": 7422918.0,
-        "foreign": 16.33,
-        "other": 70.75,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -3201,8 +3201,8 @@
       "ownership": {
         "directors": 53.37,
         "directors_shares": 37371648.0,
-        "foreign": 1.07,
-        "other": 45.56,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -3664,8 +3664,8 @@
       "ownership": {
         "directors": 39.58,
         "directors_shares": 47262892.0,
-        "foreign": 3.22,
-        "other": 57.2,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -3745,8 +3745,8 @@
       "ownership": {
         "directors": 10.53,
         "directors_shares": 6319203.0,
-        "foreign": 2.53,
-        "other": 86.94,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -4186,8 +4186,8 @@
       "ownership": {
         "directors": 12.25,
         "directors_shares": 6663765.0,
-        "foreign": 8.03,
-        "other": 79.72,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -4439,8 +4439,8 @@
       "ownership": {
         "directors": 13.56,
         "directors_shares": 35391397.0,
-        "foreign": 7.16,
-        "other": 79.28,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -4556,8 +4556,8 @@
       "ownership": {
         "directors": 24.68,
         "directors_shares": 17619991.0,
-        "foreign": 2.41,
-        "other": 72.91,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -5047,8 +5047,8 @@
       "ownership": {
         "directors": 12.17,
         "directors_shares": 27908107.0,
-        "foreign": 15.61,
-        "other": 72.22,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -5258,8 +5258,8 @@
       "ownership": {
         "directors": 1.0,
         "directors_shares": 914399.0,
-        "foreign": 15.33,
-        "other": 83.67,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -5598,8 +5598,8 @@
       "ownership": {
         "directors": 11.55,
         "directors_shares": 6931240.0,
-        "foreign": 1.35,
-        "other": 87.1,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -5935,8 +5935,8 @@
       "ownership": {
         "directors": 51.59,
         "directors_shares": 152471680.0,
-        "foreign": 11.16,
-        "other": 37.25,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -6132,8 +6132,8 @@
       "ownership": {
         "directors": 30.82,
         "directors_shares": 16997715.0,
-        "foreign": 51.1,
-        "other": 18.08,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -6891,8 +6891,8 @@
       "ownership": {
         "directors": 22.03,
         "directors_shares": 20169052.0,
-        "foreign": 27.3,
-        "other": 50.67,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -7060,8 +7060,8 @@
       "ownership": {
         "directors": 11.97,
         "directors_shares": 24290806.0,
-        "foreign": 1.92,
-        "other": 86.11,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -7211,8 +7211,8 @@
       "ownership": {
         "directors": 45.99,
         "directors_shares": 34156161.0,
-        "foreign": 1.42,
-        "other": 52.59,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -7457,8 +7457,8 @@
       "ownership": {
         "directors": 21.24,
         "directors_shares": 56683657.0,
-        "foreign": 10.54,
-        "other": 68.22,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -9046,8 +9046,8 @@
       "ownership": {
         "directors": 68.5,
         "directors_shares": 189953476.0,
-        "foreign": 23.58,
-        "other": 7.92,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -9151,8 +9151,8 @@
       "ownership": {
         "directors": 59.11,
         "directors_shares": 76177922.0,
-        "foreign": 4.13,
-        "other": 36.76,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -9284,8 +9284,8 @@
       "ownership": {
         "directors": 0.97,
         "directors_shares": 2778719.0,
-        "foreign": 3.0,
-        "other": 96.03,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -9820,8 +9820,8 @@
       "ownership": {
         "directors": 4.29,
         "directors_shares": 24262751.0,
-        "foreign": 10.25,
-        "other": 85.46,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -9968,8 +9968,8 @@
       "ownership": {
         "directors": 7.34,
         "directors_shares": 12674508.0,
-        "foreign": 2.53,
-        "other": 90.13,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -10022,8 +10022,8 @@
       "ownership": {
         "directors": 73.06,
         "directors_shares": 43083518.0,
-        "foreign": 0.17,
-        "other": 26.77,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -10254,8 +10254,8 @@
       "ownership": {
         "directors": 5.32,
         "directors_shares": 65685936.0,
-        "foreign": 18.82,
-        "other": 75.86,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -10341,8 +10341,8 @@
       "ownership": {
         "directors": 27.3,
         "directors_shares": 28969306.0,
-        "foreign": 0.63,
-        "other": 72.07,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -10594,8 +10594,8 @@
       "ownership": {
         "directors": 14.36,
         "directors_shares": 170047669.0,
-        "foreign": 11.94,
-        "other": 73.7,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -12366,8 +12366,8 @@
       "ownership": {
         "directors": 9.37,
         "directors_shares": 141106281.0,
-        "foreign": 3.99,
-        "other": 86.64,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -12967,8 +12967,8 @@
       "ownership": {
         "directors": 14.85,
         "directors_shares": 31332572.0,
-        "foreign": 7.14,
-        "other": 78.01,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -13167,8 +13167,8 @@
       "ownership": {
         "directors": 4.28,
         "directors_shares": 7046867.0,
-        "foreign": 7.47,
-        "other": 88.25,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -14003,8 +14003,8 @@
       "ownership": {
         "directors": 33.86,
         "directors_shares": 281116156.0,
-        "foreign": 6.24,
-        "other": 59.9,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -14228,8 +14228,8 @@
       "ownership": {
         "directors": 9.11,
         "directors_shares": 15967912.0,
-        "foreign": 23.78,
-        "other": 67.11,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -14295,8 +14295,8 @@
       "ownership": {
         "directors": 33.38,
         "directors_shares": 55056600.0,
-        "foreign": 0.52,
-        "other": 66.1,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -14428,8 +14428,8 @@
       "ownership": {
         "directors": 14.84,
         "directors_shares": 11873803.0,
-        "foreign": 0.62,
-        "other": 84.54,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -14621,8 +14621,8 @@
       "ownership": {
         "directors": 18.5,
         "directors_shares": 12960999.0,
-        "foreign": 0.82,
-        "other": 80.68,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -14875,8 +14875,8 @@
       "ownership": {
         "directors": 22.96,
         "directors_shares": 49578137.0,
-        "foreign": 5.56,
-        "other": 71.48,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -14942,8 +14942,8 @@
       "ownership": {
         "directors": 23.57,
         "directors_shares": 15216070.0,
-        "foreign": 0.39,
-        "other": 76.04,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -15134,8 +15134,8 @@
       "ownership": {
         "directors": 57.03,
         "directors_shares": 69753752.0,
-        "foreign": 0.91,
-        "other": 42.06,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -15800,8 +15800,8 @@
       "ownership": {
         "directors": 20.73,
         "directors_shares": 13709311.0,
-        "foreign": 7.9,
-        "other": 71.37,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -16187,8 +16187,8 @@
       "ownership": {
         "directors": 49.53,
         "directors_shares": 22564490.0,
-        "foreign": 1.77,
-        "other": 48.7,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -16335,8 +16335,8 @@
       "ownership": {
         "directors": 36.26,
         "directors_shares": 17765783.0,
-        "foreign": 67.98,
-        "other": 0.0,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -16461,8 +16461,8 @@
       "ownership": {
         "directors": 55.24,
         "directors_shares": 106054483.0,
-        "foreign": 2.58,
-        "other": 42.18,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -16554,8 +16554,8 @@
       "ownership": {
         "directors": 65.58,
         "directors_shares": 24384062.0,
-        "foreign": 0.9,
-        "other": 33.52,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -16879,8 +16879,8 @@
       "ownership": {
         "directors": 9.36,
         "directors_shares": 29511263.0,
-        "foreign": 8.27,
-        "other": 82.37,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -17206,8 +17206,8 @@
       "ownership": {
         "directors": 12.23,
         "directors_shares": 41344028.0,
-        "foreign": 6.93,
-        "other": 80.84,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -17459,8 +17459,8 @@
       "ownership": {
         "directors": 6.97,
         "directors_shares": 19992956.0,
-        "foreign": 35.56,
-        "other": 57.47,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -17851,8 +17851,8 @@
       "ownership": {
         "directors": 4.77,
         "directors_shares": 17470031.0,
-        "foreign": 4.02,
-        "other": 91.21,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -18104,8 +18104,8 @@
       "ownership": {
         "directors": 24.58,
         "directors_shares": 129512677.0,
-        "foreign": 16.61,
-        "other": 58.81,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -18744,8 +18744,8 @@
       "ownership": {
         "directors": 20.5,
         "directors_shares": 8991000.0,
-        "foreign": 0.84,
-        "other": 78.66,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -19395,8 +19395,8 @@
       "ownership": {
         "directors": 8.1,
         "directors_shares": 12258852.0,
-        "foreign": 12.17,
-        "other": 79.73,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -19736,8 +19736,8 @@
       "ownership": {
         "directors": 24.01,
         "directors_shares": 18583672.0,
-        "foreign": 29.2,
-        "other": 46.79,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -20210,8 +20210,8 @@
       "ownership": {
         "directors": 26.79,
         "directors_shares": 9679619.0,
-        "foreign": 12.24,
-        "other": 60.97,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -20463,8 +20463,8 @@
       "ownership": {
         "directors": 12.07,
         "directors_shares": 22732312.0,
-        "foreign": 3.78,
-        "other": 84.15,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -20713,8 +20713,8 @@
       "ownership": {
         "directors": 29.18,
         "directors_shares": 101316904.0,
-        "foreign": 2.19,
-        "other": 68.63,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -21119,8 +21119,8 @@
       "ownership": {
         "directors": 21.56,
         "directors_shares": 8675200.0,
-        "foreign": 15.64,
-        "other": 62.8,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -21418,8 +21418,8 @@
       "ownership": {
         "directors": 40.83,
         "directors_shares": 26947375.0,
-        "foreign": 1.05,
-        "other": 58.12,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -21806,8 +21806,8 @@
       "ownership": {
         "directors": 25.67,
         "directors_shares": 32012389.0,
-        "foreign": 2.94,
-        "other": 71.39,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -22094,8 +22094,8 @@
       "ownership": {
         "directors": 25.54,
         "directors_shares": 22574867.0,
-        "foreign": 2.59,
-        "other": 71.87,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -22167,8 +22167,8 @@
       "ownership": {
         "directors": 62.86,
         "directors_shares": 49551308.0,
-        "foreign": 5.62,
-        "other": 31.52,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -22413,8 +22413,8 @@
       "ownership": {
         "directors": 13.88,
         "directors_shares": 228202486.0,
-        "foreign": 38.62,
-        "other": 47.5,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -22652,8 +22652,8 @@
       "ownership": {
         "directors": 11.32,
         "directors_shares": 16560720.0,
-        "foreign": 3.33,
-        "other": 85.35,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -22709,8 +22709,8 @@
       "ownership": {
         "directors": 18.35,
         "directors_shares": 240685420.0,
-        "foreign": 3.63,
-        "other": 78.02,
+        "foreign": null,
+        "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
