@@ -471,6 +471,165 @@ def current_dividend_rows(session):
     return output
 
 
+def finmind_year(value, fallback_date=None):
+    text = normalize_text(value)
+    match = re.search(r"(\\d{3,4})", text)
+    if match:
+        year = int(match.group(1))
+        return year + 1911 if year < 300 else year
+    if fallback_date:
+        match = re.match(r"(\\d{4})", str(fallback_date))
+        if match:
+            return int(match.group(1))
+    return None
+
+def fetch_finmind_history(session, items, cache, max_requests=250):
+    """Fetch per-symbol historical EPS/dividends, storing derived annual values only."""
+    base = "https://api.finmindtrade.com/api/v4/data"
+    token = os.getenv("FINMIND_TOKEN")
+    processed = cache.setdefault("processed", {})
+    eps_cache = cache.setdefault("eps", {})
+    dividend_cache = cache.setdefault("dividends", {})
+    today = datetime.now(TZ).date().isoformat()
+    symbols = sorted({code_text(item.get("code")) for item in items if code_text(item.get("code"))})
+    used = 0
+    successes = {"eps": 0, "dividends": 0}
+    empty = {"eps": 0, "dividends": 0}
+    errors = 0
+
+    for code in symbols:
+        for dataset, kind, start_date in (
+            ("TaiwanStockFinancialStatements", "eps", "2013-01-01"),
+            ("TaiwanStockDividend", "dividends", "2005-01-01"),
+        ):
+            key = f"finmind:{kind}:{code}"
+            state = processed.get(key) or {}
+            if state.get("status") == "ok":
+                continue
+            if recent_attempt(processed, key, days=7):
+                continue
+            if used >= max_requests:
+                print(f"[fundamentals] FinMind request budget reached ({used}/{max_requests}); remaining codes will continue next scheduled run")
+                cache_write(cache)
+                print(f"[fundamentals] FinMind partial: requests={used}, EPS symbols={successes['eps']}, dividend symbols={successes['dividends']}, empty={empty}, errors={errors}")
+                return
+
+            params = {
+                "dataset": dataset,
+                "data_id": code,
+                "start_date": start_date,
+                "end_date": today,
+            }
+            if token:
+                params["token"] = token
+            try:
+                response = session.get(base, params=params, timeout=25)
+                response.raise_for_status()
+                payload = response.json()
+                if payload.get("status") not in (None, 200):
+                    raise RuntimeError(str(payload.get("msg") or payload.get("message") or payload.get("status"))[:200])
+                rows = payload.get("data") or []
+                if not isinstance(rows, list):
+                    raise RuntimeError("FinMind data 欄位格式不正確")
+
+                if kind == "eps":
+                    years = {}
+                    for row in rows:
+                        if not isinstance(row, dict):
+                            continue
+                        report_date = normalize_text(row.get("date"))
+                        # FinMind's EPS row is reported at quarter end; 12/31 is the full-year report.
+                        if not re.match(r"^\\d{4}-12-31$", report_date):
+                            continue
+                        row_type = normalize_text(row.get("type"))
+                        origin = normalize_text(row.get("origin_name"))
+                        if row_type.upper() != "EPS" and "基本每股盈餘" not in origin:
+                            continue
+                        value = number(row.get("value"))
+                        if value is None:
+                            continue
+                        year = int(report_date[:4])
+                        years[str(year)] = {
+                            "year": year,
+                            "value": value,
+                            "source": "FinMind TaiwanStockFinancialStatements",
+                            "report_date": report_date,
+                        }
+                    if years:
+                        target = eps_cache.setdefault(code, {})
+                        target.update(years)
+                        successes["eps"] += 1
+                        processed[key] = {
+                            "status": "ok", "rows": len(rows), "years": sorted(years),
+                            "attempted_at": datetime.now(TZ).isoformat(timespec="seconds")
+                        }
+                    else:
+                        empty["eps"] += 1
+                        processed[key] = {
+                            "status": "empty", "rows": len(rows),
+                            "attempted_at": datetime.now(TZ).isoformat(timespec="seconds")
+                        }
+                else:
+                    grouped = {}
+                    seen = set()
+                    for row in rows:
+                        if not isinstance(row, dict):
+                            continue
+                        year = finmind_year(row.get("year"), row.get("date"))
+                        if year is None:
+                            continue
+                        cash = number(row.get("CashEarningsDistribution"))
+                        stock = number(row.get("StockEarningsDistribution"))
+                        if cash is None and stock is None:
+                            continue
+                        cash = cash or 0.0
+                        stock = stock or 0.0
+                        token_key = (year, normalize_text(row.get("date")), cash, stock)
+                        if token_key in seen:
+                            continue
+                        seen.add(token_key)
+                        record = grouped.setdefault(str(year), {
+                            "year": year, "cash": 0.0, "stock": 0.0, "total": 0.0,
+                            "source": "FinMind TaiwanStockDividend"
+                        })
+                        record["cash"] += cash
+                        record["stock"] += stock
+                    for record in grouped.values():
+                        record["total"] = round(record["cash"] + record["stock"], 6)
+                    if grouped:
+                        target = dividend_cache.setdefault(code, {})
+                        for year, record in grouped.items():
+                            # Retain official TWSE/TPEx rows if that same year is already present.
+                            previous = target.get(year)
+                            if not previous or "TWSE" not in str(previous.get("source")) and "TPEx" not in str(previous.get("source")):
+                                target[year] = record
+                        successes["dividends"] += 1
+                        processed[key] = {
+                            "status": "ok", "rows": len(rows), "years": sorted(grouped, key=int),
+                            "attempted_at": datetime.now(TZ).isoformat(timespec="seconds")
+                        }
+                    else:
+                        empty["dividends"] += 1
+                        processed[key] = {
+                            "status": "empty", "rows": len(rows),
+                            "attempted_at": datetime.now(TZ).isoformat(timespec="seconds")
+                        }
+            except Exception as exc:
+                errors += 1
+                processed[key] = {
+                    "status": "retry", "error": str(exc)[:240],
+                    "attempted_at": datetime.now(TZ).isoformat(timespec="seconds")
+                }
+                print(f"[fundamentals] FinMind {kind} {code} unavailable: {exc}")
+            used += 1
+            if used % 20 == 0:
+                cache_write(cache)
+            time.sleep(0.25)
+
+    cache_write(cache)
+    print(f"[fundamentals] FinMind complete: requests={used}, EPS symbols={successes['eps']}, dividend symbols={successes['dividends']}, empty={empty}, errors={errors}, token={'yes' if token else 'no'}")
+
+
 def holdings_sources(session):
     sources = [
         ("TWSE 公發公司董監持股", f"{TWSE}/opendata/t187ap11_P"),
@@ -567,6 +726,9 @@ def enrich_items(items):
     for code, profile in profiles.items():
         cache.setdefault("profiles", {})[code] = profile
 
+    # Backfill per-symbol historical annual EPS/dividends from FinMind (personal non-commercial use).
+    fetch_finmind_history(session, items, cache, max_requests=250)
+    # Current official TWSE/TPEx OpenAPI snapshots take precedence over the third-party history cache.
     fetch_eps_openapi(session, cache)
 
     current_dividends = current_dividend_rows(session)
