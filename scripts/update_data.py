@@ -94,7 +94,7 @@ def main():
     except Exception as error:
         print(f"Fundamental data enrichment failed; preserving IPO calendar: {error}", file=sys.stderr)
     output = {"updated_at":datetime.now(TZ).strftime("%Y-%m-%d %H:%M:%S %Z"),
-      "source":"TWSE 公開申購公告＋公開行情介面；基本面歷史資料待整合","items":items}
+      "source":"TWSE/TPEx 公開申購與行情資料；年度 EPS：MOPS 個股年度財報；歷年股利：TWSE/TPEx OpenAPI 與 FinMind","items":items}
     os.makedirs("data", exist_ok=True)
     temporary = "data/data.json.tmp"
     with open(temporary, "w", encoding="utf-8") as file: json.dump(output, file, ensure_ascii=False, indent=2)
