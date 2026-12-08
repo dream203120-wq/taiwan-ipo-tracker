@@ -51,7 +51,7 @@ function currentYearItems(){
  const year=Number(new Intl.DateTimeFormat("en",{timeZone:"Asia/Taipei",year:"numeric"}).format(new Date()));
  return all.filter(x=>{
   const date=String(x.draw_date||x.subscribe_start||x.listing_date||"");
-  const match=date.match(/^(\\d{4})/);
+  const match=date.match(/^(\d{4})/);
   return match&&Number(match[1])>=year;
  });
 }
