@@ -148,6 +148,7 @@ def recent_attempt(processed, key, days=7):
 
 def profile_records(session):
     sources = [
+        ("TWSE 上市公司基本資料", f"{TWSE}/opendata/t187ap03_L"),
         ("TWSE 公開發行公司基本資料", f"{TWSE}/opendata/t187ap03_P"),
         ("TPEx 上櫃公司基本資料", f"{TPEX}/mopsfin_t187ap03_O"),
         ("TPEx 興櫃公司基本資料", f"{TPEX}/mopsfin_t187ap03_R"),
@@ -186,6 +187,47 @@ def profile_records(session):
             # Preserve a useful field from earlier sources when the later source is blank.
             merged[code] = {k: (v if v not in (None, "") else previous.get(k)) for k, v in candidate.items()}
     return merged
+
+def fetch_eps_openapi(session, cache):
+    sources = [
+        ("TWSE 上市公司 EPS", f"{TWSE}/opendata/t187ap14_L"),
+        ("TPEx 上櫃公司 EPS", f"{TPEX}/mopsfin_t187ap14_O"),
+    ]
+    eps_cache = cache.setdefault("eps", {})
+    for source, url in sources:
+        try:
+            rows = fetch_json(session, url)
+        except Exception as exc:
+            print(f"[fundamentals] EPS source unavailable ({source}): {exc}")
+            continue
+        periods = set()
+        count = 0
+        for row in rows:
+            code = code_text(first_value(row, ["公司代號", "證券代號", "股票代號", "SecuritiesCompanyCode"]))
+            raw_year = number(first_value(row, ["年度", "財報年度", "year"]))
+            raw_quarter = number(first_value(row, ["季別", "季度", "season"]))
+            eps_value = number(first_value(row, ["基本每股盈餘(元)", "基本每股盈餘（元）", "基本每股盈餘", "EPS"]))
+            if not code or raw_year is None or eps_value is None:
+                continue
+            year = int(raw_year)
+            if year < 300:
+                year += 1911
+            # Q4 reports carry cumulative full-year basic EPS; Q1-Q3 are not annual EPS.
+            if raw_quarter is not None and int(raw_quarter) != 4:
+                continue
+            record = {
+                "year": year, "value": eps_value,
+                "name": first_value(row, ["公司名稱", "公司簡稱", "證券名稱"]),
+                "source": source,
+                "report_quarter": 4 if raw_quarter is not None else None,
+                "report_date": first_value(row, ["出表日期", "資料日期"])
+            }
+            eps_cache.setdefault(code, {})[str(year)] = record
+            periods.add((year, int(raw_quarter) if raw_quarter is not None else 0))
+            count += 1
+        print(f"[fundamentals] EPS source {source}: rows={len(rows)} annual_records={count} periods={sorted(periods)}")
+    cache_write(cache)
+
 
 def parse_mops_eps(html_text, year):
     parser = Tables()
@@ -383,14 +425,14 @@ def current_dividend_rows(session):
         print(f"[fundamentals] current dividend source {source}: {len(rows)} rows")
         by_period = {}
         for row in rows:
-            code = code_text(first_value(row, ["公司代號", "證券代號", "股票代號", "Code"]))
+            code = code_text(first_value(row, ["公司代號", "證券代號", "股票代號", "SecuritiesCompanyCode"]))
             roc_year = number(first_value(row, ["股利年度", "年度"]))
             if not code or roc_year is None:
                 continue
             year = int(roc_year) + (1911 if roc_year < 300 else 0)
             period = normalize_text(first_value(row, ["股利所屬年(季)度", "期別", "股利所屬期間"]) or "年度")
-            cash = 0.0
-            stock = 0.0
+            cash_values = []
+            stock_values = []
             for key, raw in row.items():
                 label = normalize_text(key)
                 if "/股" not in label and "元/股" not in label and "元／股" not in label:
@@ -398,10 +440,12 @@ def current_dividend_rows(session):
                 value = number(raw)
                 if value is None:
                     continue
-                if "現金股利" in label or ("現金" in label and ("股利" in label or "發放" in label)):
-                    cash += value
-                elif "轉增資配股" in label or "盈餘配股" in label or "公積配股" in label or "股票股利" in label:
-                    stock += value
+                if "現金" in label and ("股利" in label or "發放" in label):
+                    cash_values.append(value)
+                elif "配股" in label or "股票股利" in label:
+                    stock_values.append(value)
+            if not cash_values and not stock_values:
+                continue
             progress = normalize_text(first_value(row, ["決議（擬議）進度", "決議(擬議)進度", "決議進度"]) or "")
             date = normalize_text(first_value(row, ["出表日期", "資料日期"]) or "")
             priority = 3 if "股東會確認" in progress else 2 if "董事會決議" in progress else 1
@@ -409,7 +453,8 @@ def current_dividend_rows(session):
             existing = by_period.get(token)
             if existing is None or (priority, date) >= (existing["priority"], existing["date"]):
                 by_period[token] = {
-                    "priority": priority, "date": date, "cash": cash, "stock": stock,
+                    "priority": priority, "date": date,
+                    "cash": sum(cash_values), "stock": sum(stock_values),
                     "name": first_value(row, ["公司名稱", "公司簡稱", "證券名稱"])
                 }
         grouped = {}
@@ -424,6 +469,7 @@ def current_dividend_rows(session):
             record["total"] = record["cash"] + record["stock"]
             output.setdefault(code, {})[str(year)] = record
     return output
+
 
 def holdings_sources(session):
     sources = [
@@ -521,11 +567,15 @@ def enrich_items(items):
     for code, profile in profiles.items():
         cache.setdefault("profiles", {})[code] = profile
 
-    fetch_annual_eps(session, cache)
-    fetch_annual_dividends(session, cache)
-    cache_write(cache)
+    fetch_eps_openapi(session, cache)
 
     current_dividends = current_dividend_rows(session)
+    dividends_cache = cache.setdefault("dividends", {})
+    for code, years in current_dividends.items():
+        per_code = dividends_cache.setdefault(code, {})
+        for year, record in years.items():
+            per_code[year] = record
+    cache_write(cache)
     historical_dividends = cache.get("dividends", {})
     eps_history = cache.get("eps", {})
     director_shares, ownership_dates = holdings_sources(session)
