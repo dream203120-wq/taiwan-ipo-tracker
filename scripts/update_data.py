@@ -1,6 +1,7 @@
 import json, os, re, sys, time
 from datetime import datetime, timezone, timedelta
 import requests
+from ipo_fundamentals import enrich_items
 
 TZ = timezone(timedelta(hours=8))
 YEAR = datetime.now(TZ).year
@@ -88,6 +89,10 @@ def main():
                 item["spread"] = round(price-item["offer_price"], 2)
                 item["premium"] = round((price-item["offer_price"])/item["offer_price"]*100, 2) if item["offer_price"] else None
             time.sleep(0.15)
+    try:
+        items = enrich_items(items)
+    except Exception as error:
+        print(f"Fundamental data enrichment failed; preserving IPO calendar: {error}", file=sys.stderr)
     output = {"updated_at":datetime.now(TZ).strftime("%Y-%m-%d %H:%M:%S %Z"),
       "source":"TWSE 公開申購公告＋公開行情介面；基本面歷史資料待整合","items":items}
     os.makedirs("data", exist_ok=True)
