@@ -508,13 +508,17 @@ def annual_eps_from_mops_result(payload, gregorian_year):
         raise RuntimeError("MOPS 年度財報標題缺少會計項目欄")
 
     roc_year = gregorian_year - 1911
-    annual_tag = f"{roc_year}年度"
+    annual_tags = (
+        f"{roc_year}年度",
+        f"{roc_year}年01月01日至{roc_year}年12月31日",
+        f"{roc_year}年1月1日至{roc_year}年12月31日"
+    )
     candidates = []
     for i, title in enumerate(titles):
         compact = title.replace(" ", "")
-        if annual_tag not in compact or "%" in compact:
+        if not any(tag in compact for tag in annual_tags) or "%" in compact:
             continue
-        # In annual Q4 statements, prefer the explicitly labelled annual amount column.
+        # Q4 individual statements expose the full-year cumulative column alongside the standalone quarter.
         priority = 2 if ("金額" in compact or compact.endswith("年度")) else 1
         candidates.append((priority, i))
     if not candidates:
