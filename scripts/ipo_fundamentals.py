@@ -1,0 +1,545 @@
+import json
+import os
+import re
+import time
+from datetime import datetime, timezone, timedelta
+from html.parser import HTMLParser
+
+import requests
+
+TZ = timezone(timedelta(hours=8))
+CACHE_PATH = os.path.join("data", "ipo_fundamentals_history.json")
+TWSE = "https://openapi.twse.com.tw/v1"
+TPEX = "https://www.tpex.org.tw/openapi/v1"
+MOPS_FIN = "https://mops.twse.com.tw/mops/web/ajax_t163sb04"
+MOPS_DIV = "https://mops.twse.com.tw/server-java/t05st09sub"
+USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36"
+
+INDUSTRIES = {
+    "01":"水泥工業","02":"食品工業","03":"塑膠工業","04":"紡織纖維","05":"電機機械",
+    "06":"電器電纜","08":"玻璃陶瓷","09":"造紙工業","10":"鋼鐵工業","11":"橡膠工業",
+    "12":"汽車工業","14":"建材營造","15":"航運業","16":"觀光餐旅","17":"金融保險",
+    "18":"貿易百貨","19":"綜合","20":"其他","21":"化學工業","22":"生技醫療",
+    "23":"油電燃氣","24":"半導體業","25":"電腦及週邊設備","26":"光電業",
+    "27":"通信網路業","28":"電子零組件業","29":"電子通路業","30":"資訊服務業",
+    "31":"其他電子業","32":"文化創意業","33":"農業科技業","34":"電子商務",
+    "35":"綠能環保","36":"數位雲端","37":"運動休閒","38":"居家生活"
+}
+
+class Tables(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.tables = []
+        self.table = None
+        self.row = None
+        self.cell = None
+
+    def handle_starttag(self, tag, attrs):
+        tag = tag.lower()
+        if tag == "table":
+            self.table = []
+        elif tag == "tr" and self.table is not None:
+            self.row = []
+        elif tag in ("td", "th") and self.row is not None:
+            self.cell = []
+
+    def handle_data(self, data):
+        if self.cell is not None:
+            self.cell.append(data)
+
+    def handle_entityref(self, name):
+        if self.cell is not None:
+            self.cell.append(" ")
+
+    def handle_endtag(self, tag):
+        tag = tag.lower()
+        if tag in ("td", "th") and self.cell is not None:
+            self.row.append(normalize_text("".join(self.cell)))
+            self.cell = None
+        elif tag == "tr" and self.row is not None:
+            if self.table is not None:
+                self.table.append(self.row)
+            self.row = None
+        elif tag == "table" and self.table is not None:
+            if self.table:
+                self.tables.append(self.table)
+            self.table = None
+
+def normalize_text(value):
+    return re.sub(r"\s+", " ", str(value or "").replace("\xa0", " ")).strip()
+
+def number(value):
+    text = normalize_text(value).replace(",", "").replace("元", "").replace("%", "")
+    if text in ("", "--", "-", "－", "N/A", "nan", "None"):
+        return None
+    try:
+        result = float(text)
+        return result if result == result and abs(result) != float("inf") else None
+    except (TypeError, ValueError):
+        return None
+
+def code_text(value):
+    text = normalize_text(value).upper()
+    return text if re.fullmatch(r"[0-9A-Z]{3,8}", text) else None
+
+def first_value(row, names):
+    for name in names:
+        value = row.get(name)
+        if value is not None and normalize_text(value) not in ("", "--", "-", "－"):
+            return value
+    return None
+
+def json_rows(payload):
+    if isinstance(payload, list):
+        return [r for r in payload if isinstance(r, dict)]
+    if isinstance(payload, dict):
+        for key in ("data", "items", "result", "aaData"):
+            value = payload.get(key)
+            if isinstance(value, list):
+                if value and isinstance(value[0], dict):
+                    return value
+                fields = payload.get("fields")
+                if isinstance(fields, list):
+                    return [dict(zip(fields, row)) for row in value if isinstance(row, (list, tuple))]
+        return []
+    return []
+
+def fetch_json(session, url, params=None):
+    response = session.get(url, params=params, timeout=35)
+    response.raise_for_status()
+    payload = response.json()
+    rows = json_rows(payload)
+    if not rows:
+        raise RuntimeError(f"JSON endpoint returned no rows: {url}")
+    return rows
+
+def cache_read():
+    try:
+        with open(CACHE_PATH, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        if isinstance(data, dict):
+            data.setdefault("profiles", {})
+            data.setdefault("eps", {})
+            data.setdefault("dividends", {})
+            data.setdefault("processed", {})
+            return data
+    except (OSError, ValueError):
+        pass
+    return {"updated_at": None, "profiles": {}, "eps": {}, "dividends": {}, "processed": {}}
+
+def cache_write(cache):
+    os.makedirs("data", exist_ok=True)
+    cache["updated_at"] = datetime.now(TZ).strftime("%Y-%m-%d %H:%M:%S UTC+08:00")
+    temp = CACHE_PATH + ".tmp"
+    with open(temp, "w", encoding="utf-8") as f:
+        json.dump(cache, f, ensure_ascii=False, indent=2)
+    os.replace(temp, CACHE_PATH)
+
+def recent_attempt(processed, key, days=7):
+    info = processed.get(key) or {}
+    when = info.get("attempted_at")
+    if not when:
+        return False
+    try:
+        at = datetime.fromisoformat(when)
+        return datetime.now(TZ) - at < timedelta(days=days)
+    except ValueError:
+        return False
+
+def profile_records(session):
+    sources = [
+        ("TWSE 公開發行公司基本資料", f"{TWSE}/opendata/t187ap03_P"),
+        ("TPEx 上櫃公司基本資料", f"{TPEX}/mopsfin_t187ap03_O"),
+        ("TPEx 興櫃公司基本資料", f"{TPEX}/mopsfin_t187ap03_R"),
+    ]
+    merged = {}
+    for source, url in sources:
+        try:
+            rows = fetch_json(session, url)
+        except Exception as exc:
+            print(f"[fundamentals] profile source unavailable ({source}): {exc}")
+            continue
+        print(f"[fundamentals] profile source {source}: {len(rows)} rows")
+        for row in rows:
+            code = code_text(first_value(row, ["公司代號", "證券代號", "股票代號", "Code"]))
+            if not code:
+                continue
+            industry_code = normalize_text(first_value(row, ["產業別", "產業類別", "Industry"]))
+            industry = INDUSTRIES.get(industry_code, f"產業代碼 {industry_code}" if industry_code else None)
+            capital = number(first_value(row, ["實收資本額", "實收資本額(元)", "實收資本額（元）"]))
+            shares = number(first_value(row, ["已發行普通股數或TDR原股發行股數", "已發行普通股數", "普通股發行股數", "發行股數"]))
+            business = first_value(row, ["主要營業項目", "營業項目", "主要商品及服務", "主要產品", "所營事業"])
+            candidate = {
+                "name": first_value(row, ["公司名稱", "公司簡稱", "證券名稱", "股票名稱"]),
+                "industry": industry,
+                "industry_code": industry_code or None,
+                "capital": capital,
+                "shares_outstanding": shares,
+                "auditor": first_value(row, ["簽證會計師事務所", "會計師事務所"]),
+                "business": business,
+                "profile_date": first_value(row, ["出表日期", "資料日期", "資料年月"]),
+                "profile_source": source
+            }
+            previous = merged.get(code, {})
+            # Preserve a useful field from earlier sources when the later source is blank.
+            merged[code] = {k: (v if v not in (None, "") else previous.get(k)) for k, v in candidate.items()}
+    return merged
+
+def parse_mops_eps(html_text, year):
+    parser = Tables()
+    parser.feed(html_text)
+    found = {}
+    for table in parser.tables:
+        for pos, header in enumerate(table):
+            if not any("公司代號" in h for h in header):
+                continue
+            code_i = next(i for i, h in enumerate(header) if "公司代號" in h)
+            name_i = next((i for i, h in enumerate(header) if "公司名稱" in h), None)
+            eps_i = next((i for i, h in enumerate(header) if "基本每股盈餘" in h or h.strip() == "每股盈餘"), None)
+            if eps_i is None:
+                continue
+            for row in table[pos + 1:]:
+                if max(code_i, eps_i, name_i or 0) >= len(row):
+                    continue
+                code = code_text(row[code_i])
+                eps = number(row[eps_i])
+                if not code or eps is None:
+                    continue
+                name = row[name_i] if name_i is not None else None
+                found[code] = {"year": int(year), "value": eps, "name": name, "source": "MOPS 年度第4季綜合損益表"}
+            break
+    return found
+
+def fetch_annual_eps(session, cache):
+    end_year = datetime.now(TZ).year - 1  # The latest completed fiscal year.
+    start_year = 2013  # IFRS quarterly summary series.
+    processed = cache.setdefault("processed", {})
+    eps_cache = cache.setdefault("eps", {})
+    for year in range(start_year, end_year + 1):
+        roc_year = year - 1911
+        for typek in ("sii", "otc", "rotc"):
+            key = f"eps:{year}:{typek}"
+            info = processed.get(key) or {}
+            if info.get("status") == "ok" or recent_attempt(processed, key):
+                continue
+            form = {
+                "encodeURIComponent": "1", "step": "1", "firstin": "1", "off": "1",
+                "isQuery": "Y", "TYPEK": typek, "year": str(roc_year), "season": "04"
+            }
+            try:
+                response = session.post(
+                    MOPS_FIN, data=form, timeout=45,
+                    headers={"Content-Type": "application/x-www-form-urlencoded",
+                             "Referer": "https://mopsov.twse.com.tw/",
+                             "Accept": "text/html,*/*"}
+                )
+                response.raise_for_status()
+                text = response.content.decode("utf-8", errors="replace")
+                if "FOR SECURITY REASONS" in text or "安全性考量" in text or len(text) < 1000:
+                    raise RuntimeError("MOPS 回應為安全檢查頁或空白頁")
+                values = parse_mops_eps(text, year)
+                if not values:
+                    raise RuntimeError("MOPS 年度財報頁未找到可辨識的公司代號與基本每股盈餘欄位")
+                for code, value in values.items():
+                    eps_cache.setdefault(code, {})[str(year)] = value
+                processed[key] = {
+                    "status": "ok", "rows": len(values),
+                    "attempted_at": datetime.now(TZ).isoformat(timespec="seconds")
+                }
+                print(f"[fundamentals] annual EPS {year} {typek}: {len(values)} companies")
+            except Exception as exc:
+                processed[key] = {
+                    "status": "retry", "error": str(exc)[:240],
+                    "attempted_at": datetime.now(TZ).isoformat(timespec="seconds")
+                }
+                print(f"[fundamentals] annual EPS unavailable {year} {typek}: {exc}")
+            cache_write(cache)
+            time.sleep(2.0)
+
+def parse_mops_dividend(html_text, default_year):
+    parser = Tables()
+    parser.feed(html_text)
+    found = {}
+    for table in parser.tables:
+        for pos, header in enumerate(table):
+            code_i = next((i for i, h in enumerate(header) if ("公司代號" in h or "股票代號" in h or "證券代號" in h)), None)
+            if code_i is None:
+                continue
+            cash_i = next((i for i, h in enumerate(header) if "現金股利" in h and "總金額" not in h and "總額" not in h), None)
+            stock_is = [i for i, h in enumerate(header) if ("盈餘配股" in h or "公積配股" in h or "股票股利" in h) and "總股數" not in h]
+            if cash_i is None and not stock_is:
+                continue
+            year_i = next((i for i, h in enumerate(header) if "年度" in h), None)
+            name_i = next((i for i, h in enumerate(header) if "公司名稱" in h or "股票名稱" in h), None)
+            for row in table[pos + 1:]:
+                if code_i >= len(row):
+                    continue
+                code = code_text(row[code_i])
+                if not code:
+                    continue
+                year = default_year
+                if year_i is not None and year_i < len(row):
+                    parsed_year = number(row[year_i])
+                    if parsed_year and 1900 < parsed_year < 3000:
+                        year = int(parsed_year)
+                    elif parsed_year and parsed_year < 300:
+                        year = int(parsed_year) + 1911
+                cash = number(row[cash_i]) if cash_i is not None and cash_i < len(row) else 0.0
+                stock_values = [number(row[i]) for i in stock_is if i < len(row)]
+                stock = sum(v for v in stock_values if v is not None) if stock_values else 0.0
+                if cash is None and all(v is None for v in stock_values):
+                    continue
+                item = found.setdefault(code, {}).setdefault(str(year), {
+                    "year": int(year), "cash": 0.0, "stock": 0.0, "total": 0.0,
+                    "name": row[name_i] if name_i is not None and name_i < len(row) else None,
+                    "source": "MOPS 股利分派年度彙總"
+                })
+                item["cash"] += cash or 0.0
+                item["stock"] += stock
+                item["total"] = item["cash"] + item["stock"]
+            break
+    return found
+
+def fetch_annual_dividends(session, cache):
+    end_year = datetime.now(TZ).year - 1
+    start_year = 2002
+    processed = cache.setdefault("processed", {})
+    dividends_cache = cache.setdefault("dividends", {})
+    for year in range(start_year, end_year + 1):
+        roc_year = year - 1911
+        for typek in ("sii", "otc"):
+            key = f"dividend:{year}:{typek}"
+            info = processed.get(key) or {}
+            if info.get("status") == "ok" or recent_attempt(processed, key):
+                continue
+            try:
+                response = session.get(
+                    MOPS_DIV, params={"step": "1", "TYPEK": typek, "YEAR": str(roc_year)},
+                    timeout=45,
+                    headers={"User-Agent": USER_AGENT, "Referer": "https://mops.twse.com.tw/mops/web/t05st09",
+                             "Accept": "text/html,*/*"}
+                )
+                response.raise_for_status()
+                text = response.content.decode("utf-8", errors="replace")
+                if "FOR SECURITY REASONS" in text or "安全性考量" in text or len(text) < 500:
+                    raise RuntimeError("MOPS 股利回應為安全檢查頁或空白頁")
+                values = parse_mops_dividend(text, year)
+                if not values:
+                    raise RuntimeError("MOPS 股利頁未找到可辨識的公司代號與股利欄位")
+                for code, years in values.items():
+                    per_code = dividends_cache.setdefault(code, {})
+                    for y, item in years.items():
+                        per_code[y] = item
+                processed[key] = {
+                    "status": "ok", "rows": sum(len(v) for v in values.values()),
+                    "attempted_at": datetime.now(TZ).isoformat(timespec="seconds")
+                }
+                print(f"[fundamentals] annual dividends {year} {typek}: {sum(len(v) for v in values.values())} company-years")
+            except Exception as exc:
+                processed[key] = {
+                    "status": "retry", "error": str(exc)[:240],
+                    "attempted_at": datetime.now(TZ).isoformat(timespec="seconds")
+                }
+                print(f"[fundamentals] annual dividends unavailable {year} {typek}: {exc}")
+            cache_write(cache)
+            time.sleep(2.0)
+
+def current_dividend_rows(session):
+    sources = [
+        ("TWSE 股利分派", f"{TWSE}/opendata/t187ap45_L"),
+        ("TPEx 股利分派", f"{TPEX}/mopsfin_t187ap39_O"),
+    ]
+    output = {}
+    for source, url in sources:
+        try:
+            rows = fetch_json(session, url)
+        except Exception as exc:
+            print(f"[fundamentals] current dividend source unavailable ({source}): {exc}")
+            continue
+        print(f"[fundamentals] current dividend source {source}: {len(rows)} rows")
+        by_period = {}
+        for row in rows:
+            code = code_text(first_value(row, ["公司代號", "證券代號", "股票代號", "Code"]))
+            roc_year = number(first_value(row, ["股利年度", "年度"]))
+            if not code or roc_year is None:
+                continue
+            year = int(roc_year) + (1911 if roc_year < 300 else 0)
+            period = normalize_text(first_value(row, ["股利所屬年(季)度", "期別", "股利所屬期間"]) or "年度")
+            cash = 0.0
+            stock = 0.0
+            for key, raw in row.items():
+                label = normalize_text(key)
+                if "/股" not in label and "元/股" not in label and "元／股" not in label:
+                    continue
+                value = number(raw)
+                if value is None:
+                    continue
+                if "現金股利" in label or ("現金" in label and "股利" in label):
+                    cash += value
+                elif "轉增資配股" in label or "盈餘配股" in label or "公積配股" in label or "股票股利" in label:
+                    stock += value
+            progress = normalize_text(first_value(row, ["決議（擬議）進度", "決議(擬議)進度", "決議進度"]) or "")
+            date = normalize_text(first_value(row, ["出表日期", "資料日期"]) or "")
+            priority = 3 if "股東會確認" in progress else 2 if "董事會決議" in progress else 1
+            token = (code, year, period)
+            existing = by_period.get(token)
+            if existing is None or (priority, date) >= (existing["priority"], existing["date"]):
+                by_period[token] = {
+                    "priority": priority, "date": date, "cash": cash, "stock": stock,
+                    "name": first_value(row, ["公司名稱", "公司簡稱", "證券名稱"])
+                }
+        grouped = {}
+        for (code, year, period), item in by_period.items():
+            record = grouped.setdefault((code, year), {
+                "year": year, "cash": 0.0, "stock": 0.0, "total": 0.0,
+                "name": item["name"], "source": source
+            })
+            record["cash"] += item["cash"]
+            record["stock"] += item["stock"]
+        for (code, year), record in grouped.items():
+            record["total"] = record["cash"] + record["stock"]
+            output.setdefault(code, {})[str(year)] = record
+    return output
+
+def holdings_sources(session):
+    sources = [
+        ("TWSE 公發公司董監持股", f"{TWSE}/opendata/t187ap11_P"),
+        ("TPEx 上櫃董監持股", f"{TPEX}/mopsfin_t187ap11_O"),
+        ("TPEx 興櫃董監持股", f"{TPEX}/mopsfin_t187ap11_R"),
+    ]
+    holdings = {}
+    dates = {}
+    for source, url in sources:
+        try:
+            rows = fetch_json(session, url)
+        except Exception as exc:
+            print(f"[fundamentals] holdings source unavailable ({source}): {exc}")
+            continue
+        print(f"[fundamentals] holdings source {source}: {len(rows)} rows")
+        for row in rows:
+            code = code_text(first_value(row, ["公司代號", "證券代號", "股票代號", "Code"]))
+            title = normalize_text(first_value(row, ["職稱", "職務"]) or "")
+            name = normalize_text(first_value(row, ["姓名", "持有人"]))
+            if not code or not name:
+                continue
+            if "法人代表人" in title or not ("董事" in title or "監察人" in title) or "本人" not in title:
+                continue
+            held = number(first_value(row, ["目前持股", "目前持股股數", "持股數"]))
+            if held is None:
+                continue
+            # A person can appear under more than one role; deduplicate by name and keep the largest disclosed balance.
+            current = holdings.setdefault(code, {})
+            current[name] = max(current.get(name, 0.0), held)
+            date = first_value(row, ["資料年月", "出表日期", "資料日期"])
+            if date:
+                dates[code] = normalize_text(date)
+    return holdings, dates
+
+def parse_foreign_rows(rows):
+    out = {}
+    for row in rows:
+        code = code_text(first_value(row, ["證券代號", "公司代號", "股票代號", "Code", "StockNo"]))
+        if not code:
+            continue
+        pct = None
+        for key, value in row.items():
+            label = normalize_text(key)
+            if ("持股比率" in label or "持股比例" in label or "holdingratio" in label.lower() or "sharesheldper" in label.lower()) and ("外資" in label or "僑外資" in label or "foreign" in label.lower()):
+                pct = number(value)
+                if pct is not None:
+                    break
+        if pct is not None:
+            out[code] = pct
+    return out
+
+def foreign_holdings(session):
+    out = {}
+    # TWSE RWD per-stock foreign holding table; this is distinct from foreign net buying/selling.
+    date = datetime.now(TZ).strftime("%Y%m%d")
+    try:
+        response = session.get(
+            "https://www.twse.com.tw/rwd/zh/fund/MI_QFIIS",
+            params={"response": "json", "date": date, "selectType": "ALLBUT0999"},
+            timeout=35
+        )
+        response.raise_for_status()
+        payload = response.json()
+        rows = json_rows(payload)
+        if not rows and isinstance(payload, dict) and isinstance(payload.get("data"), list) and isinstance(payload.get("fields"), list):
+            rows = [dict(zip(payload["fields"], r)) for r in payload["data"]]
+        out.update(parse_foreign_rows(rows))
+        print(f"[fundamentals] TWSE foreign holdings: {len(out)} codes")
+    except Exception as exc:
+        print(f"[fundamentals] TWSE foreign holdings unavailable: {exc}")
+    try:
+        rows = fetch_json(session, f"{TPEX}/tpex_3insti_qfii")
+        tpex = parse_foreign_rows(rows)
+        out.update(tpex)
+        print(f"[fundamentals] TPEx foreign holdings: {len(tpex)} codes")
+    except Exception as exc:
+        print(f"[fundamentals] TPEx foreign holdings unavailable: {exc}")
+    return out
+
+def enrich_items(items):
+    session = requests.Session()
+    session.headers.update({"User-Agent": USER_AGENT, "Accept": "application/json,text/html,*/*"})
+    cache = cache_read()
+
+    profiles = profile_records(session)
+    # Maintain the last verified profile if an endpoint is briefly unavailable.
+    for code, profile in profiles.items():
+        cache.setdefault("profiles", {})[code] = profile
+
+    fetch_annual_eps(session, cache)
+    fetch_annual_dividends(session, cache)
+    cache_write(cache)
+
+    current_dividends = current_dividend_rows(session)
+    historical_dividends = cache.get("dividends", {})
+    eps_history = cache.get("eps", {})
+    director_shares, ownership_dates = holdings_sources(session)
+    foreign_pct = foreign_holdings(session)
+
+    for item in items:
+        code = code_text(item.get("code"))
+        if not code:
+            continue
+        profile = cache.get("profiles", {}).get(code, {})
+        for field in ("business", "industry", "capital", "auditor", "profile_date", "industry_code"):
+            if profile.get(field) not in (None, ""):
+                item[field] = profile[field]
+        issued = profile.get("shares_outstanding")
+        if issued is not None and issued <= 0:
+            issued = None
+
+        # Prefer historical MOPS dividend annual records, then add the latest official MOPS distribution period.
+        div_map = dict(historical_dividends.get(code, {}))
+        for year, record in current_dividends.get(code, {}).items():
+            if year not in div_map or int(year) >= datetime.now(TZ).year:
+                div_map[year] = record
+        item["dividends"] = sorted(
+            [v for v in div_map.values() if isinstance(v, dict) and number(v.get("total")) is not None],
+            key=lambda x: int(x.get("year", 0))
+        )
+
+        item["eps"] = sorted(
+            [v for v in eps_history.get(code, {}).values() if isinstance(v, dict) and number(v.get("value")) is not None],
+            key=lambda x: int(x.get("year", 0))
+        )
+
+        per_person = director_shares.get(code, {})
+        director_total = sum(per_person.values()) if per_person else None
+        director_pct = (director_total / issued * 100.0) if director_total is not None and issued else None
+        foreign = foreign_pct.get(code)
+        other = None
+        if director_pct is not None and foreign is not None:
+            other = max(0.0, 100.0 - director_pct - foreign)
+        item["ownership"] = {
+            "directors": round(director_pct, 2) if director_pct is not None else None,
+            "directors_shares": director_total,
+            "foreign": round(foreign, 2) if foreign is not None else None,
+            "other": round(other, 2) if other is not None else None,
+            "date": ownership_dates.get(code)
+        }
+    print(f"[fundamentals] enrichment complete: {len(items)} IPO calendar rows, {len(profiles)} profiles, {len(eps_history)} EPS symbols, {len(historical_dividends)} dividend symbols")
+    return items
