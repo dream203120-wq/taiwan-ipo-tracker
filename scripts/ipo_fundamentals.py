@@ -11,7 +11,7 @@ TZ = timezone(timedelta(hours=8))
 CACHE_PATH = os.path.join("data", "ipo_fundamentals_history.json")
 TWSE = "https://openapi.twse.com.tw/v1"
 TPEX = "https://www.tpex.org.tw/openapi/v1"
-MOPS_FIN = "https://mops.twse.com.tw/mops/web/ajax_t163sb04"
+MOPS_FIN = "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04"
 MOPS_DIV = "https://mops.twse.com.tw/server-java/t05st09sub"
 USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36"
 
@@ -268,62 +268,79 @@ def parse_mops_eps(html_text, year):
     return found
 
 def fetch_annual_eps(session, cache):
-    end_year = datetime.now(TZ).year - 1  # The latest completed fiscal year.
-    start_year = 2013  # IFRS quarterly summary series.
+    """Backfill all companies' annual EPS with one MOPS Q4 summary request per market/year."""
+    end_year = datetime.now(TZ).year - 1
+    start_year = 2013
     processed = cache.setdefault("processed", {})
-    eps_cache = cache.setdefault("eps", {})
-    for typek in ("sii", "otc", "rotc"):
-        market_blocked = False
-        for year in range(end_year, start_year - 1, -1):
-            key = f"eps:{year}:{typek}"
-            info = processed.get(key) or {}
-            if info.get("status") == "ok":
+    eps_cache = cache.setdefault("mops_eps", {})
+    consecutive_errors = 0
+    requests_used = 0
+
+    for year in range(end_year, start_year - 1, -1):
+        roc_year = year - 1911
+        for typek in ("sii", "otc", "rotc"):
+            key = f"mops_eps_summary:{year}:{typek}"
+            state = processed.get(key) or {}
+            if state.get("status") in ("ok", "empty"):
                 continue
-            if recent_attempt(processed, key):
-                market_blocked = True
+            if recent_attempt(processed, key, days=14):
                 continue
-            if market_blocked:
-                processed[key] = {
-                    "status": "retry", "error": "同市場最新期別查詢失敗，暫停本次較舊年度回補",
-                    "attempted_at": datetime.now(TZ).isoformat(timespec="seconds")
-                }
-                continue
-            roc_year = year - 1911
+
             form = {
                 "encodeURIComponent": "1", "step": "1", "firstin": "1", "off": "1",
                 "isQuery": "Y", "TYPEK": typek, "year": str(roc_year), "season": "04"
             }
             try:
                 response = session.post(
-                    MOPS_FIN, data=form, timeout=20,
-                    headers={"Content-Type": "application/x-www-form-urlencoded",
-                             "Referer": "https://mopsov.twse.com.tw/",
-                             "Accept": "text/html,*/*"}
+                    MOPS_FIN, data=form, timeout=40,
+                    headers={
+                        "Content-Type": "application/x-www-form-urlencoded",
+                        "User-Agent": USER_AGENT,
+                        "Referer": "https://mopsov.twse.com.tw/",
+                        "Accept": "text/html,*/*",
+                        "Accept-Encoding": "gzip"
+                    }
                 )
                 response.raise_for_status()
-                text = response.content.decode("utf-8", errors="replace")
-                if "FOR SECURITY REASONS" in text or "安全性考量" in text or len(text) < 1000:
-                    raise RuntimeError("MOPS 回應為安全檢查頁或空白頁")
-                values = parse_mops_eps(text, year)
+                html = response.content.decode("utf-8", errors="replace")
+                if "FOR SECURITY REASONS" in html or "安全性考量" in html or len(html) < 1000:
+                    raise RuntimeError("MOPS 年度彙總回應為安全檢查頁或空白頁")
+                values = parse_mops_eps(html, year)
                 if not values:
-                    raise RuntimeError("MOPS 年度財報頁未找到可辨識的公司代號與基本每股盈餘欄位")
-                for code, value in values.items():
-                    eps_cache.setdefault(code, {})[str(year)] = value
-                processed[key] = {
-                    "status": "ok", "rows": len(values),
-                    "attempted_at": datetime.now(TZ).isoformat(timespec="seconds")
-                }
-                print(f"[fundamentals] annual EPS {year} {typek}: {len(values)} companies")
+                    processed[key] = {
+                        "status": "empty", "rows": 0,
+                        "attempted_at": datetime.now(TZ).isoformat(timespec="seconds")
+                    }
+                    print(f"[fundamentals] annual EPS summary {year} {typek}: no matching annual EPS rows")
+                else:
+                    for code, record in values.items():
+                        eps_cache.setdefault(code, {})[str(year)] = record
+                    processed[key] = {
+                        "status": "ok", "rows": len(values),
+                        "attempted_at": datetime.now(TZ).isoformat(timespec="seconds")
+                    }
+                    print(f"[fundamentals] annual EPS summary {year} {typek}: {len(values)} companies")
+                consecutive_errors = 0
             except Exception as exc:
+                consecutive_errors += 1
                 processed[key] = {
                     "status": "retry", "error": str(exc)[:240],
                     "attempted_at": datetime.now(TZ).isoformat(timespec="seconds")
                 }
-                market_blocked = True
-                print(f"[fundamentals] annual EPS unavailable {year} {typek}: {exc}")
-            cache_write(cache)
-            time.sleep(1.5)
+                print(f"[fundamentals] annual EPS summary unavailable {year} {typek}: {exc}")
+                if consecutive_errors >= 3:
+                    cache_write(cache)
+                    print("[fundamentals] annual EPS summary halted after 3 consecutive upstream errors; retry next schedule")
+                    return
+            requests_used += 1
+            if requests_used % 10 == 0:
+                cache_write(cache)
+            time.sleep(0.8)
+
     cache_write(cache)
+    print(f"[fundamentals] annual EPS summary complete: requests={requests_used}, symbols={len(eps_cache)}")
+
+
 def parse_mops_dividend(html_text, default_year):
     parser = Tables()
     parser.feed(html_text)
@@ -925,9 +942,9 @@ def enrich_items(items):
     for code, profile in profiles.items():
         cache.setdefault("profiles", {})[code] = profile
 
-    # Use the official MOPS annual Q4 income statement EPS column, not a sum of standalone quarterly EPS.
-    fetch_mops_annual_eps(session, items, cache, max_requests=220)
-    # FinMind is retained for historical dividend supplements only; quarterly EPS is not used as annual EPS.
+    # One official MOPS Q4 summary request per market/year supplies annual EPS for all companies.
+    fetch_annual_eps(session, cache)
+    # FinMind is retained for non-commercial historical dividend summaries only.
     fetch_finmind_history(session, items, cache, max_requests=250)
     current_dividends = current_dividend_rows(session)
     dividends_cache = cache.setdefault("dividends", {})
