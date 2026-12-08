@@ -176,12 +176,12 @@ def profile_records(session):
             code = code_text(first_value(row, ["公司代號", "證券代號", "股票代號", "Code"]))
             if not code:
                 continue
-            industry_code = normalize_text(first_value(row, ["產業別", "產業類別", "Industry"]))
+            industry_code = normalize_text(first_value(row, ["產業別", "產業類別", "Industry", "SecuritiesIndustryCode"]))
             industry = INDUSTRIES.get(industry_code)
             if industry is None and industry_code and industry_code.isdigit():
                 industry = f"產業代碼 {industry_code}"
-            capital = number(first_value(row, ["實收資本額", "實收資本額(元)", "實收資本額（元）"]))
-            shares = number(first_value(row, ["已發行普通股數或TDR原股發行股數", "已發行普通股數", "普通股發行股數", "發行股數"]))
+            capital = number(first_value(row, ["實收資本額", "實收資本額(元)", "實收資本額（元）", "Paidin.Capital.NTDollars", "PaidinCapital"]))
+            shares = number(first_value(row, ["已發行普通股數或TDR原股發行股數", "已發行普通股數", "普通股發行股數", "發行股數", "IssueShares"]))
             business = first_value(row, ["主要營業項目", "營業項目", "主要商品及服務", "主要產品", "所營事業"])
             candidate = {
                 "name": first_value(row, ["公司名稱", "公司簡稱", "證券名稱", "股票名稱"]),
@@ -189,9 +189,9 @@ def profile_records(session):
                 "industry_code": industry_code or None,
                 "capital": capital,
                 "shares_outstanding": shares,
-                "auditor": first_value(row, ["簽證會計師事務所", "會計師事務所"]),
+                "auditor": first_value(row, ["簽證會計師事務所", "會計師事務所", "AccountingFirm"]),
                 "business": business,
-                "profile_date": first_value(row, ["出表日期", "資料日期", "資料年月"]),
+                "profile_date": first_value(row, ["出表日期", "資料日期", "資料年月", "Date"]),
                 "profile_source": source
             }
             previous = merged.get(code, {})
