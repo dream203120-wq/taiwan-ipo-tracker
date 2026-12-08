@@ -61,6 +61,8 @@ def get_calendar():
           "market":market,"subscribe_start":date_iso(get("start")),"subscribe_end":date_iso(get("end")),
           "shares":number(get("shares")),"offer_price":number(get("price")),"listing_date":date_iso(get("listing")),
           "underwriter":clean(get("broker")),"market_price":None,"quote_time":None,"spread":None,"premium":None,
+          "business":None,"industry":None,"capital":None,"auditor":None,
+          "dividends":[],"eps":[],"ownership":{"directors":None,"foreign":None,"other":None},
           "source_url":"https://www.twse.com.tw/zh/announcement/public.html"})
     return items
 
@@ -87,7 +89,7 @@ def main():
                 item["premium"] = round((price-item["offer_price"])/item["offer_price"]*100, 2) if item["offer_price"] else None
             time.sleep(0.15)
     output = {"updated_at":datetime.now(TZ).strftime("%Y-%m-%d %H:%M:%S %Z"),
-      "source":"TWSE 公開申購公告＋公開行情介面（需以執行結果驗證）","items":items}
+      "source":"TWSE 公開申購公告＋公開行情介面；基本面歷史資料待整合","items":items}
     os.makedirs("data", exist_ok=True)
     temporary = "data/data.json.tmp"
     with open(temporary, "w", encoding="utf-8") as file: json.dump(output, file, ensure_ascii=False, indent=2)
