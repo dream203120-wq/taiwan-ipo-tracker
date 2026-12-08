@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 19:36:07 UTC+08:00",
+  "updated_at": "2026-12-08 20:16:48 UTC+08:00",
   "source": "TWSE 公開申購公告＋公開行情介面；基本面歷史資料待整合",
   "items": [
     {
@@ -260,9 +260,9 @@
       "spread": -0.25,
       "premium": -0.54,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "電子通路業",
+      "capital": 1617358460.0,
+      "auditor": "安永聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -281,7 +281,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "29"
     },
     {
       "draw_date": "2026-11-25",
@@ -299,9 +301,9 @@
       "spread": -0.45,
       "premium": -1.32,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "化學工業",
+      "capital": 5477522260.0,
+      "auditor": "安侯建業聯合會計師事務所",
       "dividends": [],
       "eps": [],
       "ownership": {
@@ -311,7 +313,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "21"
     },
     {
       "draw_date": "2026-11-25",
@@ -436,9 +440,9 @@
       "spread": 17.5,
       "premium": 21.88,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "電子零組件業",
+      "capital": 984710820.0,
+      "auditor": "勤業眾信聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -457,7 +461,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "28"
     },
     {
       "draw_date": "2026-11-13",
@@ -535,9 +541,9 @@
       "spread": 2.2,
       "premium": 6.26,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "金融保險",
+      "capital": 154321687210.0,
+      "auditor": "勤業眾信聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -556,7 +562,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "17"
     },
     {
       "draw_date": "2026-11-11",
@@ -659,9 +667,9 @@
       "spread": -1.55,
       "premium": -12.11,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "其他",
+      "capital": 3534461420.0,
+      "auditor": "安侯建業聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -680,7 +688,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "20"
     },
     {
       "draw_date": "2026-10-30",
@@ -728,9 +738,9 @@
       "spread": -119.5,
       "premium": -30.8,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "其他電子業",
+      "capital": 1513295900.0,
+      "auditor": "勤業眾信聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -749,7 +759,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "31"
     },
     {
       "draw_date": "2026-10-22",
@@ -797,9 +809,9 @@
       "spread": -1.06,
       "premium": -2.41,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "居家生活",
+      "capital": 1062000000.0,
+      "auditor": "勤業眾信聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -818,7 +830,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "38"
     },
     {
       "draw_date": "2026-10-22",
@@ -836,9 +850,9 @@
       "spread": 37.0,
       "premium": 18.97,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "半導體業",
+      "capital": 574509110.0,
+      "auditor": "安永聯合會計師事務所",
       "dividends": [],
       "eps": [],
       "ownership": {
@@ -848,7 +862,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "24"
     },
     {
       "draw_date": "2026-10-20",
@@ -866,9 +882,9 @@
       "spread": -26.5,
       "premium": -19.2,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "電腦及週邊設備",
+      "capital": 700195800.0,
+      "auditor": "安永聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -887,7 +903,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "25"
     },
     {
       "draw_date": "2026-10-19",
@@ -995,9 +1013,9 @@
       "spread": -1.75,
       "premium": -8.75,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "綠能環保",
+      "capital": 1194218290.0,
+      "auditor": "安永聯合會計師事務所",
       "dividends": [],
       "eps": [],
       "ownership": {
@@ -1007,7 +1025,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "35"
     },
     {
       "draw_date": "2026-10-14",
@@ -1025,9 +1045,9 @@
       "spread": 90.9,
       "premium": 86.08,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "生技醫療",
+      "capital": 599886150.0,
+      "auditor": "資誠聯合會計師事務所",
       "dividends": [],
       "eps": [],
       "ownership": {
@@ -1037,7 +1057,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "22"
     },
     {
       "draw_date": "2026-10-08",
@@ -1140,9 +1162,9 @@
       "spread": -140.0,
       "premium": -28.0,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "其他電子業",
+      "capital": 544136150.0,
+      "auditor": "勤業眾信聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -1161,7 +1183,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "31"
     },
     {
       "draw_date": "2026-10-05",
@@ -1179,9 +1203,9 @@
       "spread": -4.8,
       "premium": -8.28,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "電子通路業",
+      "capital": 2609651930.0,
+      "auditor": "資誠聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -1200,7 +1224,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "29"
     },
     {
       "draw_date": "2026-10-02",
@@ -1218,9 +1244,9 @@
       "spread": 2.05,
       "premium": 8.04,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "其他電子業",
+      "capital": 713897530.0,
+      "auditor": "資誠聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -1239,7 +1265,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "31"
     },
     {
       "draw_date": "2026-10-01",
@@ -1334,9 +1362,9 @@
       "spread": 30.5,
       "premium": 22.1,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "其他電子業",
+      "capital": 2292618860.0,
+      "auditor": "勤業眾信聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -1355,7 +1383,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "31"
     },
     {
       "draw_date": "2026-09-18",
@@ -1373,9 +1403,9 @@
       "spread": 22.5,
       "premium": 21.43,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "通信網路業",
+      "capital": 909898410.0,
+      "auditor": "安永聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -1394,7 +1424,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "27"
     },
     {
       "draw_date": "2026-09-16",
@@ -1472,9 +1504,9 @@
       "spread": 92.35,
       "premium": 523.23,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "光電業",
+      "capital": 600000000.0,
+      "auditor": "德昌聯合會計師事務所",
       "dividends": [],
       "eps": [],
       "ownership": {
@@ -1484,7 +1516,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "26"
     },
     {
       "draw_date": "2026-09-14",
@@ -1532,9 +1566,9 @@
       "spread": 5.3,
       "premium": 6.46,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "半導體業",
+      "capital": 2955418040.0,
+      "auditor": "資誠聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -1553,7 +1587,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "24"
     },
     {
       "draw_date": "2026-09-14",
@@ -1571,9 +1607,9 @@
       "spread": -78.5,
       "premium": -31.4,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "其他",
+      "capital": 551426830.0,
+      "auditor": "勤業眾信聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -1592,7 +1628,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "20"
     },
     {
       "draw_date": "2026-09-11",
@@ -1780,9 +1818,9 @@
       "spread": -76.5,
       "premium": -45.27,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "化學工業",
+      "capital": 915420620.0,
+      "auditor": "勤業眾信聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -1801,7 +1839,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "21"
     },
     {
       "draw_date": "2026-09-08",
@@ -1819,9 +1859,9 @@
       "spread": -3.0,
       "premium": -21.43,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "電機機械",
+      "capital": 2028498270.0,
+      "auditor": "正風聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -1840,7 +1880,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "05"
     },
     {
       "draw_date": "2026-09-08",
@@ -1858,9 +1900,9 @@
       "spread": -34.0,
       "premium": -10.97,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "電子零組件業",
+      "capital": 742740260.0,
+      "auditor": "勤業眾信聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -1879,7 +1921,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "28"
     },
     {
       "draw_date": "2026-09-08",
@@ -1897,9 +1941,9 @@
       "spread": -27.9,
       "premium": -33.61,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "鋼鐵工業",
+      "capital": 2668966650.0,
+      "auditor": "安永聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -1918,7 +1962,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "10"
     },
     {
       "draw_date": "2026-09-07",
@@ -2354,9 +2400,9 @@
       "spread": -4.0,
       "premium": -9.52,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "其他",
+      "capital": 2773049280.0,
+      "auditor": "資誠聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -2375,7 +2421,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "20"
     },
     {
       "draw_date": "2026-08-04",
@@ -2393,9 +2441,9 @@
       "spread": -8.06,
       "premium": -30.23,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "汽車工業",
+      "capital": 1288839010.0,
+      "auditor": "資誠聯合會計師事務所",
       "dividends": [],
       "eps": [],
       "ownership": {
@@ -2405,7 +2453,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "12"
     },
     {
       "draw_date": "2026-08-04",
@@ -2423,9 +2473,9 @@
       "spread": -1.5,
       "premium": -2.46,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "光電業",
+      "capital": 2862336040.0,
+      "auditor": "安侯建業聯合會計師事務所",
       "dividends": [],
       "eps": [],
       "ownership": {
@@ -2435,7 +2485,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "26"
     },
     {
       "draw_date": "2026-07-29",
@@ -2513,9 +2565,9 @@
       "spread": 10.6,
       "premium": 16.06,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "電子通路業",
+      "capital": 5958829850.0,
+      "auditor": "安侯建業聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -2534,7 +2586,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "29"
     },
     {
       "draw_date": "2026-07-24",
@@ -2552,9 +2606,9 @@
       "spread": -14.55,
       "premium": -24.25,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "電子零組件業",
+      "capital": 1727765000.0,
+      "auditor": "勤業眾信聯合會計師事務所",
       "dividends": [],
       "eps": [],
       "ownership": {
@@ -2564,7 +2618,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "28"
     },
     {
       "draw_date": "2026-07-22",
@@ -2582,9 +2638,9 @@
       "spread": -42.03,
       "premium": -23.28,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "通信網路業",
+      "capital": 589694500.0,
+      "auditor": "安永聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -2603,7 +2659,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "27"
     },
     {
       "draw_date": "2026-07-17",
@@ -2621,9 +2679,9 @@
       "spread": 19.0,
       "premium": 9.27,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "電子零組件業",
+      "capital": 12338205890.0,
+      "auditor": "正風聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -2642,7 +2700,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "28"
     },
     {
       "draw_date": "2026-07-17",
@@ -2660,9 +2720,9 @@
       "spread": -14.1,
       "premium": -21.36,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "綠能環保",
+      "capital": 1061263340.0,
+      "auditor": "安永聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -2681,7 +2741,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "35"
     },
     {
       "draw_date": "2026-07-17",
@@ -2699,9 +2761,9 @@
       "spread": 2.1,
       "premium": 4.2,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "化學工業",
+      "capital": 11842454830.0,
+      "auditor": "勤業眾信聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -2720,7 +2782,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "21"
     },
     {
       "draw_date": "2026-07-16",
@@ -3148,9 +3212,9 @@
       "spread": -3.55,
       "premium": -25.36,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "塑膠工業",
+      "capital": 15266203280.0,
+      "auditor": "安侯建業聯合會計師事務所",
       "dividends": [],
       "eps": [],
       "ownership": {
@@ -3160,7 +3224,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "03"
     },
     {
       "draw_date": "2026-06-22",
@@ -3323,9 +3389,9 @@
       "spread": -0.65,
       "premium": -3.25,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "汽車工業",
+      "capital": 2109482860.0,
+      "auditor": "勤業眾信聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -3344,7 +3410,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "12"
     },
     {
       "draw_date": "2026-06-09",
@@ -3392,9 +3460,9 @@
       "spread": 1.5,
       "premium": 1.39,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "其他",
+      "capital": 1646297750.0,
+      "auditor": "國富浩華聯合會計師事務所",
       "dividends": [],
       "eps": [],
       "ownership": {
@@ -3404,7 +3472,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "20"
     },
     {
       "draw_date": "2026-06-02",
@@ -3606,9 +3676,9 @@
       "spread": 14.62,
       "premium": 44.67,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "油電燃氣",
+      "capital": 8302820000.0,
+      "auditor": "勤業眾信聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -3627,7 +3697,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "23"
     },
     {
       "draw_date": "2026-05-14",
@@ -3645,9 +3717,9 @@
       "spread": 53.5,
       "premium": 92.24,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "電子零組件業",
+      "capital": 1752703390.0,
+      "auditor": "安侯建業聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -3666,7 +3738,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "28"
     },
     {
       "draw_date": "2026-05-12",
@@ -3684,9 +3758,9 @@
       "spread": -18.8,
       "premium": -26.86,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "綠能環保",
+      "capital": 1649460000.0,
+      "auditor": "勤業眾信聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -3705,7 +3779,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "35"
     },
     {
       "draw_date": "2026-05-05",
@@ -3723,9 +3799,9 @@
       "spread": -10.56,
       "premium": -47.87,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "生技醫療",
+      "capital": 800000570.0,
+      "auditor": "勤業眾信聯合會計師事務所",
       "dividends": [],
       "eps": [],
       "ownership": {
@@ -3735,7 +3811,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "22"
     },
     {
       "draw_date": "2026-05-05",
@@ -3813,9 +3891,9 @@
       "spread": -51.5,
       "premium": -19.96,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "半導體業",
+      "capital": 700650000.0,
+      "auditor": "資誠聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -3834,7 +3912,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "24"
     },
     {
       "draw_date": "2026-04-29",
@@ -3882,9 +3962,9 @@
       "spread": -6.8,
       "premium": -35.51,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "生技醫療",
+      "capital": 2159053150.0,
+      "auditor": "勤業眾信會計師事務所",
       "dividends": [],
       "eps": [],
       "ownership": {
@@ -3894,7 +3974,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "22"
     },
     {
       "draw_date": "2026-04-22",
@@ -3912,9 +3994,9 @@
       "spread": 1.9,
       "premium": 6.33,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "觀光餐旅",
+      "capital": 645480000.0,
+      "auditor": "勤業眾信&#63895;合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -3933,7 +4015,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "16"
     },
     {
       "draw_date": "2026-04-21",
@@ -4011,9 +4095,9 @@
       "spread": -7.9,
       "premium": -20.52,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "汽車工業",
+      "capital": 1223093000.0,
+      "auditor": "資誠聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -4032,7 +4116,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "12"
     },
     {
       "draw_date": "2026-04-14",
@@ -4174,9 +4260,9 @@
       "spread": 4.5,
       "premium": 4.41,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "生技醫療",
+      "capital": 661406120.0,
+      "auditor": "資誠聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -4195,7 +4281,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "22"
     },
     {
       "draw_date": "2026-03-27",
@@ -4282,9 +4370,9 @@
       "spread": -277.0,
       "premium": -35.51,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "半導體業",
+      "capital": 455607630.0,
+      "auditor": "安永聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -4303,7 +4391,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "24"
     },
     {
       "draw_date": "2026-03-20",
@@ -4321,9 +4411,9 @@
       "spread": 15.9,
       "premium": 111.97,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "貿易百貨",
+      "capital": 489960320.0,
+      "auditor": "安侯建業聯合會計師事務所",
       "dividends": [],
       "eps": [],
       "ownership": {
@@ -4333,7 +4423,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "18"
     },
     {
       "draw_date": "2026-03-20",
@@ -4351,9 +4443,9 @@
       "spread": -111.2,
       "premium": -59.78,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "綠能環保",
+      "capital": 1920000000.0,
+      "auditor": "安永聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -4380,7 +4472,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "35"
     },
     {
       "draw_date": "2026-03-19",
@@ -4398,9 +4492,9 @@
       "spread": -11.66,
       "premium": -30.16,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "電子通路業",
+      "capital": 371800000.0,
+      "auditor": "安侯建業聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -4419,7 +4513,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "29"
     },
     {
       "draw_date": "2026-03-19",
@@ -4467,9 +4563,9 @@
       "spread": 5.3,
       "premium": 8.83,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "建材營造",
+      "capital": 3153259600.0,
+      "auditor": "安侯建業聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -4488,7 +4584,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "14"
     },
     {
       "draw_date": "2026-03-13",
@@ -4536,9 +4634,9 @@
       "spread": -19.4,
       "premium": -29.39,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "光電業",
+      "capital": 3379631330.0,
+      "auditor": "資誠聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -4557,7 +4655,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "26"
     },
     {
       "draw_date": "2026-03-12",
@@ -4575,9 +4675,9 @@
       "spread": -3.5,
       "premium": -2.8,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "電子零組件業",
+      "capital": 2869436690.0,
+      "auditor": "國富浩華聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -4596,7 +4696,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "28"
     },
     {
       "draw_date": "2026-03-12",
@@ -4644,9 +4746,9 @@
       "spread": 2.3,
       "premium": 7.19,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "半導體業",
+      "capital": 3659541830.0,
+      "auditor": "安永聯合會計師事務所",
       "dividends": [],
       "eps": [],
       "ownership": {
@@ -4656,7 +4758,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "24"
     },
     {
       "draw_date": "2026-03-11",
@@ -4674,9 +4778,9 @@
       "spread": 355.0,
       "premium": 244.83,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "半導體業",
+      "capital": 5269001600.0,
+      "auditor": "安永聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -4695,7 +4799,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "24"
     },
     {
       "draw_date": "2026-03-10",
@@ -4862,9 +4968,9 @@
       "spread": -8.0,
       "premium": -28.57,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "綠能環保",
+      "capital": 709197208.0,
+      "auditor": "資誠聯合會計師事務所",
       "dividends": [],
       "eps": [],
       "ownership": {
@@ -4874,7 +4980,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "35"
     },
     {
       "draw_date": "2026-02-25",
@@ -5002,9 +5110,9 @@
       "spread": 141.5,
       "premium": 111.42,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "其他電子業",
+      "capital": 1513295900.0,
+      "auditor": "勤業眾信聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -5023,7 +5131,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "31"
     },
     {
       "draw_date": "2026-02-02",
@@ -5071,9 +5181,9 @@
       "spread": 9.6,
       "premium": 19.2,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "生技醫療",
+      "capital": 773982530.0,
+      "auditor": "安侯建業聯合會計師事務所",
       "dividends": [],
       "eps": [],
       "ownership": {
@@ -5083,7 +5193,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "22"
     },
     {
       "draw_date": "2026-01-29",
@@ -5216,9 +5328,9 @@
       "spread": 22.0,
       "premium": 45.83,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "生技醫療",
+      "capital": 361303040.0,
+      "auditor": "資誠聯合會計師事務所",
       "dividends": [],
       "eps": [],
       "ownership": {
@@ -5228,7 +5340,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "22"
     },
     {
       "draw_date": "2026-01-26",
@@ -5246,9 +5360,9 @@
       "spread": 9.9,
       "premium": 16.5,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "生技醫療",
+      "capital": 1883674560.0,
+      "auditor": "安侯建業聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -5267,7 +5381,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "22"
     },
     {
       "draw_date": "2026-01-23",
@@ -5315,9 +5431,9 @@
       "spread": -9.4,
       "premium": -45.85,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "建材營造",
+      "capital": 3472272620.0,
+      "auditor": "安侯建業聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -5336,7 +5452,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "14"
     },
     {
       "draw_date": "2026-01-22",
@@ -5439,9 +5557,9 @@
       "spread": -24.4,
       "premium": -36.31,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "生技醫療",
+      "capital": 402339700.0,
+      "auditor": "資誠聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -5460,7 +5578,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "22"
     },
     {
       "draw_date": "2026-01-16",
@@ -5538,9 +5658,9 @@
       "spread": -18.0,
       "premium": -9.57,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "電器電纜",
+      "capital": 660000000.0,
+      "auditor": "安侯建業聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -5559,7 +5679,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "06"
     },
     {
       "draw_date": "2026-01-15",
@@ -5624,9 +5746,9 @@
       "spread": 7.4,
       "premium": 12.76,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "化學工業",
+      "capital": 1247024140.0,
+      "auditor": "安侯建業聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -5645,7 +5767,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "21"
     },
     {
       "draw_date": "2026-01-13",
@@ -5710,9 +5834,9 @@
       "spread": -11.6,
       "premium": -29.0,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "其他電子業",
+      "capital": 884000000.0,
+      "auditor": "安侯建業聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -5731,7 +5855,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "31"
     },
     {
       "draw_date": "2026-01-12",
@@ -5749,9 +5875,9 @@
       "spread": 151.5,
       "premium": 121.2,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "電子零組件業",
+      "capital": 788285000.0,
+      "auditor": "勤業眾信聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -5770,7 +5896,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "28"
     },
     {
       "draw_date": "2026-01-08",
@@ -5788,9 +5916,9 @@
       "spread": 561.0,
       "premium": 483.62,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "電子零組件業",
+      "capital": 16438732160.0,
+      "auditor": "資誠聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -5809,7 +5937,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "28"
     },
     {
       "draw_date": "2026-01-08",
@@ -5827,9 +5957,9 @@
       "spread": 7.3,
       "premium": 20.86,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "光電業",
+      "capital": 1462631500.0,
+      "auditor": "資誠聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -5848,7 +5978,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "26"
     },
     {
       "draw_date": "2026-01-05",
@@ -5866,9 +5998,9 @@
       "spread": -271.25,
       "premium": -87.5,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "生技醫療",
+      "capital": 655800500.0,
+      "auditor": "資誠聯合會計師事務所",
       "dividends": [],
       "eps": [],
       "ownership": {
@@ -5878,7 +6010,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151207",
+      "industry_code": "22"
     }
   ]
 }
