@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08 20:46:58 UTC+08:00",
-  "source": "TWSE 公開申購公告＋公開行情介面；基本面歷史資料待整合",
+  "updated_at": "2026-12-08 20:55:30 UTC+08:00",
+  "source": "TWSE/TPEx 公開申購與行情資料；年度 EPS：MOPS 個股年度財報；歷年股利：TWSE/TPEx OpenAPI 與 FinMind",
   "items": [
     {
       "draw_date": "2026-12-16",
@@ -50,9 +50,9 @@
       "spread": null,
       "premium": null,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "半導體業",
+      "capital": 334400000.0,
+      "auditor": "安永聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -85,7 +85,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "24"
     },
     {
       "draw_date": "2026-12-14",
@@ -103,9 +105,9 @@
       "spread": null,
       "premium": null,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "電機機械",
+      "capital": 617400000.0,
+      "auditor": "勤業眾信聯合會計師事務所",
       "dividends": [
         {
           "year": 2016,
@@ -264,7 +266,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "05"
     },
     {
       "draw_date": "2026-12-14",
@@ -282,9 +286,9 @@
       "spread": null,
       "premium": null,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "半導體業",
+      "capital": 300000000.0,
+      "auditor": "資誠聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -324,7 +328,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "24"
     },
     {
       "draw_date": "2026-12-14",
@@ -342,9 +348,9 @@
       "spread": null,
       "premium": null,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "通信網路業",
+      "capital": 600000000.0,
+      "auditor": "資誠聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -377,7 +383,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "27"
     },
     {
       "draw_date": "2026-12-14",
@@ -395,9 +403,9 @@
       "spread": null,
       "premium": null,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "資訊服務業",
+      "capital": 183000000.0,
+      "auditor": "安永聯合會計師事務所",
       "dividends": [
         {
           "year": 2024,
@@ -444,7 +452,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "30"
     },
     {
       "draw_date": "2026-12-14",
@@ -462,9 +472,9 @@
       "spread": null,
       "premium": null,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "電子零組件業",
+      "capital": 646000000.0,
+      "auditor": "安侯建業聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -497,7 +507,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "28"
     },
     {
       "draw_date": "2026-12-11",
@@ -515,9 +527,9 @@
       "spread": null,
       "premium": null,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "其他電子業",
+      "capital": 688000000.0,
+      "auditor": "勤業眾信聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -557,7 +569,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "31"
     },
     {
       "draw_date": "2026-11-27",
@@ -630,9 +644,9 @@
         },
         {
           "year": 2013,
-          "cash": 0.6924,
+          "cash": 1.0,
           "stock": 0.0,
-          "total": 0.6924,
+          "total": 1.0,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -815,11 +829,11 @@
         }
       ],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 33.51,
+        "directors_shares": 54205681.0,
+        "foreign": 3.73,
+        "other": 62.76,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -1073,11 +1087,11 @@
         }
       ],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 18.94,
+        "directors_shares": 103729260.0,
+        "foreign": 5.58,
+        "other": 75.48,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -1099,9 +1113,9 @@
       "spread": -1.34,
       "premium": -2.84,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "食品工業",
+      "capital": 227312710.0,
+      "auditor": "資誠聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -1134,7 +1148,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "02"
     },
     {
       "draw_date": "2026-11-20",
@@ -1152,9 +1168,9 @@
       "spread": -37.11,
       "premium": -18.45,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "電機機械",
+      "capital": 299520000.0,
+      "auditor": "勤業眾信聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -1187,7 +1203,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "05"
     },
     {
       "draw_date": "2026-11-17",
@@ -1205,9 +1223,9 @@
       "spread": 50.0,
       "premium": 62.5,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "光電業",
+      "capital": 1018834200.0,
+      "auditor": "勤業眾信聯合會計師事務所",
       "dividends": [
         {
           "year": 2011,
@@ -1249,6 +1267,13 @@
           "cash": 15.18675597,
           "stock": 0.0,
           "total": 15.186756,
+          "source": "FinMind TaiwanStockDividend"
+        },
+        {
+          "year": 2017,
+          "cash": 5.0,
+          "stock": 0.0,
+          "total": 5.0,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -1362,13 +1387,15 @@
         }
       ],
       "ownership": {
-        "directors": null,
+        "directors": 46.95,
         "directors_shares": 47836462.0,
         "foreign": 6.77,
-        "other": null,
+        "other": 46.28,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "26"
     },
     {
       "draw_date": "2026-11-17",
@@ -1465,11 +1492,11 @@
         }
       ],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 13.52,
+        "directors_shares": 13312000.0,
+        "foreign": 14.79,
+        "other": 71.69,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -1491,9 +1518,9 @@
       "spread": null,
       "premium": null,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "電機機械",
+      "capital": 617400000.0,
+      "auditor": "勤業眾信聯合會計師事務所",
       "dividends": [
         {
           "year": 2016,
@@ -1652,7 +1679,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "05"
     },
     {
       "draw_date": "2026-11-13",
@@ -1670,9 +1699,9 @@
       "spread": null,
       "premium": null,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "其他電子業",
+      "capital": 688000000.0,
+      "auditor": "勤業眾信聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -1712,7 +1741,9 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "31"
     },
     {
       "draw_date": "2026-11-11",
@@ -1970,11 +2001,11 @@
         }
       ],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 2.47,
+        "directors_shares": 381388484.0,
+        "foreign": 26.61,
+        "other": 70.92,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -1996,9 +2027,9 @@
       "spread": -17.3,
       "premium": -17.65,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "電子零組件業",
+      "capital": 1314799540.0,
+      "auditor": "資誠聯合會計師事務所",
       "dividends": [
         {
           "year": 2005,
@@ -2117,30 +2148,30 @@
         },
         {
           "year": 2022,
-          "cash": 0.8,
+          "cash": 1.5,
           "stock": 0.0,
-          "total": 0.8,
+          "total": 1.5,
           "source": "FinMind TaiwanStockDividend"
         },
         {
           "year": 2023,
-          "cash": 0.5,
+          "cash": 1.2,
           "stock": 0.0,
-          "total": 0.5,
+          "total": 1.2,
           "source": "FinMind TaiwanStockDividend"
         },
         {
           "year": 2024,
-          "cash": 1.4,
+          "cash": 1.5,
           "stock": 0.0,
-          "total": 1.4,
+          "total": 1.5,
           "source": "FinMind TaiwanStockDividend"
         },
         {
           "year": 2025,
-          "cash": 0.39864004,
+          "cash": 1.1959201199999998,
           "stock": 0.0,
-          "total": 0.39864,
+          "total": 1.19592,
           "source": "FinMind TaiwanStockDividend"
         }
       ],
@@ -2238,13 +2269,15 @@
         }
       ],
       "ownership": {
-        "directors": null,
+        "directors": 10.62,
         "directors_shares": 13966324.0,
         "foreign": 5.68,
-        "other": null,
+        "other": 83.7,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "28"
     },
     {
       "draw_date": "2026-11-10",
@@ -2262,9 +2295,9 @@
       "spread": -41.65,
       "premium": -16.68,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "其他電子業",
+      "capital": 378760000.0,
+      "auditor": "資誠聯合會計師事務所",
       "dividends": [
         {
           "year": 2024,
@@ -2298,13 +2331,15 @@
         }
       ],
       "ownership": {
-        "directors": null,
+        "directors": 13.36,
         "directors_shares": 5060166.0,
         "foreign": 0.19,
-        "other": null,
+        "other": 86.45,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "31"
     },
     {
       "draw_date": "2026-11-03",
@@ -2329,15 +2364,15 @@
         {
           "year": 2005,
           "cash": 0.0,
-          "stock": 1.194,
-          "total": 1.194,
+          "stock": 2.194,
+          "total": 2.194,
           "source": "FinMind TaiwanStockDividend"
         },
         {
           "year": 2006,
           "cash": 0.49937,
-          "stock": 1.08863,
-          "total": 1.588,
+          "stock": 1.4981200000000001,
+          "total": 1.99749,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -2350,8 +2385,8 @@
         {
           "year": 2008,
           "cash": 0.59132889,
-          "stock": 1.46533953,
-          "total": 2.056668,
+          "stock": 1.81911014,
+          "total": 2.410439,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -2405,13 +2440,105 @@
           "source": "TWSE 股利分派"
         }
       ],
-      "eps": [],
+      "eps": [
+        {
+          "year": 2013,
+          "value": 0.44,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2013-12-31"
+        },
+        {
+          "year": 2014,
+          "value": -5.16,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2014-12-31"
+        },
+        {
+          "year": 2015,
+          "value": -3.1,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2015-12-31"
+        },
+        {
+          "year": 2016,
+          "value": 0.35,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2016-12-31"
+        },
+        {
+          "year": 2017,
+          "value": 3.63,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2017-12-31"
+        },
+        {
+          "year": 2018,
+          "value": 1.74,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2018-12-31"
+        },
+        {
+          "year": 2019,
+          "value": 0.7,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2019-12-31"
+        },
+        {
+          "year": 2020,
+          "value": 0.94,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2020-12-31"
+        },
+        {
+          "year": 2021,
+          "value": 1.37,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2021-12-31"
+        },
+        {
+          "year": 2022,
+          "value": -3.29,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2022-12-31"
+        },
+        {
+          "year": 2023,
+          "value": -0.91,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2023-12-31"
+        },
+        {
+          "year": 2024,
+          "value": 1.24,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2024-12-31"
+        },
+        {
+          "year": 2025,
+          "value": 1.99,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2025-12-31"
+        }
+      ],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 5.56,
+        "directors_shares": 19643468.0,
+        "foreign": 2.63,
+        "other": 91.81,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -2433,15 +2560,15 @@
       "spread": -0.7,
       "premium": -5.96,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "半導體業",
+      "capital": 1805741200.0,
+      "auditor": "國富浩華聯合會計師事務所",
       "dividends": [
         {
           "year": 2005,
           "cash": 0.9988,
-          "stock": 0.898928,
-          "total": 1.897728,
+          "stock": 0.9988079999999999,
+          "total": 1.997608,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -2461,8 +2588,8 @@
         {
           "year": 2008,
           "cash": 0.35972846,
-          "stock": 0.0899321,
-          "total": 0.449661,
+          "stock": 0.23981894999999998,
+          "total": 0.599547,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -2474,9 +2601,9 @@
         },
         {
           "year": 2011,
-          "cash": 0.99975125,
+          "cash": 1.49975125,
           "stock": 0.0,
-          "total": 0.999751,
+          "total": 1.499751,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -2501,15 +2628,109 @@
           "source": "FinMind TaiwanStockDividend"
         }
       ],
-      "eps": [],
+      "eps": [
+        {
+          "year": 2013,
+          "value": -0.54,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2013-12-31"
+        },
+        {
+          "year": 2014,
+          "value": 0.45,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2014-12-31"
+        },
+        {
+          "year": 2015,
+          "value": -0.81,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2015-12-31"
+        },
+        {
+          "year": 2016,
+          "value": 0.01,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2016-12-31"
+        },
+        {
+          "year": 2017,
+          "value": -0.24,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2017-12-31"
+        },
+        {
+          "year": 2018,
+          "value": -0.51,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2018-12-31"
+        },
+        {
+          "year": 2019,
+          "value": -0.2,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2019-12-31"
+        },
+        {
+          "year": 2020,
+          "value": -0.42,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2020-12-31"
+        },
+        {
+          "year": 2021,
+          "value": 0.63,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2021-12-31"
+        },
+        {
+          "year": 2022,
+          "value": 0.93,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2022-12-31"
+        },
+        {
+          "year": 2023,
+          "value": 0.33,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2023-12-31"
+        },
+        {
+          "year": 2024,
+          "value": -1.0,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2024-12-31"
+        },
+        {
+          "year": 2025,
+          "value": -1.09,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2025-12-31"
+        }
+      ],
       "ownership": {
-        "directors": null,
+        "directors": 11.51,
         "directors_shares": 20786331.0,
         "foreign": 0.88,
-        "other": null,
+        "other": 87.61,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "24"
     },
     {
       "draw_date": "2026-10-29",
@@ -2534,8 +2755,8 @@
         {
           "year": 2005,
           "cash": 0.25,
-          "stock": 1.1,
-          "total": 1.35,
+          "stock": 1.25,
+          "total": 1.5,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -2673,13 +2894,105 @@
           "source": "TWSE 股利分派"
         }
       ],
-      "eps": [],
+      "eps": [
+        {
+          "year": 2013,
+          "value": 1.78,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2013-12-31"
+        },
+        {
+          "year": 2014,
+          "value": 2.28,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2014-12-31"
+        },
+        {
+          "year": 2015,
+          "value": 2.34,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2015-12-31"
+        },
+        {
+          "year": 2016,
+          "value": 1.55,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2016-12-31"
+        },
+        {
+          "year": 2017,
+          "value": 1.5,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2017-12-31"
+        },
+        {
+          "year": 2018,
+          "value": 1.69,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2018-12-31"
+        },
+        {
+          "year": 2019,
+          "value": 1.34,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2019-12-31"
+        },
+        {
+          "year": 2020,
+          "value": 1.98,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2020-12-31"
+        },
+        {
+          "year": 2021,
+          "value": 3.14,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2021-12-31"
+        },
+        {
+          "year": 2022,
+          "value": 2.34,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2022-12-31"
+        },
+        {
+          "year": 2023,
+          "value": -0.25,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2023-12-31"
+        },
+        {
+          "year": 2024,
+          "value": 1.45,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2024-12-31"
+        },
+        {
+          "year": 2025,
+          "value": 2.75,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2025-12-31"
+        }
+      ],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 8.1,
+        "directors_shares": 12258852.0,
+        "foreign": 12.17,
+        "other": 79.73,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -2701,29 +3014,29 @@
       "spread": -5.66,
       "premium": -24.81,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "電腦及週邊設備",
+      "capital": 445845430.0,
+      "auditor": "勤業眾信聯合會計師事務所",
       "dividends": [
         {
           "year": 2022,
           "cash": 0.12,
-          "stock": 1.0,
-          "total": 1.12,
+          "stock": 1.9,
+          "total": 2.02,
           "source": "FinMind TaiwanStockDividend"
         },
         {
           "year": 2023,
           "cash": 0.07,
-          "stock": 0.57,
-          "total": 0.64,
+          "stock": 1.5699999999999998,
+          "total": 1.64,
           "source": "FinMind TaiwanStockDividend"
         },
         {
           "year": 2024,
           "cash": 0.15,
-          "stock": 1.29,
-          "total": 1.44,
+          "stock": 2.29,
+          "total": 2.44,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -2734,15 +3047,67 @@
           "source": "FinMind TaiwanStockDividend"
         }
       ],
-      "eps": [],
+      "eps": [
+        {
+          "year": 2019,
+          "value": 0.39,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2019-12-31"
+        },
+        {
+          "year": 2020,
+          "value": 0.38,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2020-12-31"
+        },
+        {
+          "year": 2021,
+          "value": 0.76,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2021-12-31"
+        },
+        {
+          "year": 2022,
+          "value": 1.0,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2022-12-31"
+        },
+        {
+          "year": 2023,
+          "value": 0.7,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2023-12-31"
+        },
+        {
+          "year": 2024,
+          "value": 1.54,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2024-12-31"
+        },
+        {
+          "year": 2025,
+          "value": 2.68,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2025-12-31"
+        }
+      ],
       "ownership": {
-        "directors": null,
+        "directors": 38.77,
         "directors_shares": 17287361.0,
         "foreign": 0.32,
-        "other": null,
+        "other": 60.91,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "25"
     },
     {
       "draw_date": "2026-10-22",
@@ -2773,13 +3138,28 @@
           "source": "TWSE 股利分派"
         }
       ],
-      "eps": [],
+      "eps": [
+        {
+          "year": 2024,
+          "value": 1.7,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2024-12-31"
+        },
+        {
+          "year": 2025,
+          "value": 2.39,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2025-12-31"
+        }
+      ],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 19.47,
+        "directors_shares": 20674625.0,
+        "foreign": 2.93,
+        "other": 77.6,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -2805,6 +3185,20 @@
       "capital": 574509110.0,
       "auditor": "安永聯合會計師事務所",
       "dividends": [
+        {
+          "year": 2015,
+          "cash": 0.0,
+          "stock": 0.3,
+          "total": 0.3,
+          "source": "FinMind TaiwanStockDividend"
+        },
+        {
+          "year": 2017,
+          "cash": 0.0,
+          "stock": 0.5,
+          "total": 0.5,
+          "source": "FinMind TaiwanStockDividend"
+        },
         {
           "year": 2018,
           "cash": 0.69708658,
@@ -2841,13 +3235,91 @@
           "source": "FinMind TaiwanStockDividend"
         }
       ],
-      "eps": [],
+      "eps": [
+        {
+          "year": 2015,
+          "value": 0.11,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2015-12-31"
+        },
+        {
+          "year": 2016,
+          "value": -0.86,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2016-12-31"
+        },
+        {
+          "year": 2017,
+          "value": 0.54,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2017-12-31"
+        },
+        {
+          "year": 2018,
+          "value": 0.97,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2018-12-31"
+        },
+        {
+          "year": 2019,
+          "value": 0.38,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2019-12-31"
+        },
+        {
+          "year": 2020,
+          "value": 0.82,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2020-12-31"
+        },
+        {
+          "year": 2021,
+          "value": 3.59,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2021-12-31"
+        },
+        {
+          "year": 2022,
+          "value": 7.03,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2022-12-31"
+        },
+        {
+          "year": 2023,
+          "value": -2.01,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2023-12-31"
+        },
+        {
+          "year": 2024,
+          "value": 0.04,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2024-12-31"
+        },
+        {
+          "year": 2025,
+          "value": -8.2,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2025-12-31"
+        }
+      ],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 12.92,
+        "directors_shares": 7422918.0,
+        "foreign": 16.33,
+        "other": 70.75,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -2882,13 +3354,35 @@
           "source": "TWSE 股利分派"
         }
       ],
-      "eps": [],
+      "eps": [
+        {
+          "year": 2023,
+          "value": 2.82,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "個別",
+          "report_date": "2023-12-31"
+        },
+        {
+          "year": 2024,
+          "value": 3.32,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2024-12-31"
+        },
+        {
+          "year": 2025,
+          "value": 3.68,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2025-12-31"
+        }
+      ],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 53.37,
+        "directors_shares": 37371648.0,
+        "foreign": 1.07,
+        "other": 45.56,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -2910,9 +3404,9 @@
       "spread": 2.0,
       "premium": 3.33,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "資訊服務業",
+      "capital": 328851130.0,
+      "auditor": "勤業眾信聯合會計師事務所",
       "dividends": [
         {
           "year": 2022,
@@ -2943,15 +3437,53 @@
           "source": "FinMind TaiwanStockDividend"
         }
       ],
-      "eps": [],
+      "eps": [
+        {
+          "year": 2021,
+          "value": 8.27,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2021-12-31"
+        },
+        {
+          "year": 2022,
+          "value": 10.88,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2022-12-31"
+        },
+        {
+          "year": 2023,
+          "value": 7.17,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2023-12-31"
+        },
+        {
+          "year": 2024,
+          "value": 8.48,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2024-12-31"
+        },
+        {
+          "year": 2025,
+          "value": 6.09,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2025-12-31"
+        }
+      ],
       "ownership": {
-        "directors": null,
+        "directors": 13.89,
         "directors_shares": 4567615.0,
         "foreign": 0.18,
-        "other": null,
+        "other": 85.93,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "30"
     },
     {
       "draw_date": "2026-10-19",
@@ -2969,9 +3501,9 @@
       "spread": 15.9,
       "premium": 23.38,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "資訊服務業",
+      "capital": 146400000.0,
+      "auditor": "勤業眾信聯合會計師事務所",
       "dividends": [
         {
           "year": 2023,
@@ -2995,15 +3527,46 @@
           "source": "FinMind TaiwanStockDividend"
         }
       ],
-      "eps": [],
+      "eps": [
+        {
+          "year": 2022,
+          "value": 3.43,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "個別",
+          "report_date": "2022-12-31"
+        },
+        {
+          "year": 2023,
+          "value": 6.1,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "個別",
+          "report_date": "2023-12-31"
+        },
+        {
+          "year": 2024,
+          "value": 6.18,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "個別",
+          "report_date": "2024-12-31"
+        },
+        {
+          "year": 2025,
+          "value": 6.15,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "個別",
+          "report_date": "2025-12-31"
+        }
+      ],
       "ownership": {
-        "directors": null,
+        "directors": 47.52,
         "directors_shares": 6957224.0,
         "foreign": 0.54,
-        "other": null,
+        "other": 51.94,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "30"
     },
     {
       "draw_date": "2026-10-16",
@@ -3021,9 +3584,9 @@
       "spread": -8.8,
       "premium": -13.33,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "電機機械",
+      "capital": 316796900.0,
+      "auditor": "安侯建業聯合會計師事務所",
       "dividends": [
         {
           "year": 2019,
@@ -3075,15 +3638,74 @@
           "source": "FinMind TaiwanStockDividend"
         }
       ],
-      "eps": [],
+      "eps": [
+        {
+          "year": 2018,
+          "value": 2.51,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2018-12-31"
+        },
+        {
+          "year": 2019,
+          "value": 6.01,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2019-12-31"
+        },
+        {
+          "year": 2020,
+          "value": 4.78,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2020-12-31"
+        },
+        {
+          "year": 2021,
+          "value": 4.12,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2021-12-31"
+        },
+        {
+          "year": 2022,
+          "value": 6.71,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2022-12-31"
+        },
+        {
+          "year": 2023,
+          "value": 9.8,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2023-12-31"
+        },
+        {
+          "year": 2024,
+          "value": 15.36,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2024-12-31"
+        },
+        {
+          "year": 2025,
+          "value": 11.35,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2025-12-31"
+        }
+      ],
       "ownership": {
-        "directors": null,
+        "directors": 18.84,
         "directors_shares": 5968204.0,
         "foreign": 10.15,
-        "other": null,
+        "other": 71.01,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "05"
     },
     {
       "draw_date": "2026-10-14",
@@ -3108,8 +3730,8 @@
         {
           "year": 2005,
           "cash": 0.0,
-          "stock": 1.67886107,
-          "total": 1.678861,
+          "stock": 2.05660481,
+          "total": 2.056605,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -3155,13 +3777,105 @@
           "source": "FinMind TaiwanStockDividend"
         }
       ],
-      "eps": [],
+      "eps": [
+        {
+          "year": 2013,
+          "value": -0.61,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2013-12-31"
+        },
+        {
+          "year": 2014,
+          "value": 0.36,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2014-12-31"
+        },
+        {
+          "year": 2015,
+          "value": -1.23,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2015-12-31"
+        },
+        {
+          "year": 2016,
+          "value": -1.22,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2016-12-31"
+        },
+        {
+          "year": 2017,
+          "value": -0.84,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2017-12-31"
+        },
+        {
+          "year": 2018,
+          "value": -2.62,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2018-12-31"
+        },
+        {
+          "year": 2019,
+          "value": 0.1,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2019-12-31"
+        },
+        {
+          "year": 2020,
+          "value": -1.19,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2020-12-31"
+        },
+        {
+          "year": 2021,
+          "value": -0.95,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2021-12-31"
+        },
+        {
+          "year": 2022,
+          "value": -0.96,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2022-12-31"
+        },
+        {
+          "year": 2023,
+          "value": -0.79,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2023-12-31"
+        },
+        {
+          "year": 2024,
+          "value": -1.58,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2024-12-31"
+        },
+        {
+          "year": 2025,
+          "value": 0.54,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2025-12-31"
+        }
+      ],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 39.58,
+        "directors_shares": 47262892.0,
+        "foreign": 3.22,
+        "other": 57.2,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -3187,13 +3901,70 @@
       "capital": 599886150.0,
       "auditor": "資誠聯合會計師事務所",
       "dividends": [],
-      "eps": [],
+      "eps": [
+        {
+          "year": 2014,
+          "value": -2.52,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2014-12-31"
+        },
+        {
+          "year": 2015,
+          "value": -1.42,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2015-12-31"
+        },
+        {
+          "year": 2016,
+          "value": -2.09,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2016-12-31"
+        },
+        {
+          "year": 2017,
+          "value": -2.62,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2017-12-31"
+        },
+        {
+          "year": 2022,
+          "value": -1.84,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "個別",
+          "report_date": "2022-12-31"
+        },
+        {
+          "year": 2023,
+          "value": -3.12,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "個別",
+          "report_date": "2023-12-31"
+        },
+        {
+          "year": 2024,
+          "value": -3.69,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "個別",
+          "report_date": "2024-12-31"
+        },
+        {
+          "year": 2025,
+          "value": -4.16,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "個別",
+          "report_date": "2025-12-31"
+        }
+      ],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 10.53,
+        "directors_shares": 6319203.0,
+        "foreign": 2.53,
+        "other": 86.94,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -3215,9 +3986,9 @@
       "spread": -18.0,
       "premium": -6.21,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "半導體業",
+      "capital": 3564634180.0,
+      "auditor": "資誠聯合會計師事務所",
       "dividends": [
         {
           "year": 2005,
@@ -3370,15 +4141,109 @@
           "source": "FinMind TaiwanStockDividend"
         }
       ],
-      "eps": [],
+      "eps": [
+        {
+          "year": 2013,
+          "value": 9.08,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2013-12-31"
+        },
+        {
+          "year": 2014,
+          "value": 3.52,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2014-12-31"
+        },
+        {
+          "year": 2015,
+          "value": -0.2,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2015-12-31"
+        },
+        {
+          "year": 2016,
+          "value": 6.21,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2016-12-31"
+        },
+        {
+          "year": 2017,
+          "value": 8.0,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2017-12-31"
+        },
+        {
+          "year": 2018,
+          "value": -0.82,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2018-12-31"
+        },
+        {
+          "year": 2019,
+          "value": 1.9,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2019-12-31"
+        },
+        {
+          "year": 2020,
+          "value": 6.1,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2020-12-31"
+        },
+        {
+          "year": 2021,
+          "value": 9.14,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2021-12-31"
+        },
+        {
+          "year": 2022,
+          "value": 3.19,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2022-12-31"
+        },
+        {
+          "year": 2023,
+          "value": 5.21,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2023-12-31"
+        },
+        {
+          "year": 2024,
+          "value": 9.25,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2024-12-31"
+        },
+        {
+          "year": 2025,
+          "value": 23.18,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2025-12-31"
+        }
+      ],
       "ownership": {
-        "directors": null,
+        "directors": 5.32,
         "directors_shares": 18963275.0,
         "foreign": 14.48,
-        "other": null,
+        "other": 80.2,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "24"
     },
     {
       "draw_date": "2026-10-08",
@@ -3396,9 +4261,9 @@
       "spread": -15.5,
       "premium": -28.18,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "食品工業",
+      "capital": 322530000.0,
+      "auditor": "勤業眾信聯合會計師事務所",
       "dividends": [
         {
           "year": 2024,
@@ -3415,15 +4280,39 @@
           "source": "FinMind TaiwanStockDividend"
         }
       ],
-      "eps": [],
+      "eps": [
+        {
+          "year": 2023,
+          "value": 6.15,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "個別",
+          "report_date": "2023-12-31"
+        },
+        {
+          "year": 2024,
+          "value": 3.04,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "個別",
+          "report_date": "2024-12-31"
+        },
+        {
+          "year": 2025,
+          "value": 3.05,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "個別",
+          "report_date": "2025-12-31"
+        }
+      ],
       "ownership": {
-        "directors": null,
+        "directors": 31.15,
         "directors_shares": 10047701.0,
         "foreign": 1.7,
-        "other": null,
+        "other": 67.15,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "02"
     },
     {
       "draw_date": "2026-10-06",
@@ -3489,13 +4378,56 @@
           "source": "TWSE 股利分派"
         }
       ],
-      "eps": [],
+      "eps": [
+        {
+          "year": 2020,
+          "value": 4.05,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2020-12-31"
+        },
+        {
+          "year": 2021,
+          "value": 6.21,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2021-12-31"
+        },
+        {
+          "year": 2022,
+          "value": 6.67,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2022-12-31"
+        },
+        {
+          "year": 2023,
+          "value": 5.59,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2023-12-31"
+        },
+        {
+          "year": 2024,
+          "value": 1.34,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2024-12-31"
+        },
+        {
+          "year": 2025,
+          "value": -0.71,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2025-12-31"
+        }
+      ],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 12.25,
+        "directors_shares": 6663765.0,
+        "foreign": 8.03,
+        "other": 79.72,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -3579,23 +4511,23 @@
         },
         {
           "year": 2014,
-          "cash": 1.53864239,
+          "cash": 1.6999893899999998,
           "stock": 0.0,
-          "total": 1.538642,
+          "total": 1.699989,
           "source": "FinMind TaiwanStockDividend"
         },
         {
           "year": 2015,
-          "cash": 1.422,
+          "cash": 1.7,
           "stock": 0.0,
-          "total": 1.422,
+          "total": 1.7,
           "source": "FinMind TaiwanStockDividend"
         },
         {
           "year": 2016,
-          "cash": 1.232,
+          "cash": 1.5,
           "stock": 0.0,
-          "total": 1.232,
+          "total": 1.5,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -3614,9 +4546,9 @@
         },
         {
           "year": 2019,
-          "cash": 0.97088802,
+          "cash": 1.00035138,
           "stock": 0.0,
-          "total": 0.970888,
+          "total": 1.000351,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -3642,9 +4574,9 @@
         },
         {
           "year": 2023,
-          "cash": 1.77064577,
+          "cash": 1.96738418,
           "stock": 0.0,
-          "total": 1.770646,
+          "total": 1.967384,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -3663,13 +4595,105 @@
           "source": "TWSE 股利分派"
         }
       ],
-      "eps": [],
+      "eps": [
+        {
+          "year": 2013,
+          "value": 1.08,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2013-12-31"
+        },
+        {
+          "year": 2014,
+          "value": 1.71,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2014-12-31"
+        },
+        {
+          "year": 2015,
+          "value": 1.58,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2015-12-31"
+        },
+        {
+          "year": 2016,
+          "value": 1.37,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2016-12-31"
+        },
+        {
+          "year": 2017,
+          "value": 2.02,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2017-12-31"
+        },
+        {
+          "year": 2018,
+          "value": 1.9,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2018-12-31"
+        },
+        {
+          "year": 2019,
+          "value": 1.08,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2019-12-31"
+        },
+        {
+          "year": 2020,
+          "value": 2.21,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2020-12-31"
+        },
+        {
+          "year": 2021,
+          "value": 4.1,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2021-12-31"
+        },
+        {
+          "year": 2022,
+          "value": 3.3,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2022-12-31"
+        },
+        {
+          "year": 2023,
+          "value": 2.03,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2023-12-31"
+        },
+        {
+          "year": 2024,
+          "value": 2.08,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2024-12-31"
+        },
+        {
+          "year": 2025,
+          "value": 3.15,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2025-12-31"
+        }
+      ],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 13.56,
+        "directors_shares": 35391397.0,
+        "foreign": 7.16,
+        "other": 79.28,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -3725,13 +4749,77 @@
           "source": "TWSE 股利分派"
         }
       ],
-      "eps": [],
+      "eps": [
+        {
+          "year": 2017,
+          "value": 0.63,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2017-12-31"
+        },
+        {
+          "year": 2018,
+          "value": 2.25,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2018-12-31"
+        },
+        {
+          "year": 2019,
+          "value": 3.4,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2019-12-31"
+        },
+        {
+          "year": 2020,
+          "value": 0.07,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2020-12-31"
+        },
+        {
+          "year": 2021,
+          "value": 0.39,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2021-12-31"
+        },
+        {
+          "year": 2022,
+          "value": -0.55,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2022-12-31"
+        },
+        {
+          "year": 2023,
+          "value": -1.3,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2023-12-31"
+        },
+        {
+          "year": 2024,
+          "value": -0.96,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2024-12-31"
+        },
+        {
+          "year": 2025,
+          "value": -1.65,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2025-12-31"
+        }
+      ],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 24.68,
+        "directors_shares": 17619991.0,
+        "foreign": 2.41,
+        "other": 72.91,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -3753,9 +4841,9 @@
       "spread": -3.9,
       "premium": -7.8,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "其他",
+      "capital": 726470680.0,
+      "auditor": "資誠聯合會計師事務所",
       "dividends": [
         {
           "year": 2012,
@@ -3817,9 +4905,9 @@
         },
         {
           "year": 2021,
-          "cash": 0.009369,
+          "cash": 0.4,
           "stock": 0.0,
-          "total": 0.009369,
+          "total": 0.4,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -3846,13 +4934,15 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 12.12,
         "directors_shares": 8803705.0,
         "foreign": 12.13,
-        "other": null,
+        "other": 75.75,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "20"
     },
     {
       "draw_date": "2026-09-30",
@@ -3870,9 +4960,9 @@
       "spread": -1.65,
       "premium": -6.87,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "電機機械",
+      "capital": 507310390.0,
+      "auditor": "安永聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -3884,13 +4974,15 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 52.71,
         "directors_shares": 26738891.0,
         "foreign": 0.04,
-        "other": null,
+        "other": 47.25,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "05"
     },
     {
       "draw_date": "2026-09-21",
@@ -4049,11 +5141,11 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 12.17,
+        "directors_shares": 27908107.0,
+        "foreign": 15.61,
+        "other": 72.22,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -4116,9 +5208,9 @@
         },
         {
           "year": 2017,
-          "cash": 4.02175926,
+          "cash": 4.64049089,
           "stock": 0.0,
-          "total": 4.021759,
+          "total": 4.640491,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -4144,9 +5236,9 @@
         },
         {
           "year": 2021,
-          "cash": 3.01836774,
+          "cash": 3.2195922599999998,
           "stock": 0.0,
-          "total": 3.018368,
+          "total": 3.219592,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -4181,11 +5273,11 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 1.0,
+        "directors_shares": 914399.0,
+        "foreign": 15.33,
+        "other": 83.67,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -4207,9 +5299,9 @@
       "spread": 21.0,
       "premium": 19.09,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "通信網路業",
+      "capital": 1272596920.0,
+      "auditor": "資誠聯合會計師事務所",
       "dividends": [
         {
           "year": 2008,
@@ -4234,9 +5326,9 @@
         },
         {
           "year": 2012,
-          "cash": 0.19904211,
+          "cash": 1.4928158299999998,
           "stock": 0.0,
-          "total": 0.199042,
+          "total": 1.492816,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -4270,13 +5362,15 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 11.99,
         "directors_shares": 15253244.0,
         "foreign": 4.29,
-        "other": null,
+        "other": 83.72,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "27"
     },
     {
       "draw_date": "2026-09-16",
@@ -4294,9 +5388,9 @@
       "spread": -580.0,
       "premium": -25.78,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "半導體業",
+      "capital": 330000000.0,
+      "auditor": "資誠聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -4308,13 +5402,15 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 25.55,
         "directors_shares": 8430844.0,
         "foreign": 18.54,
-        "other": null,
+        "other": 55.91,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "24"
     },
     {
       "draw_date": "2026-09-14",
@@ -4339,18 +5435,18 @@
         {
           "year": 2008,
           "cash": 0.25,
-          "stock": 0.090000022,
-          "total": 0.34,
+          "stock": 0.350000024,
+          "total": 0.6,
           "source": "FinMind TaiwanStockDividend"
         }
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 11.55,
+        "directors_shares": 6931240.0,
+        "foreign": 1.35,
+        "other": 87.1,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -4372,9 +5468,9 @@
       "spread": null,
       "premium": null,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "電子通路業",
+      "capital": 695141490.0,
+      "auditor": "南台聯合會計師事務所",
       "dividends": [
         {
           "year": 2005,
@@ -4393,13 +5489,15 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 5.29,
         "directors_shares": 3680000.0,
         "foreign": null,
         "other": null,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "29"
     },
     {
       "draw_date": "2026-09-14",
@@ -4424,8 +5522,8 @@
         {
           "year": 2005,
           "cash": 0.09775,
-          "stock": 0.097750914,
-          "total": 0.195501,
+          "stock": 0.29325274199999996,
+          "total": 0.391003,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -4523,11 +5621,11 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 51.59,
+        "directors_shares": 152471680.0,
+        "foreign": 11.16,
+        "other": 37.25,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -4641,11 +5739,11 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 30.82,
+        "directors_shares": 16997715.0,
+        "foreign": 51.1,
+        "other": 18.08,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -4667,9 +5765,9 @@
       "spread": 95.0,
       "premium": 57.58,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "其他電子業",
+      "capital": 534788780.0,
+      "auditor": "勤業眾信聯合會計師事務所",
       "dividends": [
         {
           "year": 2017,
@@ -4740,13 +5838,15 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 13.65,
         "directors_shares": 7298051.0,
         "foreign": 7.18,
-        "other": null,
+        "other": 79.17,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "31"
     },
     {
       "draw_date": "2026-09-10",
@@ -4764,9 +5864,9 @@
       "spread": 0.7,
       "premium": 2.46,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "建材營造",
+      "capital": 2269075980.0,
+      "auditor": "資誠聯合會計師事務所",
       "dividends": [
         {
           "year": 2012,
@@ -4872,13 +5972,15 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 26.1,
         "directors_shares": 59221112.0,
         "foreign": 4.27,
-        "other": null,
+        "other": 69.63,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "14"
     },
     {
       "draw_date": "2026-09-10",
@@ -4896,9 +5998,9 @@
       "spread": -4.4,
       "premium": -15.28,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "其他",
+      "capital": 2026062500.0,
+      "auditor": "資誠聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -4910,13 +6012,15 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 43.68,
         "directors_shares": 88505381.0,
         "foreign": 1.41,
-        "other": null,
+        "other": 54.91,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "20"
     },
     {
       "draw_date": "2026-09-10",
@@ -4934,9 +6038,9 @@
       "spread": -2.5,
       "premium": -13.89,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "居家生活",
+      "capital": 228400000.0,
+      "auditor": "勤業眾信聯合會計師事務所",
       "dividends": [
         {
           "year": 2016,
@@ -5011,13 +6115,15 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 19.09,
         "directors_shares": 4359200.0,
         "foreign": 0.13,
-        "other": null,
+        "other": 80.78,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "38"
     },
     {
       "draw_date": "2026-09-09",
@@ -5099,11 +6205,11 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 22.03,
+        "directors_shares": 20169052.0,
+        "foreign": 27.3,
+        "other": 50.67,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -5159,9 +6265,9 @@
         },
         {
           "year": 2022,
-          "cash": 0.0,
-          "stock": 0.285,
-          "total": 0.285,
+          "cash": 0.25,
+          "stock": 0.35,
+          "total": 0.6,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -5173,9 +6279,9 @@
         },
         {
           "year": 2024,
-          "cash": 0.05,
+          "cash": 0.2,
           "stock": 0.0,
-          "total": 0.05,
+          "total": 0.2,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -5189,11 +6295,11 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 11.97,
+        "directors_shares": 24290806.0,
+        "foreign": 1.92,
+        "other": 86.11,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -5279,11 +6385,11 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 45.99,
+        "directors_shares": 34156161.0,
+        "foreign": 1.42,
+        "other": 52.59,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -5446,11 +6552,11 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 21.24,
+        "directors_shares": 56683657.0,
+        "foreign": 10.54,
+        "other": 68.22,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -5472,9 +6578,9 @@
       "spread": 2.6,
       "premium": 13.0,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "建材營造",
+      "capital": 2010933750.0,
+      "auditor": "建智聯合會計師事務所",
       "dividends": [
         {
           "year": 2015,
@@ -5485,9 +6591,9 @@
         },
         {
           "year": 2016,
-          "cash": 0.2,
+          "cash": 0.5,
           "stock": 0.0,
-          "total": 0.2,
+          "total": 0.5,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -5529,6 +6635,13 @@
           "source": "FinMind TaiwanStockDividend"
         },
         {
+          "year": 2022,
+          "cash": 0.5,
+          "stock": 0.0,
+          "total": 0.5,
+          "source": "FinMind TaiwanStockDividend"
+        },
+        {
           "year": 2023,
           "cash": 1.3,
           "stock": 0.0,
@@ -5552,13 +6665,15 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 6.37,
         "directors_shares": 12806640.0,
         "foreign": 6.53,
-        "other": null,
+        "other": 87.1,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "14"
     },
     {
       "draw_date": "2026-09-04",
@@ -5576,9 +6691,9 @@
       "spread": -11.63,
       "premium": -23.79,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "其他電子業",
+      "capital": 256145000.0,
+      "auditor": "資誠聯合會計師事務所",
       "dividends": [
         {
           "year": 2024,
@@ -5597,13 +6712,15 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 13.77,
         "directors_shares": 3527000.0,
         "foreign": 1.52,
-        "other": null,
+        "other": 84.71,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "31"
     },
     {
       "draw_date": "2026-09-02",
@@ -5621,22 +6738,22 @@
       "spread": 5.3,
       "premium": 9.64,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "電子零組件業",
+      "capital": 304044770.0,
+      "auditor": "勤業眾信聯合會計師事務所",
       "dividends": [
         {
           "year": 2023,
-          "cash": 3.0,
+          "cash": 3.5,
           "stock": 0.0,
-          "total": 3.0,
+          "total": 3.5,
           "source": "FinMind TaiwanStockDividend"
         },
         {
           "year": 2024,
-          "cash": 2.3,
+          "cash": 2.8,
           "stock": 0.0,
-          "total": 2.3,
+          "total": 2.8,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -5649,13 +6766,15 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 18.82,
         "directors_shares": 5722538.0,
         "foreign": 1.9,
-        "other": null,
+        "other": 79.28,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "28"
     },
     {
       "draw_date": "2026-08-28",
@@ -5673,9 +6792,9 @@
       "spread": 2.85,
       "premium": 25.91,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "其他",
+      "capital": 638171400.0,
+      "auditor": "資誠聯合會計師事務所",
       "dividends": [
         {
           "year": 2011,
@@ -5693,9 +6812,9 @@
         },
         {
           "year": 2015,
-          "cash": 0.46855987,
+          "cash": 0.48808321,
           "stock": 0.0,
-          "total": 0.46856,
+          "total": 0.488083,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -5707,9 +6826,9 @@
         },
         {
           "year": 2017,
-          "cash": 0.05,
+          "cash": 0.3,
           "stock": 0.0,
-          "total": 0.05,
+          "total": 0.3,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -5730,13 +6849,15 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 32.99,
         "directors_shares": 21053851.0,
         "foreign": 5.68,
-        "other": null,
+        "other": 61.33,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "20"
     },
     {
       "draw_date": "2026-08-28",
@@ -5754,9 +6875,9 @@
       "spread": 8.6,
       "premium": 11.7,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "金融保險",
+      "capital": 4479727320.0,
+      "auditor": "資誠聯合會計師事務所",
       "dividends": [
         {
           "year": 2005,
@@ -5795,9 +6916,9 @@
         },
         {
           "year": 2012,
-          "cash": 1.54,
+          "cash": 1.79,
           "stock": 0.0,
-          "total": 1.54,
+          "total": 1.79,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -5809,9 +6930,9 @@
         },
         {
           "year": 2014,
-          "cash": 2.64,
+          "cash": 6.94521776,
           "stock": 0.0,
-          "total": 2.64,
+          "total": 6.945218,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -5897,13 +7018,15 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 63.08,
         "directors_shares": 282560912.0,
         "foreign": 2.29,
-        "other": null,
+        "other": 34.63,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "17"
     },
     {
       "draw_date": "2026-08-20",
@@ -5921,9 +7044,9 @@
       "spread": -14.1,
       "premium": -18.31,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "半導體業",
+      "capital": 1087325660.0,
+      "auditor": "安永聯合會計師事務所",
       "dividends": [
         {
           "year": 2005,
@@ -6038,17 +7161,26 @@
           "stock": 0.0,
           "total": 0.5,
           "source": "FinMind TaiwanStockDividend"
+        },
+        {
+          "year": 2023,
+          "cash": 0.49970721,
+          "stock": 0.0,
+          "total": 0.499707,
+          "source": "FinMind TaiwanStockDividend"
         }
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 20.34,
         "directors_shares": 22113094.0,
         "foreign": 7.37,
-        "other": null,
+        "other": 72.29,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "24"
     },
     {
       "draw_date": "2026-08-13",
@@ -6066,15 +7198,22 @@
       "spread": -0.2,
       "premium": -0.23,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "文化創意業",
+      "capital": 789368910.0,
+      "auditor": "勤業眾信聯合會計師事務所",
       "dividends": [
         {
           "year": 2012,
           "cash": 1.0,
           "stock": 0.5,
           "total": 1.5,
+          "source": "FinMind TaiwanStockDividend"
+        },
+        {
+          "year": 2013,
+          "cash": 0.0,
+          "stock": 0.8893206,
+          "total": 0.889321,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -6122,6 +7261,20 @@
           "source": "TPEx 股利分派"
         },
         {
+          "year": 2022,
+          "cash": 1.453129,
+          "stock": 0.0,
+          "total": 1.453129,
+          "source": "FinMind TaiwanStockDividend"
+        },
+        {
+          "year": 2023,
+          "cash": 0.5,
+          "stock": 0.0,
+          "total": 0.5,
+          "source": "FinMind TaiwanStockDividend"
+        },
+        {
           "year": 2024,
           "cash": 0.9399656,
           "stock": 0.0,
@@ -6131,13 +7284,15 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 11.83,
         "directors_shares": 9341338.0,
         "foreign": 14.0,
-        "other": null,
+        "other": 74.17,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "32"
     },
     {
       "draw_date": "2026-08-13",
@@ -6155,19 +7310,21 @@
       "spread": -6.5,
       "premium": -19.12,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "生技醫療",
+      "capital": 1149036200.0,
+      "auditor": "資誠聯合會計師事務所",
       "dividends": [],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 7.94,
         "directors_shares": 9121583.0,
         "foreign": 8.88,
-        "other": null,
+        "other": 83.18,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "22"
     },
     {
       "draw_date": "2026-08-10",
@@ -6185,15 +7342,15 @@
       "spread": -5.3,
       "premium": -11.78,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "食品工業",
+      "capital": 375998000.0,
+      "auditor": "安侯建業聯合會計師事務所",
       "dividends": [
         {
           "year": 2023,
           "cash": 1.5,
-          "stock": 0.0,
-          "total": 1.5,
+          "stock": 0.2,
+          "total": 1.7,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -6213,13 +7370,15 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 15.18,
         "directors_shares": 5708033.0,
         "foreign": 1.42,
-        "other": null,
+        "other": 83.4,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "02"
     },
     {
       "draw_date": "2026-08-10",
@@ -6237,9 +7396,9 @@
       "spread": -17.5,
       "premium": -19.89,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "生技醫療",
+      "capital": 428207450.0,
+      "auditor": "資誠聯合會計師事務所",
       "dividends": [
         {
           "year": 2015,
@@ -6288,9 +7447,9 @@
         },
         {
           "year": 2021,
-          "cash": 3.0,
+          "cash": 4.0,
           "stock": 0.0,
-          "total": 3.0,
+          "total": 4.0,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -6316,21 +7475,23 @@
         },
         {
           "year": 2025,
-          "cash": 2.5,
+          "cash": 3.0,
           "stock": 0.0,
-          "total": 2.5,
+          "total": 3.0,
           "source": "FinMind TaiwanStockDividend"
         }
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 47.81,
         "directors_shares": 20471612.0,
         "foreign": 2.88,
-        "other": null,
+        "other": 49.31,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "22"
     },
     {
       "draw_date": "2026-08-05",
@@ -6363,11 +7524,11 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 68.5,
+        "directors_shares": 189953476.0,
+        "foreign": 23.58,
+        "other": 7.92,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -6395,11 +7556,11 @@
       "dividends": [],
       "eps": [],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 59.11,
+        "directors_shares": 76177922.0,
+        "foreign": 4.13,
+        "other": 36.76,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -6428,8 +7589,8 @@
         {
           "year": 2008,
           "cash": 0.132958,
-          "stock": 0.1329584,
-          "total": 0.265916,
+          "stock": 0.46307180000000003,
+          "total": 0.59603,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -6449,11 +7610,11 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 0.97,
+        "directors_shares": 2778719.0,
+        "foreign": 3.0,
+        "other": 96.03,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -6475,9 +7636,9 @@
       "spread": -106.0,
       "premium": -14.23,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "半導體業",
+      "capital": 947328650.0,
+      "auditor": "勤業眾信聯合會計師事務所",
       "dividends": [
         {
           "year": 2021,
@@ -6517,13 +7678,15 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 11.83,
         "directors_shares": 11205380.0,
         "foreign": 14.41,
-        "other": null,
+        "other": 73.76,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "24"
     },
     {
       "draw_date": "2026-07-28",
@@ -6541,15 +7704,15 @@
       "spread": -7.7,
       "premium": -25.67,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "其他電子業",
+      "capital": 423298620.0,
+      "auditor": "資誠聯合會計師事務所",
       "dividends": [
         {
           "year": 2006,
           "cash": 0.0,
-          "stock": 1.25,
-          "total": 1.25,
+          "stock": 1.898580121,
+          "total": 1.89858,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -6568,35 +7731,37 @@
         },
         {
           "year": 2022,
+          "cash": 4.0,
+          "stock": 0.0,
+          "total": 4.0,
+          "source": "FinMind TaiwanStockDividend"
+        },
+        {
+          "year": 2023,
           "cash": 3.0,
           "stock": 0.0,
           "total": 3.0,
           "source": "FinMind TaiwanStockDividend"
         },
         {
-          "year": 2023,
-          "cash": 0.3,
-          "stock": 0.0,
-          "total": 0.3,
-          "source": "FinMind TaiwanStockDividend"
-        },
-        {
           "year": 2024,
-          "cash": 0.65,
+          "cash": 1.0,
           "stock": 0.0,
-          "total": 0.65,
+          "total": 1.0,
           "source": "FinMind TaiwanStockDividend"
         }
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 34.06,
         "directors_shares": 14416389.0,
         "foreign": 8.3,
-        "other": null,
+        "other": 57.64,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "31"
     },
     {
       "draw_date": "2026-07-24",
@@ -6635,8 +7800,8 @@
         {
           "year": 2007,
           "cash": 0.263411,
-          "stock": 0.0,
-          "total": 0.263411,
+          "stock": 0.60472782,
+          "total": 0.868139,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -6762,11 +7927,11 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 4.29,
+        "directors_shares": 24262751.0,
+        "foreign": 10.25,
+        "other": 85.46,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -6837,11 +8002,11 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 7.34,
+        "directors_shares": 12674508.0,
+        "foreign": 2.53,
+        "other": 90.13,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -6878,11 +8043,11 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 73.06,
+        "directors_shares": 43083518.0,
+        "foreign": 0.17,
+        "other": 26.77,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -7031,11 +8196,11 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 5.32,
+        "directors_shares": 65685936.0,
+        "foreign": 18.82,
+        "other": 75.86,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -7093,11 +8258,11 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 27.3,
+        "directors_shares": 28969306.0,
+        "foreign": 0.63,
+        "other": 72.07,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -7251,9 +8416,9 @@
         },
         {
           "year": 2024,
-          "cash": 1.0,
+          "cash": 1.2,
           "stock": 0.0,
-          "total": 1.0,
+          "total": 1.2,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -7267,11 +8432,11 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 14.36,
+        "directors_shares": 170047669.0,
+        "foreign": 11.94,
+        "other": 73.7,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -7293,15 +8458,15 @@
       "spread": -4.85,
       "premium": -28.87,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "半導體業",
+      "capital": 2353240000.0,
+      "auditor": "資誠聯合會計師事務所",
       "dividends": [
         {
           "year": 2005,
           "cash": 0.0,
-          "stock": 0.8,
-          "total": 0.8,
+          "stock": 1.0,
+          "total": 1.0,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -7342,13 +8507,15 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 6.53,
         "directors_shares": 15377814.0,
         "foreign": 0.85,
-        "other": null,
+        "other": 92.62,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "24"
     },
     {
       "draw_date": "2026-07-15",
@@ -7366,9 +8533,9 @@
       "spread": -9.05,
       "premium": -19.38,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "通信網路業",
+      "capital": 590736850.0,
+      "auditor": "資誠聯合會計師事務所",
       "dividends": [
         {
           "year": 2014,
@@ -7386,16 +8553,16 @@
         },
         {
           "year": 2016,
-          "cash": 0.81879779,
-          "stock": 1.39998622,
-          "total": 2.218784,
+          "cash": 2.35046232,
+          "stock": 2.46837804,
+          "total": 4.81884,
           "source": "FinMind TaiwanStockDividend"
         },
         {
           "year": 2017,
           "cash": 0.98731944,
-          "stock": 0.1479279685,
-          "total": 1.135247,
+          "stock": 0.9873195841,
+          "total": 1.974639,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -7416,13 +8583,15 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 24.72,
         "directors_shares": 14603771.0,
         "foreign": 1.49,
-        "other": null,
+        "other": 73.79,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "27"
     },
     {
       "draw_date": "2026-07-15",
@@ -7440,19 +8609,21 @@
       "spread": -2.7,
       "premium": -10.19,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "電子零組件業",
+      "capital": 960000000.0,
+      "auditor": "資誠聯合會計師事務所",
       "dividends": [],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 0.59,
         "directors_shares": 564574.0,
         "foreign": 15.42,
-        "other": null,
+        "other": 83.99,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "28"
     },
     {
       "draw_date": "2026-07-13",
@@ -7470,15 +8641,15 @@
       "spread": -19.5,
       "premium": -27.46,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "電腦及週邊設備",
+      "capital": 1455694500.0,
+      "auditor": "資誠聯合會計師事務所",
       "dividends": [
         {
           "year": 2017,
-          "cash": 0.18,
+          "cash": 0.8,
           "stock": 0.0,
-          "total": 0.18,
+          "total": 0.8,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -7543,13 +8714,15 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 58.06,
         "directors_shares": 84518169.0,
         "foreign": 5.75,
-        "other": null,
+        "other": 36.19,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "25"
     },
     {
       "draw_date": "2026-07-09",
@@ -7567,9 +8740,9 @@
       "spread": -0.45,
       "premium": -2.62,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "電機機械",
+      "capital": 1295004670.0,
+      "auditor": "安侯建業聯合會計師事務所",
       "dividends": [
         {
           "year": 2010,
@@ -7604,6 +8777,13 @@
           "cash": 1.06149856,
           "stock": 0.0,
           "total": 1.061499,
+          "source": "FinMind TaiwanStockDividend"
+        },
+        {
+          "year": 2015,
+          "cash": 0.0,
+          "stock": 0.92492729,
+          "total": 0.924927,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -7668,13 +8848,15 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 10.04,
         "directors_shares": 13000000.0,
         "foreign": 2.42,
-        "other": null,
+        "other": 87.54,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "05"
     },
     {
       "draw_date": "2026-07-09",
@@ -7692,19 +8874,21 @@
       "spread": -3.22,
       "premium": -11.31,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "生技醫療",
+      "capital": 450000000.0,
+      "auditor": "安侯建業聯合會計師事務所",
       "dividends": [],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 68.08,
         "directors_shares": 30634000.0,
         "foreign": 0.11,
-        "other": null,
+        "other": 31.81,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "22"
     },
     {
       "draw_date": "2026-07-08",
@@ -7722,9 +8906,9 @@
       "spread": -8.95,
       "premium": -16.89,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "電子零組件業",
+      "capital": 418906060.0,
+      "auditor": "勤業眾信聯合會計師事務所",
       "dividends": [
         {
           "year": 2013,
@@ -7779,21 +8963,23 @@
         },
         {
           "year": 2023,
-          "cash": 0.3,
+          "cash": 0.8,
           "stock": 0.0,
-          "total": 0.3,
+          "total": 0.8,
           "source": "FinMind TaiwanStockDividend"
         }
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 13.91,
         "directors_shares": 5824922.0,
         "foreign": 10.68,
-        "other": null,
+        "other": 75.41,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "28"
     },
     {
       "draw_date": "2026-07-07",
@@ -7811,15 +8997,15 @@
       "spread": -5.0,
       "premium": -10.0,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "其他",
+      "capital": 245000000.0,
+      "auditor": "勤業眾信聯合會計師事務所",
       "dividends": [
         {
           "year": 2018,
-          "cash": 2.93794925,
+          "cash": 3.0,
           "stock": 0.0,
-          "total": 2.937949,
+          "total": 3.0,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -7874,13 +9060,15 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 32.74,
         "directors_shares": 8022428.0,
         "foreign": 0.02,
-        "other": null,
+        "other": 67.24,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "20"
     },
     {
       "draw_date": "2026-07-07",
@@ -7898,9 +9086,9 @@
       "spread": -1.8,
       "premium": -16.36,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "化學工業",
+      "capital": 2218381880.0,
+      "auditor": "安侯建業聯合會計師事務所",
       "dividends": [
         {
           "year": 2005,
@@ -7953,9 +9141,9 @@
         },
         {
           "year": 2016,
-          "cash": 0.38136797,
+          "cash": 0.6746879,
           "stock": 0.18582134,
-          "total": 0.567189,
+          "total": 0.860509,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -7990,13 +9178,15 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 10.22,
         "directors_shares": 22676152.0,
         "foreign": 7.43,
-        "other": null,
+        "other": 82.35,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "21"
     },
     {
       "draw_date": "2026-07-06",
@@ -8014,9 +9204,9 @@
       "spread": -1.1,
       "premium": -5.24,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "電腦及週邊設備",
+      "capital": 844585480.0,
+      "auditor": "眾智聯合會計師事務所",
       "dividends": [
         {
           "year": 2007,
@@ -8083,9 +9273,9 @@
         },
         {
           "year": 2017,
-          "cash": 0.7999999,
+          "cash": 1.2999999,
           "stock": 0.0,
-          "total": 0.8,
+          "total": 1.3,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -8143,13 +9333,15 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 17.62,
         "directors_shares": 14883847.0,
         "foreign": 4.27,
-        "other": null,
+        "other": 78.11,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "25"
     },
     {
       "draw_date": "2026-07-06",
@@ -8251,11 +9443,11 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 9.37,
+        "directors_shares": 141106281.0,
+        "foreign": 3.99,
+        "other": 86.64,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -8277,19 +9469,21 @@
       "spread": null,
       "premium": null,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "生技醫療",
+      "capital": 450000000.0,
+      "auditor": "安侯建業聯合會計師事務所",
       "dividends": [],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 68.08,
         "directors_shares": 30634000.0,
         "foreign": 0.11,
-        "other": null,
+        "other": 31.81,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "22"
     },
     {
       "draw_date": "2026-06-22",
@@ -8307,9 +9501,9 @@
       "spread": -12.71,
       "premium": -28.95,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "生技醫療",
+      "capital": 521340000.0,
+      "auditor": "安侯建業聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -8321,13 +9515,15 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 15.72,
         "directors_shares": 8197200.0,
         "foreign": 1.6,
-        "other": null,
+        "other": 82.68,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "22"
     },
     {
       "draw_date": "2026-06-17",
@@ -8345,9 +9541,9 @@
       "spread": -9.0,
       "premium": -18.0,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "電子零組件業",
+      "capital": 869744660.0,
+      "auditor": "勤業眾信聯合會計師事務所",
       "dividends": [
         {
           "year": 2005,
@@ -8371,6 +9567,13 @@
           "source": "FinMind TaiwanStockDividend"
         },
         {
+          "year": 2008,
+          "cash": 0.0,
+          "stock": 0.20383036,
+          "total": 0.20383,
+          "source": "FinMind TaiwanStockDividend"
+        },
+        {
           "year": 2011,
           "cash": 1.3,
           "stock": 0.7,
@@ -8379,9 +9582,9 @@
         },
         {
           "year": 2012,
-          "cash": 1.495174,
+          "cash": 1.499999,
           "stock": 0.0,
-          "total": 1.495174,
+          "total": 1.499999,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -8481,13 +9684,15 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 10.84,
         "directors_shares": 9429524.0,
         "foreign": 6.73,
-        "other": null,
+        "other": 82.43,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "28"
     },
     {
       "draw_date": "2026-06-11",
@@ -8505,9 +9710,9 @@
       "spread": 5.72,
       "premium": 30.3,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "食品工業",
+      "capital": 1090751730.0,
+      "auditor": "資誠聯合會計師事務所",
       "dividends": [
         {
           "year": 2015,
@@ -8589,13 +9794,15 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 31.69,
         "directors_shares": 34566721.0,
         "foreign": 0.87,
-        "other": null,
+        "other": 67.44,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "02"
     },
     {
       "draw_date": "2026-06-10",
@@ -8628,11 +9835,11 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 14.85,
+        "directors_shares": 31332572.0,
+        "foreign": 7.14,
+        "other": 78.01,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -8654,9 +9861,9 @@
       "spread": 4.8,
       "premium": 13.33,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "數位雲端",
+      "capital": 150960250.0,
+      "auditor": "安侯建業聯合會計師事務所",
       "dividends": [
         {
           "year": 2024,
@@ -8675,13 +9882,15 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 60.37,
         "directors_shares": 9113477.0,
         "foreign": 6.98,
-        "other": null,
+        "other": 32.65,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "36"
     },
     {
       "draw_date": "2026-06-02",
@@ -8734,11 +9943,11 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 4.28,
+        "directors_shares": 7046867.0,
+        "foreign": 7.47,
+        "other": 88.25,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -8760,9 +9969,9 @@
       "spread": 35.6,
       "premium": 128.06,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "半導體業",
+      "capital": 6253056620.0,
+      "auditor": "安永聯合會計師事務所",
       "dividends": [
         {
           "year": 2005,
@@ -8854,13 +10063,15 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 3.5,
         "directors_shares": 21860032.0,
         "foreign": 25.53,
-        "other": null,
+        "other": 70.97,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "24"
     },
     {
       "draw_date": "2026-06-01",
@@ -8878,19 +10089,21 @@
       "spread": -3.4,
       "premium": -3.23,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "生技醫療",
+      "capital": 975311600.0,
+      "auditor": "資誠聯合會計師事務所",
       "dividends": [],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 27.8,
         "directors_shares": 27110573.0,
         "foreign": 3.06,
-        "other": null,
+        "other": 69.14,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "22"
     },
     {
       "draw_date": "2026-05-27",
@@ -8908,9 +10121,9 @@
       "spread": -1.2,
       "premium": -1.3,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "光電業",
+      "capital": 1474462750.0,
+      "auditor": "資誠聯合會計師事務所",
       "dividends": [
         {
           "year": 2005,
@@ -8979,13 +10192,15 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 14.13,
         "directors_shares": 20837789.0,
         "foreign": 7.92,
-        "other": null,
+        "other": 77.95,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "26"
     },
     {
       "draw_date": "2026-05-21",
@@ -9003,9 +10218,9 @@
       "spread": -18.9,
       "premium": -37.43,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "資訊服務業",
+      "capital": 252635000.0,
+      "auditor": "勤業眾信聯合會計師事務所",
       "dividends": [
         {
           "year": 2024,
@@ -9024,13 +10239,15 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 55.4,
         "directors_shares": 13996500.0,
         "foreign": 1.25,
-        "other": null,
+        "other": 43.35,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "30"
     },
     {
       "draw_date": "2026-05-19",
@@ -9048,9 +10265,9 @@
       "spread": 144.0,
       "premium": 169.41,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "其他電子業",
+      "capital": 180200000.0,
+      "auditor": "資誠聯合會計師事務所",
       "dividends": [
         {
           "year": 2023,
@@ -9076,13 +10293,15 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 22.06,
         "directors_shares": 3974517.0,
         "foreign": 0.93,
-        "other": null,
+        "other": 77.01,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "31"
     },
     {
       "draw_date": "2026-05-15",
@@ -9128,8 +10347,8 @@
         {
           "year": 2008,
           "cash": 0.4,
-          "stock": 0.55,
-          "total": 0.95,
+          "stock": 0.6000000000000001,
+          "total": 1.0,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -9248,11 +10467,11 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 33.86,
+        "directors_shares": 281116156.0,
+        "foreign": 6.24,
+        "other": 59.9,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -9394,11 +10613,11 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 9.11,
+        "directors_shares": 15967912.0,
+        "foreign": 23.78,
+        "other": 67.11,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -9442,11 +10661,11 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 33.38,
+        "directors_shares": 55056600.0,
+        "foreign": 0.52,
+        "other": 66.1,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -9480,6 +10699,13 @@
           "source": "FinMind TaiwanStockDividend"
         },
         {
+          "year": 2021,
+          "cash": 0.0,
+          "stock": 0.19999992,
+          "total": 0.2,
+          "source": "FinMind TaiwanStockDividend"
+        },
+        {
           "year": 2022,
           "cash": 0.1,
           "stock": 0.2,
@@ -9489,11 +10715,11 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 14.84,
+        "directors_shares": 11873803.0,
+        "foreign": 0.62,
+        "other": 84.54,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -9515,9 +10741,9 @@
       "spread": -21.5,
       "premium": -19.91,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "綠能環保",
+      "capital": 182500000.0,
+      "auditor": "資誠聯合會計師事務所",
       "dividends": [
         {
           "year": 2024,
@@ -9536,13 +10762,15 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 63.76,
         "directors_shares": 11636000.0,
         "foreign": 0.42,
-        "other": null,
+        "other": 35.82,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "35"
     },
     {
       "draw_date": "2026-05-04",
@@ -9560,9 +10788,9 @@
       "spread": 25.7,
       "premium": 48.49,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "半導體業",
+      "capital": 264986000.0,
+      "auditor": "資誠聯合會計師事務所",
       "dividends": [
         {
           "year": 2024,
@@ -9581,13 +10809,15 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 27.89,
         "directors_shares": 7389737.0,
         "foreign": 2.39,
-        "other": null,
+        "other": 69.72,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "24"
     },
     {
       "draw_date": "2026-04-30",
@@ -9627,11 +10857,11 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 18.5,
+        "directors_shares": 12960999.0,
+        "foreign": 0.82,
+        "other": 80.68,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -9653,9 +10883,9 @@
       "spread": 33.0,
       "premium": 25.78,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "電子零組件業",
+      "capital": 385008500.0,
+      "auditor": "勤業眾信聯合會計師事務所",
       "dividends": [
         {
           "year": 2012,
@@ -9751,13 +10981,15 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 16.63,
         "directors_shares": 6402067.0,
         "foreign": 0.59,
-        "other": null,
+        "other": 82.78,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "28"
     },
     {
       "draw_date": "2026-04-24",
@@ -9781,11 +11013,11 @@
       "dividends": [],
       "eps": [],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 22.96,
+        "directors_shares": 49578137.0,
+        "foreign": 5.56,
+        "other": 71.48,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -9829,11 +11061,11 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 23.57,
+        "directors_shares": 15216070.0,
+        "foreign": 0.39,
+        "other": 76.04,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -9855,34 +11087,36 @@
       "spread": -32.9,
       "premium": -27.42,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "綠能環保",
+      "capital": 377680960.0,
+      "auditor": "安侯建業聯合會計師事務所",
       "dividends": [
         {
           "year": 2024,
           "cash": 0.5,
-          "stock": 0.5,
-          "total": 1.0,
+          "stock": 1.0,
+          "total": 1.5,
           "source": "FinMind TaiwanStockDividend"
         },
         {
           "year": 2025,
-          "cash": 1.0,
+          "cash": 1.5,
           "stock": 0.0,
-          "total": 1.0,
+          "total": 1.5,
           "source": "FinMind TaiwanStockDividend"
         }
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 37.81,
         "directors_shares": 14281359.0,
         "foreign": 0.19,
-        "other": null,
+        "other": 62.0,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "35"
     },
     {
       "draw_date": "2026-04-16",
@@ -9900,9 +11134,9 @@
       "spread": 752.0,
       "premium": 119.75,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "半導體業",
+      "capital": 405319110.0,
+      "auditor": "資誠聯合會計師事務所",
       "dividends": [
         {
           "year": 2024,
@@ -9921,13 +11155,15 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 30.08,
         "directors_shares": 12193349.0,
         "foreign": 28.05,
-        "other": null,
+        "other": 41.87,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "24"
     },
     {
       "draw_date": "2026-04-14",
@@ -9960,11 +11196,11 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 57.03,
+        "directors_shares": 69753752.0,
+        "foreign": 0.91,
+        "other": 42.06,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -9986,9 +11222,9 @@
       "spread": -5.4,
       "premium": -17.42,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "居家生活",
+      "capital": 280000000.0,
+      "auditor": "資誠聯合會計師事務所",
       "dividends": [
         {
           "year": 2024,
@@ -10007,13 +11243,15 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 50.49,
         "directors_shares": 14138000.0,
         "foreign": 1.55,
-        "other": null,
+        "other": 47.96,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "38"
     },
     {
       "draw_date": "2026-04-10",
@@ -10031,9 +11269,9 @@
       "spread": -1.7,
       "premium": -16.5,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "通信網路業",
+      "capital": 878254140.0,
+      "auditor": "大中國際聯合會計師事務所",
       "dividends": [
         {
           "year": 2010,
@@ -10095,13 +11333,15 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 13.59,
         "directors_shares": 11935908.0,
         "foreign": 2.56,
-        "other": null,
+        "other": 83.85,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "27"
     },
     {
       "draw_date": "2026-04-07",
@@ -10119,9 +11359,9 @@
       "spread": 4.0,
       "premium": 2.5,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "其他電子業",
+      "capital": 716846960.0,
+      "auditor": "勤業眾信聯合會計師事務所",
       "dividends": [
         {
           "year": 2008,
@@ -10153,9 +11393,9 @@
         },
         {
           "year": 2014,
-          "cash": 3.5,
+          "cash": 4.0,
           "stock": 0.0,
-          "total": 3.5,
+          "total": 4.0,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -10205,23 +11445,23 @@
         },
         {
           "year": 2021,
-          "cash": 2.0,
+          "cash": 5.0,
           "stock": 0.0,
-          "total": 2.0,
+          "total": 5.0,
           "source": "FinMind TaiwanStockDividend"
         },
         {
           "year": 2022,
-          "cash": 6.05656787,
+          "cash": 8.07542383,
           "stock": 0.0,
-          "total": 6.056568,
+          "total": 8.075424,
           "source": "FinMind TaiwanStockDividend"
         },
         {
           "year": 2023,
-          "cash": 7.93474298,
+          "cash": 8.92658585,
           "stock": 0.0,
-          "total": 7.934743,
+          "total": 8.926586,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -10241,13 +11481,15 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 19.95,
         "directors_shares": 14303992.0,
         "foreign": 15.71,
-        "other": null,
+        "other": 64.34,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "31"
     },
     {
       "draw_date": "2026-03-31",
@@ -10364,11 +11606,11 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 20.73,
+        "directors_shares": 13709311.0,
+        "foreign": 7.9,
+        "other": 71.37,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -10390,9 +11632,9 @@
       "spread": -4.14,
       "premium": -37.2,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "電子零組件業",
+      "capital": 1375821570.0,
+      "auditor": "安侯建業聯合會計師事務所",
       "dividends": [
         {
           "year": 2005,
@@ -10418,8 +11660,8 @@
         {
           "year": 2008,
           "cash": 0.5,
-          "stock": 1.05,
-          "total": 1.55,
+          "stock": 1.5,
+          "total": 2.0,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -10431,9 +11673,9 @@
         },
         {
           "year": 2014,
-          "cash": 0.125,
+          "cash": 0.37,
           "stock": 0.13,
-          "total": 0.255,
+          "total": 0.5,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -10468,13 +11710,15 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 8.35,
         "directors_shares": 11487309.0,
         "foreign": 4.31,
-        "other": null,
+        "other": 87.34,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "28"
     },
     {
       "draw_date": "2026-03-24",
@@ -10492,9 +11736,9 @@
       "spread": 25.4,
       "premium": 35.28,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "金融保險",
+      "capital": 250000000.0,
+      "auditor": "資誠聯合會計師事務所",
       "dividends": [
         {
           "year": 2018,
@@ -10555,13 +11799,15 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 23.2,
         "directors_shares": 5799615.0,
         "foreign": 0.08,
-        "other": null,
+        "other": 76.72,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "17"
     },
     {
       "draw_date": "2026-03-24",
@@ -10594,11 +11840,11 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 49.53,
+        "directors_shares": 22564490.0,
+        "foreign": 1.77,
+        "other": 48.7,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -10653,6 +11899,13 @@
           "source": "FinMind TaiwanStockDividend"
         },
         {
+          "year": 2021,
+          "cash": 1.65971085,
+          "stock": 0.0,
+          "total": 1.659711,
+          "source": "FinMind TaiwanStockDividend"
+        },
+        {
           "year": 2022,
           "cash": 0.44999999,
           "stock": 0.0,
@@ -10662,11 +11915,11 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 36.26,
+        "directors_shares": 17765783.0,
+        "foreign": 67.98,
+        "other": 0.0,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -10739,11 +11992,11 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 55.24,
+        "directors_shares": 106054483.0,
+        "foreign": 2.58,
+        "other": 42.18,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -10784,6 +12037,13 @@
           "source": "FinMind TaiwanStockDividend"
         },
         {
+          "year": 2024,
+          "cash": 1.2,
+          "stock": 0.0,
+          "total": 1.2,
+          "source": "FinMind TaiwanStockDividend"
+        },
+        {
           "year": 2025,
           "cash": 1.24,
           "stock": 0.0,
@@ -10794,11 +12054,11 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 65.58,
+        "directors_shares": 24384062.0,
+        "foreign": 0.9,
+        "other": 33.52,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -10820,9 +12080,9 @@
       "spread": -21.33,
       "premium": -22.85,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "運動休閒",
+      "capital": 333770000.0,
+      "auditor": "安永聯合會計師事務所",
       "dividends": [
         {
           "year": 2024,
@@ -10841,13 +12101,15 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 62.22,
         "directors_shares": 20768784.0,
         "foreign": 0.35,
-        "other": null,
+        "other": 37.43,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "37"
     },
     {
       "draw_date": "2026-03-17",
@@ -10934,9 +12196,9 @@
         },
         {
           "year": 2015,
-          "cash": 2.078694,
+          "cash": 2.834582,
           "stock": 0.0,
-          "total": 2.078694,
+          "total": 2.834582,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -11013,11 +12275,11 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 9.36,
+        "directors_shares": 29511263.0,
+        "foreign": 8.27,
+        "other": 82.37,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -11039,19 +12301,21 @@
       "spread": -16.2,
       "premium": -45.0,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "生技醫療",
+      "capital": 1343160260.0,
+      "auditor": "資誠聯合會計師事務所",
       "dividends": [],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 36.6,
         "directors_shares": 49156243.0,
         "foreign": 0.36,
-        "other": null,
+        "other": 63.04,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "22"
     },
     {
       "draw_date": "2026-03-13",
@@ -11074,6 +12338,13 @@
       "auditor": "資誠聯合會計師事務所",
       "dividends": [
         {
+          "year": 2005,
+          "cash": 0.0,
+          "stock": 0.6,
+          "total": 0.6,
+          "source": "FinMind TaiwanStockDividend"
+        },
+        {
           "year": 2006,
           "cash": 1.50867057,
           "stock": 0.30173412,
@@ -11083,8 +12354,8 @@
         {
           "year": 2007,
           "cash": 1.75828694,
-          "stock": 0.09768262,
-          "total": 1.85597,
+          "stock": 0.39073044,
+          "total": 2.149017,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -11158,6 +12429,13 @@
           "source": "FinMind TaiwanStockDividend"
         },
         {
+          "year": 2020,
+          "cash": 0.49068803,
+          "stock": 0.0,
+          "total": 0.490688,
+          "source": "FinMind TaiwanStockDividend"
+        },
+        {
           "year": 2021,
           "cash": 1.0,
           "stock": 0.0,
@@ -11196,11 +12474,11 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 12.23,
+        "directors_shares": 41344028.0,
+        "foreign": 6.93,
+        "other": 80.84,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -11270,9 +12548,9 @@
         },
         {
           "year": 2012,
-          "cash": 0.6,
+          "cash": 1.0,
           "stock": 0.0,
-          "total": 0.6,
+          "total": 1.0,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -11370,11 +12648,11 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 6.97,
+        "directors_shares": 19992956.0,
+        "foreign": 35.56,
+        "other": 57.47,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -11396,9 +12674,9 @@
       "spread": 9.0,
       "premium": 18.0,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "電機機械",
+      "capital": 1540201620.0,
+      "auditor": "資誠聯合會計師事務所",
       "dividends": [
         {
           "year": 2005,
@@ -11417,29 +12695,29 @@
         {
           "year": 2007,
           "cash": 0.0,
-          "stock": 0.540395477,
-          "total": 0.540395,
+          "stock": 1.153117409,
+          "total": 1.153117,
           "source": "FinMind TaiwanStockDividend"
         },
         {
           "year": 2008,
           "cash": 0.0,
-          "stock": 0.8902084237,
-          "total": 0.890208,
+          "stock": 1.0290459316,
+          "total": 1.029046,
           "source": "FinMind TaiwanStockDividend"
         },
         {
           "year": 2010,
           "cash": 0.36,
-          "stock": 0.038908511,
-          "total": 0.398909,
+          "stock": 0.199999958,
+          "total": 0.56,
           "source": "FinMind TaiwanStockDividend"
         },
         {
           "year": 2011,
           "cash": 0.38107383,
-          "stock": 0.0,
-          "total": 0.381074,
+          "stock": 0.2789309809,
+          "total": 0.660005,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -11451,28 +12729,30 @@
         },
         {
           "year": 2024,
-          "cash": 0.30054257,
+          "cash": 0.50090428,
           "stock": 0.0,
-          "total": 0.300543,
+          "total": 0.500904,
           "source": "FinMind TaiwanStockDividend"
         },
         {
           "year": 2025,
-          "cash": 0.43255128,
+          "cash": 0.86510256,
           "stock": 0.0,
-          "total": 0.432551,
+          "total": 0.865103,
           "source": "FinMind TaiwanStockDividend"
         }
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 34.61,
         "directors_shares": 53312728.0,
         "foreign": 51.94,
-        "other": null,
+        "other": 13.45,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "05"
     },
     {
       "draw_date": "2026-03-11",
@@ -11545,16 +12825,23 @@
         },
         {
           "year": 2013,
-          "cash": 0.1,
+          "cash": 0.6,
           "stock": 0.0,
-          "total": 0.1,
+          "total": 0.6,
           "source": "FinMind TaiwanStockDividend"
         },
         {
           "year": 2014,
-          "cash": 0.23,
+          "cash": 0.5,
           "stock": 0.0,
-          "total": 0.23,
+          "total": 0.5,
+          "source": "FinMind TaiwanStockDividend"
+        },
+        {
+          "year": 2015,
+          "cash": 0.3,
+          "stock": 0.0,
+          "total": 0.3,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -11580,9 +12867,9 @@
         },
         {
           "year": 2022,
-          "cash": 3.3,
+          "cash": 4.5,
           "stock": 0.0,
-          "total": 3.3,
+          "total": 4.5,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -11595,11 +12882,11 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 4.77,
+        "directors_shares": 17470031.0,
+        "foreign": 4.02,
+        "other": 91.21,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -11769,11 +13056,11 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 24.58,
+        "directors_shares": 129512677.0,
+        "foreign": 16.61,
+        "other": 58.81,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -11795,9 +13082,9 @@
       "spread": 7.05,
       "premium": 31.33,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "其他",
+      "capital": 1773246500.0,
+      "auditor": "安侯建業聯合會計師事務所",
       "dividends": [
         {
           "year": 2005,
@@ -11843,16 +13130,16 @@
         },
         {
           "year": 2016,
-          "cash": 2.52262139,
+          "cash": 2.8784747299999998,
           "stock": 0.0,
-          "total": 2.522621,
+          "total": 2.878475,
           "source": "FinMind TaiwanStockDividend"
         },
         {
           "year": 2017,
-          "cash": 1.54971055,
+          "cash": 2.0,
           "stock": 0.0,
-          "total": 1.549711,
+          "total": 2.0,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -11881,35 +13168,51 @@
         },
         {
           "year": 2021,
-          "cash": 1.11382579,
+          "cash": 1.5348243099999999,
           "stock": 0.0,
-          "total": 1.113826,
+          "total": 1.534824,
+          "source": "FinMind TaiwanStockDividend"
+        },
+        {
+          "year": 2022,
+          "cash": 0.44082635,
+          "stock": 0.0,
+          "total": 0.440826,
           "source": "FinMind TaiwanStockDividend"
         },
         {
           "year": 2023,
-          "cash": 0.28213426,
+          "cash": 0.79056452,
           "stock": 0.0,
-          "total": 0.282134,
+          "total": 0.790565,
           "source": "FinMind TaiwanStockDividend"
         },
         {
           "year": 2024,
-          "cash": 0.27040138,
+          "cash": 0.5,
           "stock": 0.0,
-          "total": 0.270401,
+          "total": 0.5,
+          "source": "FinMind TaiwanStockDividend"
+        },
+        {
+          "year": 2025,
+          "cash": 0.5,
+          "stock": 0.0,
+          "total": 0.5,
           "source": "FinMind TaiwanStockDividend"
         }
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 6.2,
         "directors_shares": 11000726.0,
         "foreign": 15.01,
-        "other": null,
+        "other": 78.79,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "20"
     },
     {
       "draw_date": "2026-03-06",
@@ -11927,29 +13230,29 @@
       "spread": 11.75,
       "premium": 33.57,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "電機機械",
+      "capital": 417828000.0,
+      "auditor": "資誠聯合會計師事務所",
       "dividends": [
         {
           "year": 2015,
+          "cash": 2.0,
+          "stock": 1.0,
+          "total": 3.0,
+          "source": "FinMind TaiwanStockDividend"
+        },
+        {
+          "year": 2016,
           "cash": 1.0,
           "stock": 1.0,
           "total": 2.0,
           "source": "FinMind TaiwanStockDividend"
         },
         {
-          "year": 2016,
-          "cash": 0.5,
-          "stock": 1.0,
-          "total": 1.5,
-          "source": "FinMind TaiwanStockDividend"
-        },
-        {
           "year": 2017,
-          "cash": 1.0,
+          "cash": 2.0,
           "stock": 0.0,
-          "total": 1.0,
+          "total": 2.0,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -11970,23 +13273,23 @@
         },
         {
           "year": 2021,
-          "cash": 1.0,
+          "cash": 1.5,
           "stock": 0.0,
-          "total": 1.0,
+          "total": 1.5,
           "source": "FinMind TaiwanStockDividend"
         },
         {
           "year": 2022,
-          "cash": 1.0,
+          "cash": 1.5,
           "stock": 0.0,
-          "total": 1.0,
+          "total": 1.5,
           "source": "FinMind TaiwanStockDividend"
         },
         {
           "year": 2023,
-          "cash": 1.1,
+          "cash": 1.5,
           "stock": 0.0,
-          "total": 1.1,
+          "total": 1.5,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -12013,13 +13316,15 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 19.49,
         "directors_shares": 8142905.0,
         "foreign": 3.4,
-        "other": null,
+        "other": 77.11,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "05"
     },
     {
       "draw_date": "2026-03-03",
@@ -12037,9 +13342,9 @@
       "spread": -2.2,
       "premium": -6.67,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "電子零組件業",
+      "capital": 1962370000.0,
+      "auditor": "資誠聯合會計師事務所",
       "dividends": [
         {
           "year": 2006,
@@ -12109,13 +13414,15 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 26.73,
         "directors_shares": 52446920.0,
         "foreign": 23.5,
-        "other": null,
+        "other": 49.77,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "28"
     },
     {
       "draw_date": "2026-03-02",
@@ -12139,11 +13446,11 @@
       "dividends": [],
       "eps": [],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 20.5,
+        "directors_shares": 8991000.0,
+        "foreign": 0.84,
+        "other": 78.66,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -12165,9 +13472,9 @@
       "spread": -7.1,
       "premium": -35.5,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "居家生活",
+      "capital": 366423040.0,
+      "auditor": "資誠聯合會計師事務所",
       "dividends": [
         {
           "year": 2014,
@@ -12178,9 +13485,9 @@
         },
         {
           "year": 2015,
-          "cash": 7.5,
+          "cash": 8.0,
           "stock": 0.0,
-          "total": 7.5,
+          "total": 8.0,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -12245,13 +13552,15 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 16.56,
         "directors_shares": 6067198.0,
         "foreign": 3.34,
-        "other": null,
+        "other": 80.1,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "38"
     },
     {
       "draw_date": "2026-02-03",
@@ -12269,9 +13578,9 @@
       "spread": -42.5,
       "premium": -13.45,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "通信網路業",
+      "capital": 1136405670.0,
+      "auditor": "資誠聯合會計師事務所",
       "dividends": [
         {
           "year": 2008,
@@ -12296,16 +13605,23 @@
         },
         {
           "year": 2012,
-          "cash": 0.8,
+          "cash": 1.3,
           "stock": 0.0,
-          "total": 0.8,
+          "total": 1.3,
           "source": "FinMind TaiwanStockDividend"
         },
         {
           "year": 2013,
-          "cash": 1.07813716,
+          "cash": 1.24400442,
           "stock": 0.0,
-          "total": 1.078137,
+          "total": 1.244004,
+          "source": "FinMind TaiwanStockDividend"
+        },
+        {
+          "year": 2014,
+          "cash": 0.49612527,
+          "stock": 0.0,
+          "total": 0.496125,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -12359,17 +13675,26 @@
           "stock": 0.0,
           "total": 0.5,
           "source": "FinMind TaiwanStockDividend"
+        },
+        {
+          "year": 2023,
+          "cash": 0.5,
+          "stock": 0.0,
+          "total": 0.5,
+          "source": "FinMind TaiwanStockDividend"
         }
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 9.34,
         "directors_shares": 10613482.0,
         "foreign": 27.64,
-        "other": null,
+        "other": 63.02,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "27"
     },
     {
       "draw_date": "2026-02-02",
@@ -12394,8 +13719,8 @@
         {
           "year": 2005,
           "cash": 0.25,
-          "stock": 1.1,
-          "total": 1.35,
+          "stock": 1.25,
+          "total": 1.5,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -12533,13 +13858,105 @@
           "source": "TWSE 股利分派"
         }
       ],
-      "eps": [],
+      "eps": [
+        {
+          "year": 2013,
+          "value": 1.78,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2013-12-31"
+        },
+        {
+          "year": 2014,
+          "value": 2.28,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2014-12-31"
+        },
+        {
+          "year": 2015,
+          "value": 2.34,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2015-12-31"
+        },
+        {
+          "year": 2016,
+          "value": 1.55,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2016-12-31"
+        },
+        {
+          "year": 2017,
+          "value": 1.5,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2017-12-31"
+        },
+        {
+          "year": 2018,
+          "value": 1.69,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2018-12-31"
+        },
+        {
+          "year": 2019,
+          "value": 1.34,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2019-12-31"
+        },
+        {
+          "year": 2020,
+          "value": 1.98,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2020-12-31"
+        },
+        {
+          "year": 2021,
+          "value": 3.14,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2021-12-31"
+        },
+        {
+          "year": 2022,
+          "value": 2.34,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2022-12-31"
+        },
+        {
+          "year": 2023,
+          "value": -0.25,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2023-12-31"
+        },
+        {
+          "year": 2024,
+          "value": 1.45,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2024-12-31"
+        },
+        {
+          "year": 2025,
+          "value": 2.75,
+          "source": "MOPS 個股年度綜合損益表 t164sb04",
+          "report_type": "合併",
+          "report_date": "2025-12-31"
+        }
+      ],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 8.1,
+        "directors_shares": 12258852.0,
+        "foreign": 12.17,
+        "other": 79.73,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -12561,9 +13978,9 @@
       "spread": -2.85,
       "premium": -16.96,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "運動休閒",
+      "capital": 475000000.0,
+      "auditor": "國富浩華聯合會計師事務所",
       "dividends": [
         {
           "year": 2020,
@@ -12599,17 +14016,26 @@
           "stock": 0.0,
           "total": 1.0,
           "source": "FinMind TaiwanStockDividend"
+        },
+        {
+          "year": 2025,
+          "cash": 0.5,
+          "stock": 0.0,
+          "total": 0.5,
+          "source": "FinMind TaiwanStockDividend"
         }
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 15.81,
         "directors_shares": 7509293.0,
         "foreign": 4.56,
-        "other": null,
+        "other": 79.63,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "37"
     },
     {
       "draw_date": "2026-02-02",
@@ -12641,8 +14067,8 @@
         {
           "year": 2011,
           "cash": 6.6,
-          "stock": 0.0,
-          "total": 6.6,
+          "stock": 1.0,
+          "total": 7.6,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -12668,16 +14094,23 @@
         },
         {
           "year": 2015,
-          "cash": 1.4,
+          "cash": 2.0,
           "stock": 0.0,
-          "total": 1.4,
+          "total": 2.0,
           "source": "FinMind TaiwanStockDividend"
         },
         {
           "year": 2016,
-          "cash": 2.765619,
+          "cash": 4.1375399999999996,
           "stock": 0.0,
-          "total": 2.765619,
+          "total": 4.13754,
+          "source": "FinMind TaiwanStockDividend"
+        },
+        {
+          "year": 2017,
+          "cash": 4.14,
+          "stock": 0.0,
+          "total": 4.14,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -12689,47 +14122,54 @@
         },
         {
           "year": 2019,
-          "cash": 1.50434588,
+          "cash": 1.99251109,
           "stock": 0.0,
-          "total": 1.504346,
+          "total": 1.992511,
           "source": "FinMind TaiwanStockDividend"
         },
         {
           "year": 2020,
-          "cash": 0.85588636,
+          "cash": 2.06237678,
           "stock": 0.0,
-          "total": 0.855886,
+          "total": 2.062377,
           "source": "FinMind TaiwanStockDividend"
         },
         {
           "year": 2021,
-          "cash": 1.24948868,
+          "cash": 1.99918189,
           "stock": 0.0,
-          "total": 1.249489,
+          "total": 1.999182,
           "source": "FinMind TaiwanStockDividend"
         },
         {
           "year": 2022,
-          "cash": 0.37997,
+          "cash": 2.09983423,
           "stock": 0.0,
-          "total": 0.37997,
+          "total": 2.099834,
           "source": "FinMind TaiwanStockDividend"
         },
         {
           "year": 2023,
-          "cash": 0.09497321,
+          "cash": 1.99943623,
           "stock": 0.0,
-          "total": 0.094973,
+          "total": 1.999436,
+          "source": "FinMind TaiwanStockDividend"
+        },
+        {
+          "year": 2024,
+          "cash": 0.0,
+          "stock": 0.99856445,
+          "total": 0.998564,
           "source": "FinMind TaiwanStockDividend"
         }
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 24.01,
+        "directors_shares": 18583672.0,
+        "foreign": 29.2,
+        "other": 46.79,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -12876,9 +14316,9 @@
       "spread": -0.5,
       "premium": -2.45,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "建材營造",
+      "capital": 510000000.0,
+      "auditor": "安侯建業聯合會計師事務所",
       "dividends": [
         {
           "year": 2019,
@@ -12932,13 +14372,15 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 15.83,
         "directors_shares": 8073275.0,
         "foreign": 0.03,
-        "other": null,
+        "other": 84.14,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "14"
     },
     {
       "draw_date": "2026-01-27",
@@ -12956,9 +14398,9 @@
       "spread": -5.73,
       "premium": -36.97,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "觀光餐旅",
+      "capital": 1040962090.0,
+      "auditor": "安侯建業聯合會計師事務所",
       "dividends": [
         {
           "year": 2007,
@@ -13012,13 +14454,15 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 12.4,
         "directors_shares": 12907664.0,
         "foreign": 0.29,
-        "other": null,
+        "other": 87.31,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "16"
     },
     {
       "draw_date": "2026-01-27",
@@ -13042,11 +14486,11 @@
       "dividends": [],
       "eps": [],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 26.79,
+        "directors_shares": 9679619.0,
+        "foreign": 12.24,
+        "other": 60.97,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -13216,11 +14660,11 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 12.07,
+        "directors_shares": 22732312.0,
+        "foreign": 3.78,
+        "other": 84.15,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -13242,9 +14686,9 @@
       "spread": 71.5,
       "premium": 238.33,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "半導體業",
+      "capital": 625970000.0,
+      "auditor": "安永聯合會計師事務所",
       "dividends": [
         {
           "year": 2025,
@@ -13256,13 +14700,15 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 58.29,
         "directors_shares": 36489000.0,
         "foreign": 55.3,
-        "other": null,
+        "other": 0.0,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "24"
     },
     {
       "draw_date": "2026-01-22",
@@ -13372,11 +14818,11 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 29.18,
+        "directors_shares": 101316904.0,
+        "foreign": 2.19,
+        "other": 68.63,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -13398,34 +14844,36 @@
       "spread": 85.2,
       "premium": 63.68,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "其他電子業",
+      "capital": 466620000.0,
+      "auditor": "安侯建業聯合會計師事務所",
       "dividends": [
         {
           "year": 2024,
-          "cash": 4.9,
+          "cash": 9.0,
           "stock": 0.0,
-          "total": 4.9,
+          "total": 9.0,
           "source": "FinMind TaiwanStockDividend"
         },
         {
           "year": 2025,
-          "cash": 4.0,
+          "cash": 8.0,
           "stock": 0.0,
-          "total": 4.0,
+          "total": 8.0,
           "source": "FinMind TaiwanStockDividend"
         }
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 29.11,
         "directors_shares": 13584884.0,
         "foreign": 21.9,
-        "other": null,
+        "other": 48.99,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "31"
     },
     {
       "draw_date": "2026-01-21",
@@ -13443,9 +14891,9 @@
       "spread": -1.5,
       "premium": -6.82,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "觀光餐旅",
+      "capital": 588616580.0,
+      "auditor": "資誠聯合會計師事務所",
       "dividends": [
         {
           "year": 2005,
@@ -13484,9 +14932,9 @@
         },
         {
           "year": 2012,
-          "cash": 0.72,
+          "cash": 2.05,
           "stock": 0.0,
-          "total": 0.72,
+          "total": 2.05,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -13565,13 +15013,15 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 41.67,
         "directors_shares": 24527067.0,
         "foreign": 0.27,
-        "other": null,
+        "other": 58.06,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "16"
     },
     {
       "draw_date": "2026-01-21",
@@ -13595,9 +15045,9 @@
       "dividends": [
         {
           "year": 2020,
-          "cash": 0.6,
-          "stock": 1.6,
-          "total": 2.2,
+          "cash": 1.6,
+          "stock": 2.6,
+          "total": 4.2,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -13624,8 +15074,8 @@
         {
           "year": 2024,
           "cash": 0.5,
-          "stock": 0.0,
-          "total": 0.5,
+          "stock": 1.0,
+          "total": 1.5,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -13639,11 +15089,11 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 21.56,
+        "directors_shares": 8675200.0,
+        "foreign": 15.64,
+        "other": 62.8,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -13665,41 +15115,43 @@
       "spread": -17.0,
       "premium": -30.91,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "觀光餐旅",
+      "capital": 268340000.0,
+      "auditor": "安侯建業聯合會計師事務所",
       "dividends": [
         {
           "year": 2023,
-          "cash": 3.0,
+          "cash": 4.5,
           "stock": 1.7,
-          "total": 4.7,
+          "total": 6.2,
           "source": "FinMind TaiwanStockDividend"
         },
         {
           "year": 2024,
-          "cash": 3.5,
+          "cash": 5.0,
           "stock": 0.0,
-          "total": 3.5,
+          "total": 5.0,
           "source": "FinMind TaiwanStockDividend"
         },
         {
           "year": 2025,
-          "cash": 3.5,
+          "cash": 5.0,
           "stock": 0.0,
-          "total": 3.5,
+          "total": 5.0,
           "source": "FinMind TaiwanStockDividend"
         }
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 36.21,
         "directors_shares": 9717250.0,
         "foreign": 0.72,
-        "other": null,
+        "other": 63.07,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "16"
     },
     {
       "draw_date": "2026-01-16",
@@ -13717,9 +15169,9 @@
       "spread": 10.3,
       "premium": 17.17,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "半導體業",
+      "capital": 310160000.0,
+      "auditor": "勤業眾信聯合會計師事務所",
       "dividends": [
         {
           "year": 2021,
@@ -13745,27 +15197,29 @@
         {
           "year": 2024,
           "cash": 0.99,
-          "stock": 0.0,
-          "total": 0.99,
+          "stock": 0.20267236,
+          "total": 1.192672,
           "source": "FinMind TaiwanStockDividend"
         },
         {
           "year": 2025,
-          "cash": 0.53,
+          "cash": 1.0,
           "stock": 0.0,
-          "total": 0.53,
+          "total": 1.0,
           "source": "FinMind TaiwanStockDividend"
         }
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 17.63,
         "directors_shares": 5468666.0,
         "foreign": 6.95,
-        "other": null,
+        "other": 75.42,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "24"
     },
     {
       "draw_date": "2026-01-16",
@@ -13805,11 +15259,11 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 40.83,
+        "directors_shares": 26947375.0,
+        "foreign": 1.05,
+        "other": 58.12,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -13831,9 +15285,9 @@
       "spread": 128.5,
       "premium": 98.09,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "半導體業",
+      "capital": 1214557050.0,
+      "auditor": "資誠聯合會計師事務所",
       "dividends": [
         {
           "year": 2011,
@@ -13896,13 +15350,15 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 0.02,
         "directors_shares": 20843.0,
         "foreign": 25.26,
-        "other": null,
+        "other": 74.72,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "24"
     },
     {
       "draw_date": "2026-01-14",
@@ -13934,8 +15390,8 @@
         {
           "year": 2012,
           "cash": 0.3,
-          "stock": 0.0,
-          "total": 0.3,
+          "stock": 0.5,
+          "total": 0.8,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -14010,9 +15466,9 @@
         },
         {
           "year": 2023,
-          "cash": 0.49,
+          "cash": 0.8,
           "stock": 0.0,
-          "total": 0.49,
+          "total": 0.8,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -14033,11 +15489,11 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 25.67,
+        "directors_shares": 32012389.0,
+        "foreign": 2.94,
+        "other": 71.39,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -14059,9 +15515,9 @@
       "spread": -2.95,
       "premium": -22.69,
       "business": null,
-      "industry": null,
-      "capital": null,
-      "auditor": null,
+      "industry": "電腦及週邊設備",
+      "capital": 1101686100.0,
+      "auditor": "勤業眾信聯合會計師事務所",
       "dividends": [
         {
           "year": 2005,
@@ -14138,13 +15594,15 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
+        "directors": 10.38,
         "directors_shares": 11437187.0,
         "foreign": 0.87,
-        "other": null,
+        "other": 88.75,
         "date": "11510"
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "profile_date": "1151208",
+      "industry_code": "25"
     },
     {
       "draw_date": "2026-01-12",
@@ -14191,11 +15649,11 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 25.54,
+        "directors_shares": 22574867.0,
+        "foreign": 2.59,
+        "other": 71.87,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -14222,6 +15680,13 @@
       "auditor": "勤業眾信聯合會計師事務所",
       "dividends": [
         {
+          "year": 2024,
+          "cash": 3.0,
+          "stock": 0.0,
+          "total": 3.0,
+          "source": "FinMind TaiwanStockDividend"
+        },
+        {
           "year": 2025,
           "cash": 2.15,
           "stock": 0.0,
@@ -14232,11 +15697,11 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 62.86,
+        "directors_shares": 49551308.0,
+        "foreign": 5.62,
+        "other": 31.52,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -14320,16 +15785,16 @@
         },
         {
           "year": 2015,
-          "cash": 0.29288349,
+          "cash": 0.50497154,
           "stock": 0.0,
-          "total": 0.292883,
+          "total": 0.504972,
           "source": "FinMind TaiwanStockDividend"
         },
         {
           "year": 2016,
-          "cash": 0.47491468,
+          "cash": 0.60092516,
           "stock": 0.0,
-          "total": 0.474915,
+          "total": 0.600925,
           "source": "FinMind TaiwanStockDividend"
         },
         {
@@ -14399,11 +15864,11 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 13.88,
+        "directors_shares": 228202486.0,
+        "foreign": 38.62,
+        "other": 47.5,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -14514,6 +15979,13 @@
           "source": "FinMind TaiwanStockDividend"
         },
         {
+          "year": 2020,
+          "cash": 1.2,
+          "stock": 0.0,
+          "total": 1.2,
+          "source": "FinMind TaiwanStockDividend"
+        },
+        {
           "year": 2021,
           "cash": 1.2,
           "stock": 0.0,
@@ -14522,13 +15994,20 @@
         },
         {
           "year": 2022,
-          "cash": 0.3,
+          "cash": 1.0,
           "stock": 0.0,
-          "total": 0.3,
+          "total": 1.0,
           "source": "FinMind TaiwanStockDividend"
         },
         {
           "year": 2023,
+          "cash": 1.0,
+          "stock": 0.0,
+          "total": 1.0,
+          "source": "FinMind TaiwanStockDividend"
+        },
+        {
+          "year": 2024,
           "cash": 0.5,
           "stock": 0.0,
           "total": 0.5,
@@ -14545,11 +16024,11 @@
       ],
       "eps": [],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 11.32,
+        "directors_shares": 16560720.0,
+        "foreign": 3.33,
+        "other": 85.35,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
@@ -14577,11 +16056,11 @@
       "dividends": [],
       "eps": [],
       "ownership": {
-        "directors": null,
-        "directors_shares": null,
-        "foreign": null,
-        "other": null,
-        "date": null
+        "directors": 18.35,
+        "directors_shares": 240685420.0,
+        "foreign": 3.63,
+        "other": 78.02,
+        "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "profile_date": "1151207",
