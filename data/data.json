@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 19:00:55 UTC+08:00",
+  "updated_at": "2026-12-08 19:06:52 UTC+08:00",
   "source": "TWSE 公開申購公告＋公開行情介面；基本面歷史資料待整合",
   "items": [
     {
@@ -4101,10 +4101,10 @@
       "offer_price": 22.0,
       "listing_date": "2026-01-29",
       "underwriter": "台新",
-      "market_price": null,
-      "quote_time": null,
-      "spread": null,
-      "premium": null,
+      "market_price": 20.5,
+      "quote_time": "13:30:00",
+      "spread": -1.5,
+      "premium": -6.82,
       "business": null,
       "industry": null,
       "capital": null,
