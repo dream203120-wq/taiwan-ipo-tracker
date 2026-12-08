@@ -107,7 +107,9 @@ def json_rows(payload):
                 if not isinstance(table, dict):
                     continue
                 value = table.get("data") or table.get("rows")
-                fields = table.get("fields") or table.get("columns")
+                fields = table.get("fields") or table.get("columns") or payload.get("fields")
+                if isinstance(fields, list) and fields and isinstance(fields[0], dict):
+                    fields = [first_value(field, ["name", "title", "field", "label"]) for field in fields]
                 if isinstance(value, list) and isinstance(fields, list):
                     return [dict(zip(fields, row)) for row in value if isinstance(row, (list, tuple))]
                 if isinstance(value, list) and value and isinstance(value[0], dict):
@@ -173,7 +175,7 @@ def profile_records(session):
             continue
         print(f"[fundamentals] profile source {source}: {len(rows)} rows")
         for row in rows:
-            code = code_text(first_value(row, ["公司代號", "證券代號", "股票代號", "Code"]))
+            code = code_text(first_value(row, ["公司代號", "證券代號", "股票代號", "Code", "SecuritiesCompanyCode"]))
             if not code:
                 continue
             industry_code = normalize_text(first_value(row, ["產業別", "產業類別", "Industry", "SecuritiesIndustryCode"]))
@@ -681,7 +683,7 @@ def fetch_finmind_history(session, items, cache, max_requests=250):
         for dataset, kind, start_date in (
             ("TaiwanStockDividend", "dividends", "2005-01-01"),
         ):
-            key = f"finmind:{kind}:{code}"
+            key = f"finmind:{kind}_v2:{code}"
             state = processed.get(key) or {}
             if state.get("status") == "ok":
                 continue
@@ -757,12 +759,14 @@ def fetch_finmind_history(session, items, cache, max_requests=250):
                         year = finmind_year(row.get("year"), row.get("date"))
                         if year is None:
                             continue
-                        cash = number(row.get("CashEarningsDistribution"))
-                        stock = number(row.get("StockEarningsDistribution"))
-                        if cash is None and stock is None:
+                        cash_earnings = number(row.get("CashEarningsDistribution"))
+                        cash_surplus = number(row.get("CashStatutorySurplus"))
+                        stock_earnings = number(row.get("StockEarningsDistribution"))
+                        stock_surplus = number(row.get("StockStatutorySurplus"))
+                        if all(value is None for value in (cash_earnings, cash_surplus, stock_earnings, stock_surplus)):
                             continue
-                        cash = cash or 0.0
-                        stock = stock or 0.0
+                        cash = (cash_earnings or 0.0) + (cash_surplus or 0.0)
+                        stock = (stock_earnings or 0.0) + (stock_surplus or 0.0)
                         token_key = (year, normalize_text(row.get("date")), cash, stock)
                         if token_key in seen:
                             continue
@@ -811,6 +815,7 @@ def fetch_finmind_history(session, items, cache, max_requests=250):
 
 def holdings_sources(session):
     sources = [
+        ("TWSE 上市公司董監持股", f"{TWSE}/opendata/t187ap11_L"),
         ("TWSE 公發公司董監持股", f"{TWSE}/opendata/t187ap11_P"),
         ("TPEx 上櫃董監持股", f"{TPEX}/mopsfin_t187ap11_O"),
         ("TPEx 興櫃董監持股", f"{TPEX}/mopsfin_t187ap11_R"),
@@ -830,7 +835,7 @@ def holdings_sources(session):
             name = normalize_text(first_value(row, ["姓名", "持有人"]))
             if not code or not name:
                 continue
-            if "法人代表人" in title or not ("董事" in title or "監察人" in title) or "本人" not in title:
+            if "法人代表人" in title or not ("董事" in title or "監察人" in title):
                 continue
             held = number(first_value(row, ["目前持股", "目前持股股數", "持股數"]))
             if held is None:
@@ -890,6 +895,13 @@ def foreign_holdings(session):
         rows = json_rows(payload)
         if not rows and isinstance(payload, dict) and isinstance(payload.get("data"), list) and isinstance(payload.get("fields"), list):
             rows = [dict(zip(payload["fields"], r)) for r in payload["data"]]
+        if not rows:
+            tables = payload.get("tables") if isinstance(payload, dict) else None
+            print(f"[fundamentals] TWSE foreign response empty: keys={list(payload.keys()) if isinstance(payload, dict) else type(payload).__name__}; fields={payload.get('fields') if isinstance(payload, dict) else None}; tables={len(tables) if isinstance(tables, list) else None}; data_rows={len(payload.get('data') or []) if isinstance(payload, dict) and isinstance(payload.get('data'), list) else None}")
+            if isinstance(tables, list) and tables:
+                print(f"[fundamentals] TWSE foreign first table keys={list(tables[0].keys()) if isinstance(tables[0], dict) else type(tables[0]).__name__}")
+        else:
+            print(f"[fundamentals] TWSE foreign first row fields={list(rows[0].keys())[:20]}")
         out.update(parse_foreign_rows(rows))
         print(f"[fundamentals] TWSE foreign holdings: {len(out)} codes")
     except Exception as exc:
