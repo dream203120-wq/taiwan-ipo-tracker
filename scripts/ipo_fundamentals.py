@@ -212,8 +212,8 @@ def fetch_eps_openapi(session, cache):
             year = int(raw_year)
             if year < 300:
                 year += 1911
-            # Q4 reports carry cumulative full-year basic EPS; Q1-Q3 are not annual EPS.
-            if raw_quarter is not None and int(raw_quarter) != 4:
+            # Only Q4 is the full-year cumulative EPS figure; never chart Q1-Q3 as annual EPS.
+            if raw_quarter is None or int(raw_quarter) != 4:
                 continue
             record = {
                 "year": year, "value": eps_value,
