@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 20:22:52 UTC+08:00",
+  "updated_at": "2026-12-08 20:46:18 UTC+08:00",
   "profiles": {
     "000104": {
       "name": "臺銀綜合證券股份有限公司",
@@ -37177,6 +37177,139 @@
         "total": 2.0,
         "name": "尖點",
         "source": "TWSE 股利分派"
+      },
+      "2005": {
+        "year": 2005,
+        "cash": 0.25,
+        "stock": 1.1,
+        "total": 1.35,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2006": {
+        "year": 2006,
+        "cash": 1.2804,
+        "stock": 1.2804,
+        "total": 2.5608,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2007": {
+        "year": 2007,
+        "cash": 2.457,
+        "stock": 1.053,
+        "total": 3.51,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2008": {
+        "year": 2008,
+        "cash": 2.7859,
+        "stock": 1.193981,
+        "total": 3.979881,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2010": {
+        "year": 2010,
+        "cash": 0.302,
+        "stock": 0.302,
+        "total": 0.604,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2011": {
+        "year": 2011,
+        "cash": 1.4727000000000001,
+        "stock": 0.517,
+        "total": 1.9897,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2012": {
+        "year": 2012,
+        "cash": 0.7082,
+        "stock": 0.078692,
+        "total": 0.786892,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2013": {
+        "year": 2013,
+        "cash": 0.7981,
+        "stock": 0.0,
+        "total": 0.7981,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2014": {
+        "year": 2014,
+        "cash": 1.2226,
+        "stock": 0.0,
+        "total": 1.2226,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2015": {
+        "year": 2015,
+        "cash": 1.3628,
+        "stock": 0.0,
+        "total": 1.3628,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2016": {
+        "year": 2016,
+        "cash": 0.9114,
+        "stock": 0.0,
+        "total": 0.9114,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2017": {
+        "year": 2017,
+        "cash": 0.4,
+        "stock": 0.0,
+        "total": 0.4,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2018": {
+        "year": 2018,
+        "cash": 1.2,
+        "stock": 0.0,
+        "total": 1.2,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2019": {
+        "year": 2019,
+        "cash": 1.2,
+        "stock": 0.0,
+        "total": 1.2,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2020": {
+        "year": 2020,
+        "cash": 1.58,
+        "stock": 0.0,
+        "total": 1.58,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2021": {
+        "year": 2021,
+        "cash": 2.3,
+        "stock": 0.0,
+        "total": 2.3,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2022": {
+        "year": 2022,
+        "cash": 2.0,
+        "stock": 0.0,
+        "total": 2.0,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2023": {
+        "year": 2023,
+        "cash": 0.8,
+        "stock": 0.0,
+        "total": 0.8,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2024": {
+        "year": 2024,
+        "cash": 1.20685848,
+        "stock": 0.0,
+        "total": 1.206858,
+        "source": "FinMind TaiwanStockDividend"
       }
     },
     "8028": {
@@ -37197,6 +37330,34 @@
         "total": 0.0,
         "name": "雷虎",
         "source": "TWSE 股利分派"
+      },
+      "2005": {
+        "year": 2005,
+        "cash": 1.3,
+        "stock": 1.0,
+        "total": 2.3,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2006": {
+        "year": 2006,
+        "cash": 2.4,
+        "stock": 0.5,
+        "total": 2.9,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2007": {
+        "year": 2007,
+        "cash": 1.5,
+        "stock": 0.5,
+        "total": 2.0,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2008": {
+        "year": 2008,
+        "cash": 1.3,
+        "stock": 0.3,
+        "total": 1.6,
+        "source": "FinMind TaiwanStockDividend"
       }
     },
     "8039": {
@@ -37325,6 +37486,139 @@
         "total": 3.80055821,
         "name": "至上",
         "source": "TWSE 股利分派"
+      },
+      "2005": {
+        "year": 2005,
+        "cash": 0.991,
+        "stock": 0.413,
+        "total": 1.404,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2006": {
+        "year": 2006,
+        "cash": 0.71373,
+        "stock": 0.71373,
+        "total": 1.42746,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2007": {
+        "year": 2007,
+        "cash": 0.263411,
+        "stock": 0.0,
+        "total": 0.263411,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2008": {
+        "year": 2008,
+        "cash": 0.511377,
+        "stock": 0.0,
+        "total": 0.511377,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2010": {
+        "year": 2010,
+        "cash": 1.068793,
+        "stock": 0.0,
+        "total": 1.068793,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2011": {
+        "year": 2011,
+        "cash": 2.6537629999999996,
+        "stock": 0.0,
+        "total": 2.653763,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2012": {
+        "year": 2012,
+        "cash": 0.402761,
+        "stock": 0.0,
+        "total": 0.402761,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2013": {
+        "year": 2013,
+        "cash": 0.671766,
+        "stock": 0.0,
+        "total": 0.671766,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2014": {
+        "year": 2014,
+        "cash": 1.098902,
+        "stock": 0.0,
+        "total": 1.098902,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2015": {
+        "year": 2015,
+        "cash": 0.936237,
+        "stock": 0.0,
+        "total": 0.936237,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2016": {
+        "year": 2016,
+        "cash": 2.477341,
+        "stock": 0.0,
+        "total": 2.477341,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2017": {
+        "year": 2017,
+        "cash": 2.799216,
+        "stock": 0.0,
+        "total": 2.799216,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2018": {
+        "year": 2018,
+        "cash": 3.0,
+        "stock": 0.0,
+        "total": 3.0,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2019": {
+        "year": 2019,
+        "cash": 2.7,
+        "stock": 0.0,
+        "total": 2.7,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2020": {
+        "year": 2020,
+        "cash": 3.0,
+        "stock": 0.0,
+        "total": 3.0,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2021": {
+        "year": 2021,
+        "cash": 4.0,
+        "stock": 0.0,
+        "total": 4.0,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2022": {
+        "year": 2022,
+        "cash": 4.4,
+        "stock": 0.0,
+        "total": 4.4,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2023": {
+        "year": 2023,
+        "cash": 4.03525479,
+        "stock": 0.0,
+        "total": 4.035255,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2024": {
+        "year": 2024,
+        "cash": 3.35061806,
+        "stock": 0.0,
+        "total": 3.350618,
+        "source": "FinMind TaiwanStockDividend"
       }
     },
     "8112A": {
@@ -37805,6 +38099,139 @@
         "total": 2.41,
         "name": "台汽電",
         "source": "TWSE 股利分派"
+      },
+      "2005": {
+        "year": 2005,
+        "cash": 1.28795,
+        "stock": 0.0,
+        "total": 1.28795,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2006": {
+        "year": 2006,
+        "cash": 0.98955262,
+        "stock": 0.0,
+        "total": 0.989553,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2007": {
+        "year": 2007,
+        "cash": 0.49453082,
+        "stock": 0.49453082,
+        "total": 0.989062,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2008": {
+        "year": 2008,
+        "cash": 0.4,
+        "stock": 0.55,
+        "total": 0.95,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2010": {
+        "year": 2010,
+        "cash": 1.0,
+        "stock": 0.4,
+        "total": 1.4,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2011": {
+        "year": 2011,
+        "cash": 2.2,
+        "stock": 0.7,
+        "total": 2.9,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2012": {
+        "year": 2012,
+        "cash": 1.2,
+        "stock": 0.0,
+        "total": 1.2,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2013": {
+        "year": 2013,
+        "cash": 1.2,
+        "stock": 0.0,
+        "total": 1.2,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2014": {
+        "year": 2014,
+        "cash": 1.6,
+        "stock": 0.0,
+        "total": 1.6,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2015": {
+        "year": 2015,
+        "cash": 1.3,
+        "stock": 0.0,
+        "total": 1.3,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2016": {
+        "year": 2016,
+        "cash": 1.2,
+        "stock": 0.0,
+        "total": 1.2,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2017": {
+        "year": 2017,
+        "cash": 1.3,
+        "stock": 0.0,
+        "total": 1.3,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2018": {
+        "year": 2018,
+        "cash": 1.5,
+        "stock": 0.0,
+        "total": 1.5,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2019": {
+        "year": 2019,
+        "cash": 1.7,
+        "stock": 0.0,
+        "total": 1.7,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2020": {
+        "year": 2020,
+        "cash": 1.9,
+        "stock": 0.0,
+        "total": 1.9,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2021": {
+        "year": 2021,
+        "cash": 1.75,
+        "stock": 0.0,
+        "total": 1.75,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2022": {
+        "year": 2022,
+        "cash": 0.89761597,
+        "stock": 0.59841069,
+        "total": 1.496027,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2023": {
+        "year": 2023,
+        "cash": 1.93,
+        "stock": 0.0,
+        "total": 1.93,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2024": {
+        "year": 2024,
+        "cash": 2.1,
+        "stock": 0.0,
+        "total": 2.1,
+        "source": "FinMind TaiwanStockDividend"
       }
     },
     "8940": {
@@ -38221,6 +38648,55 @@
         "total": 0.0,
         "name": "佳龍",
         "source": "TWSE 股利分派"
+      },
+      "2005": {
+        "year": 2005,
+        "cash": 0.0,
+        "stock": 1.67886107,
+        "total": 1.678861,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2006": {
+        "year": 2006,
+        "cash": 0.0,
+        "stock": 1.50938563,
+        "total": 1.509386,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2007": {
+        "year": 2007,
+        "cash": 0.7,
+        "stock": 0.8,
+        "total": 1.5,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2008": {
+        "year": 2008,
+        "cash": 1.6,
+        "stock": 0.4,
+        "total": 2.0,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2010": {
+        "year": 2010,
+        "cash": 2.0,
+        "stock": 0.0,
+        "total": 2.0,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2011": {
+        "year": 2011,
+        "cash": 1.7,
+        "stock": 0.5,
+        "total": 2.2,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2012": {
+        "year": 2012,
+        "cash": 0.29992144,
+        "stock": 0.0,
+        "total": 0.299921,
+        "source": "FinMind TaiwanStockDividend"
       }
     },
     "9958": {
@@ -38231,6 +38707,132 @@
         "total": 4.5,
         "name": "世紀鋼",
         "source": "TWSE 股利分派"
+      },
+      "2005": {
+        "year": 2005,
+        "cash": 1.5,
+        "stock": 1.0,
+        "total": 2.5,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2006": {
+        "year": 2006,
+        "cash": 0.75,
+        "stock": 0.5,
+        "total": 1.25,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2007": {
+        "year": 2007,
+        "cash": 0.5,
+        "stock": 1.0,
+        "total": 1.5,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2008": {
+        "year": 2008,
+        "cash": 0.2,
+        "stock": 0.3,
+        "total": 0.5,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2010": {
+        "year": 2010,
+        "cash": 0.1,
+        "stock": 0.5,
+        "total": 0.6,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2011": {
+        "year": 2011,
+        "cash": 0.2,
+        "stock": 0.0,
+        "total": 0.2,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2012": {
+        "year": 2012,
+        "cash": 0.248595,
+        "stock": 0.4143255,
+        "total": 0.662921,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2013": {
+        "year": 2013,
+        "cash": 0.8,
+        "stock": 0.0,
+        "total": 0.8,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2014": {
+        "year": 2014,
+        "cash": 0.1,
+        "stock": 0.2,
+        "total": 0.3,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2015": {
+        "year": 2015,
+        "cash": 0.4,
+        "stock": 0.0,
+        "total": 0.4,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2017": {
+        "year": 2017,
+        "cash": 0.6,
+        "stock": 0.0,
+        "total": 0.6,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2018": {
+        "year": 2018,
+        "cash": 0.29993241,
+        "stock": 0.0,
+        "total": 0.299932,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2019": {
+        "year": 2019,
+        "cash": 0.9926521,
+        "stock": 0.0,
+        "total": 0.992652,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2020": {
+        "year": 2020,
+        "cash": 2.98327931,
+        "stock": 0.0,
+        "total": 2.983279,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2021": {
+        "year": 2021,
+        "cash": 2.98905113,
+        "stock": 0.0,
+        "total": 2.989051,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2022": {
+        "year": 2022,
+        "cash": 0.49424684,
+        "stock": 0.0,
+        "total": 0.494247,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2023": {
+        "year": 2023,
+        "cash": 2.91194963,
+        "stock": 0.0,
+        "total": 2.91195,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2024": {
+        "year": 2024,
+        "cash": 4.16201109,
+        "stock": 0.0,
+        "total": 4.162011,
+        "source": "FinMind TaiwanStockDividend"
       }
     },
     "1240": {
@@ -57865,6 +58467,125 @@
         "total": 2.0,
         "name": "金山電",
         "source": "TPEx 股利分派"
+      },
+      "2005": {
+        "year": 2005,
+        "cash": 0.29725,
+        "stock": 0.99085,
+        "total": 1.2881,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2006": {
+        "year": 2006,
+        "cash": 0.28929,
+        "stock": 0.9643,
+        "total": 1.25359,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2007": {
+        "year": 2007,
+        "cash": 1.19977015,
+        "stock": 0.2999426,
+        "total": 1.499713,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2008": {
+        "year": 2008,
+        "cash": 1.0256896,
+        "stock": 0.0,
+        "total": 1.02569,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2010": {
+        "year": 2010,
+        "cash": 3.0,
+        "stock": 0.0,
+        "total": 3.0,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2011": {
+        "year": 2011,
+        "cash": 6.5,
+        "stock": 0.0,
+        "total": 6.5,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2012": {
+        "year": 2012,
+        "cash": 3.47104736,
+        "stock": 0.0,
+        "total": 3.471047,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2013": {
+        "year": 2013,
+        "cash": 3.49963912,
+        "stock": 0.0,
+        "total": 3.499639,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2014": {
+        "year": 2014,
+        "cash": 3.0,
+        "stock": 0.0,
+        "total": 3.0,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2015": {
+        "year": 2015,
+        "cash": 3.0,
+        "stock": 0.0,
+        "total": 3.0,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2016": {
+        "year": 2016,
+        "cash": 3.47028579,
+        "stock": 0.0,
+        "total": 3.470286,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2017": {
+        "year": 2017,
+        "cash": 2.94191409,
+        "stock": 0.0,
+        "total": 2.941914,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2021": {
+        "year": 2021,
+        "cash": 1.0,
+        "stock": 0.0,
+        "total": 1.0,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2022": {
+        "year": 2022,
+        "cash": 0.8,
+        "stock": 0.0,
+        "total": 0.8,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2023": {
+        "year": 2023,
+        "cash": 0.5,
+        "stock": 0.0,
+        "total": 0.5,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2024": {
+        "year": 2024,
+        "cash": 1.4,
+        "stock": 0.0,
+        "total": 1.4,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2025": {
+        "year": 2025,
+        "cash": 0.39864004,
+        "stock": 0.0,
+        "total": 0.39864,
+        "source": "FinMind TaiwanStockDividend"
       }
     },
     "8043": {
@@ -58047,6 +58768,104 @@
         "total": 0.5,
         "name": "安國",
         "source": "TPEx 股利分派"
+      },
+      "2005": {
+        "year": 2005,
+        "cash": 1.04863,
+        "stock": 1.56795,
+        "total": 2.61658,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2006": {
+        "year": 2006,
+        "cash": 1.49543457,
+        "stock": 2.4923878895,
+        "total": 3.987822,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2007": {
+        "year": 2007,
+        "cash": 2.48489602,
+        "stock": 0.9939582594,
+        "total": 3.478854,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2008": {
+        "year": 2008,
+        "cash": 1.49819063,
+        "stock": 0.9987940859,
+        "total": 2.496985,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2010": {
+        "year": 2010,
+        "cash": 1.99950887,
+        "stock": 0.0,
+        "total": 1.999509,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2011": {
+        "year": 2011,
+        "cash": 5.79605218,
+        "stock": 0.0,
+        "total": 5.796052,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2012": {
+        "year": 2012,
+        "cash": 1.8328067,
+        "stock": 0.0,
+        "total": 1.832807,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2013": {
+        "year": 2013,
+        "cash": 2.0,
+        "stock": 0.0,
+        "total": 2.0,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2014": {
+        "year": 2014,
+        "cash": 1.51791479,
+        "stock": 0.0,
+        "total": 1.517915,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2015": {
+        "year": 2015,
+        "cash": 1.00934373,
+        "stock": 0.0,
+        "total": 1.009344,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2016": {
+        "year": 2016,
+        "cash": 0.79534474,
+        "stock": 0.0,
+        "total": 0.795345,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2017": {
+        "year": 2017,
+        "cash": 1.0,
+        "stock": 0.0,
+        "total": 1.0,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2021": {
+        "year": 2021,
+        "cash": 1.65,
+        "stock": 0.0,
+        "total": 1.65,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2022": {
+        "year": 2022,
+        "cash": 0.5,
+        "stock": 0.0,
+        "total": 0.5,
+        "source": "FinMind TaiwanStockDividend"
       }
     },
     "8059": {
@@ -58125,6 +58944,55 @@
         "total": 10.0,
         "name": "來思達",
         "source": "TPEx 股利分派"
+      },
+      "2014": {
+        "year": 2014,
+        "cash": 4.0,
+        "stock": 0.0,
+        "total": 4.0,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2015": {
+        "year": 2015,
+        "cash": 7.5,
+        "stock": 0.0,
+        "total": 7.5,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2016": {
+        "year": 2016,
+        "cash": 6.0,
+        "stock": 2.0,
+        "total": 8.0,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2017": {
+        "year": 2017,
+        "cash": 8.0,
+        "stock": 0.0,
+        "total": 8.0,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2021": {
+        "year": 2021,
+        "cash": 1.0,
+        "stock": 0.0,
+        "total": 1.0,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2022": {
+        "year": 2022,
+        "cash": 1.0,
+        "stock": 0.0,
+        "total": 1.0,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2023": {
+        "year": 2023,
+        "cash": 1.0,
+        "stock": 0.0,
+        "total": 1.0,
+        "source": "FinMind TaiwanStockDividend"
       }
     },
     "8067": {
@@ -58255,6 +59123,111 @@
         "total": 1.24,
         "name": "鉅橡",
         "source": "TPEx 股利分派"
+      },
+      "2005": {
+        "year": 2005,
+        "cash": 0.397,
+        "stock": 1.1916,
+        "total": 1.5886,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2006": {
+        "year": 2006,
+        "cash": 0.557,
+        "stock": 0.83504,
+        "total": 1.39204,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2007": {
+        "year": 2007,
+        "cash": 0.68189,
+        "stock": 0.4,
+        "total": 1.08189,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2011": {
+        "year": 2011,
+        "cash": 1.3,
+        "stock": 0.7,
+        "total": 2.0,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2012": {
+        "year": 2012,
+        "cash": 1.495174,
+        "stock": 0.0,
+        "total": 1.495174,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2013": {
+        "year": 2013,
+        "cash": 1.29819623,
+        "stock": 0.0,
+        "total": 1.298196,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2014": {
+        "year": 2014,
+        "cash": 1.3,
+        "stock": 0.0,
+        "total": 1.3,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2015": {
+        "year": 2015,
+        "cash": 1.48592493,
+        "stock": 0.0,
+        "total": 1.485925,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2016": {
+        "year": 2016,
+        "cash": 1.66932813,
+        "stock": 0.0,
+        "total": 1.669328,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2017": {
+        "year": 2017,
+        "cash": 1.38886337,
+        "stock": 0.0,
+        "total": 1.388863,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2021": {
+        "year": 2021,
+        "cash": 1.0,
+        "stock": 0.0,
+        "total": 1.0,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2022": {
+        "year": 2022,
+        "cash": 1.5,
+        "stock": 0.0,
+        "total": 1.5,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2023": {
+        "year": 2023,
+        "cash": 1.0,
+        "stock": 0.0,
+        "total": 1.0,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2024": {
+        "year": 2024,
+        "cash": 1.0,
+        "stock": 0.0,
+        "total": 1.0,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2025": {
+        "year": 2025,
+        "cash": 1.1,
+        "stock": 0.0,
+        "total": 1.1,
+        "source": "FinMind TaiwanStockDividend"
       }
     },
     "8076": {
@@ -58385,6 +59358,20 @@
         "total": 0.0,
         "name": "巨虹",
         "source": "TPEx 股利分派"
+      },
+      "2005": {
+        "year": 2005,
+        "cash": 0.2,
+        "stock": 0.55,
+        "total": 0.75,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2006": {
+        "year": 2006,
+        "cash": 0.2150398,
+        "stock": 0.215039801,
+        "total": 0.43008,
+        "source": "FinMind TaiwanStockDividend"
       }
     },
     "8085": {
@@ -59599,6 +60586,48 @@
         "total": 0.59999998,
         "name": "旭源",
         "source": "TPEx 股利分派"
+      },
+      "2011": {
+        "year": 2011,
+        "cash": 1.65,
+        "stock": 1.25,
+        "total": 2.9,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2012": {
+        "year": 2012,
+        "cash": 0.8,
+        "stock": 0.1,
+        "total": 0.9,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2015": {
+        "year": 2015,
+        "cash": 0.46855987,
+        "stock": 0.0,
+        "total": 0.46856,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2016": {
+        "year": 2016,
+        "cash": 1.18,
+        "stock": 0.0,
+        "total": 1.18,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2017": {
+        "year": 2017,
+        "cash": 0.05,
+        "stock": 0.0,
+        "total": 0.05,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2022": {
+        "year": 2022,
+        "cash": 1.01047021,
+        "stock": 0.0,
+        "total": 1.01047,
+        "source": "FinMind TaiwanStockDividend"
       }
     },
     "8423": {
@@ -61700,6 +62729,158 @@
         "cash": 1.0,
         "stock": 0.0,
         "total": 1.0,
+        "source": "FinMind TaiwanStockDividend"
+      }
+    },
+    "7825": {
+      "2024": {
+        "year": 2024,
+        "cash": 1.0,
+        "stock": 0.0,
+        "total": 1.0,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2025": {
+        "year": 2025,
+        "cash": 1.4,
+        "stock": 0.0,
+        "total": 1.4,
+        "source": "FinMind TaiwanStockDividend"
+      }
+    },
+    "7828": {
+      "2024": {
+        "year": 2024,
+        "cash": 1.5,
+        "stock": 0.0,
+        "total": 1.5,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2025": {
+        "year": 2025,
+        "cash": 4.52980585,
+        "stock": 0.0,
+        "total": 4.529806,
+        "source": "FinMind TaiwanStockDividend"
+      }
+    },
+    "7839": {
+      "2024": {
+        "year": 2024,
+        "cash": 0.74614594,
+        "stock": 1.2,
+        "total": 1.946146,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2025": {
+        "year": 2025,
+        "cash": 2.03529174,
+        "stock": 0.0,
+        "total": 2.035292,
+        "source": "FinMind TaiwanStockDividend"
+      }
+    },
+    "7842": {
+      "2024": {
+        "year": 2024,
+        "cash": 0.4,
+        "stock": 0.0,
+        "total": 0.4,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2025": {
+        "year": 2025,
+        "cash": 3.2,
+        "stock": 0.0,
+        "total": 3.2,
+        "source": "FinMind TaiwanStockDividend"
+      }
+    },
+    "7843": {
+      "2025": {
+        "year": 2025,
+        "cash": 0.5,
+        "stock": 0.0,
+        "total": 0.5,
+        "source": "FinMind TaiwanStockDividend"
+      }
+    },
+    "7848": {
+      "2024": {
+        "year": 2024,
+        "cash": 16.5,
+        "stock": 0.0,
+        "total": 16.5,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2025": {
+        "year": 2025,
+        "cash": 8.0,
+        "stock": 1.2,
+        "total": 9.2,
+        "source": "FinMind TaiwanStockDividend"
+      }
+    },
+    "7856": {
+      "2025": {
+        "year": 2025,
+        "cash": 1.0,
+        "stock": 0.0,
+        "total": 1.0,
+        "source": "FinMind TaiwanStockDividend"
+      }
+    },
+    "7861": {
+      "2025": {
+        "year": 2025,
+        "cash": 5.4,
+        "stock": 0.0,
+        "total": 5.4,
+        "source": "FinMind TaiwanStockDividend"
+      }
+    },
+    "7869": {
+      "2025": {
+        "year": 2025,
+        "cash": 7.0,
+        "stock": 0.0,
+        "total": 7.0,
+        "source": "FinMind TaiwanStockDividend"
+      }
+    },
+    "7872": {
+      "2025": {
+        "year": 2025,
+        "cash": 1.5,
+        "stock": 0.0,
+        "total": 1.5,
+        "source": "FinMind TaiwanStockDividend"
+      }
+    },
+    "7889": {
+      "2025": {
+        "year": 2025,
+        "cash": 3.0,
+        "stock": 0.0,
+        "total": 3.0,
+        "source": "FinMind TaiwanStockDividend"
+      }
+    },
+    "7901": {
+      "2025": {
+        "year": 2025,
+        "cash": 3.8,
+        "stock": 0.0,
+        "total": 3.8,
+        "source": "FinMind TaiwanStockDividend"
+      }
+    },
+    "8058": {
+      "2025": {
+        "year": 2025,
+        "cash": 1.3,
+        "stock": 0.0,
+        "total": 1.3,
         "source": "FinMind TaiwanStockDividend"
       }
     }
@@ -66057,6 +67238,2252 @@
         "2025"
       ],
       "attempted_at": "2026-12-08T20:22:37+08:00"
+    },
+    "mops_annual_eps:7874:2025": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:43:47+08:00"
+    },
+    "mops_annual_eps:7874:2024": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:43:48+08:00"
+    },
+    "mops_annual_eps:7874:2023": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:43:48+08:00"
+    },
+    "mops_annual_eps:7874:2022": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:43:49+08:00"
+    },
+    "mops_annual_eps:7874:2021": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:43:49+08:00"
+    },
+    "mops_annual_eps:7874:2020": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:43:50+08:00"
+    },
+    "mops_annual_eps:7874:2019": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:43:50+08:00"
+    },
+    "mops_annual_eps:7874:2018": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:43:51+08:00"
+    },
+    "mops_annual_eps:7874:2017": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:43:51+08:00"
+    },
+    "mops_annual_eps:7874:2016": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:43:51+08:00"
+    },
+    "mops_annual_eps:7874:2015": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:43:52+08:00"
+    },
+    "mops_annual_eps:7874:2014": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:43:52+08:00"
+    },
+    "mops_annual_eps:7874:2013": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:43:53+08:00"
+    },
+    "mops_annual_eps:7843:2025": {
+      "status": "ok",
+      "value": 0.53,
+      "attempted_at": "2026-12-08T20:43:53+08:00"
+    },
+    "mops_annual_eps:7843:2024": {
+      "status": "ok",
+      "value": 1.81,
+      "attempted_at": "2026-12-08T20:43:54+08:00"
+    },
+    "mops_annual_eps:7843:2023": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:43:54+08:00"
+    },
+    "mops_annual_eps:7843:2022": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:43:55+08:00"
+    },
+    "mops_annual_eps:7843:2021": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:43:55+08:00"
+    },
+    "mops_annual_eps:7843:2020": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:43:56+08:00"
+    },
+    "mops_annual_eps:7843:2019": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:43:56+08:00"
+    },
+    "mops_annual_eps:7843:2018": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:43:57+08:00"
+    },
+    "mops_annual_eps:7843:2017": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:43:58+08:00"
+    },
+    "mops_annual_eps:7843:2016": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:43:58+08:00"
+    },
+    "mops_annual_eps:7843:2015": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:43:59+08:00"
+    },
+    "mops_annual_eps:7843:2014": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:43:59+08:00"
+    },
+    "mops_annual_eps:7843:2013": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:43:59+08:00"
+    },
+    "mops_annual_eps:4565:2025": {
+      "status": "ok",
+      "value": 6.93,
+      "attempted_at": "2026-12-08T20:44:00+08:00"
+    },
+    "mops_annual_eps:4565:2024": {
+      "status": "ok",
+      "value": 8.0,
+      "attempted_at": "2026-12-08T20:44:00+08:00"
+    },
+    "mops_annual_eps:4565:2023": {
+      "status": "ok",
+      "value": 8.42,
+      "attempted_at": "2026-12-08T20:44:01+08:00"
+    },
+    "mops_annual_eps:4565:2022": {
+      "status": "ok",
+      "value": 7.13,
+      "attempted_at": "2026-12-08T20:44:02+08:00"
+    },
+    "mops_annual_eps:4565:2021": {
+      "status": "ok",
+      "value": 8.2,
+      "attempted_at": "2026-12-08T20:44:02+08:00"
+    },
+    "mops_annual_eps:4565:2020": {
+      "status": "ok",
+      "value": 4.82,
+      "attempted_at": "2026-12-08T20:44:03+08:00"
+    },
+    "mops_annual_eps:4565:2019": {
+      "status": "ok",
+      "value": 4.31,
+      "attempted_at": "2026-12-08T20:44:03+08:00"
+    },
+    "mops_annual_eps:4565:2018": {
+      "status": "ok",
+      "value": 3.67,
+      "attempted_at": "2026-12-08T20:44:04+08:00"
+    },
+    "mops_annual_eps:4565:2017": {
+      "status": "ok",
+      "value": 3.8,
+      "attempted_at": "2026-12-08T20:44:04+08:00"
+    },
+    "mops_annual_eps:4565:2016": {
+      "status": "ok",
+      "value": 4.15,
+      "attempted_at": "2026-12-08T20:44:05+08:00"
+    },
+    "mops_annual_eps:4565:2015": {
+      "status": "ok",
+      "value": 1.0,
+      "attempted_at": "2026-12-08T20:44:05+08:00"
+    },
+    "mops_annual_eps:4565:2014": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:06+08:00"
+    },
+    "mops_annual_eps:4565:2013": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:06+08:00"
+    },
+    "mops_annual_eps:7872:2025": {
+      "status": "ok",
+      "value": 2.26,
+      "attempted_at": "2026-12-08T20:44:07+08:00"
+    },
+    "mops_annual_eps:7872:2024": {
+      "status": "ok",
+      "value": 1.39,
+      "attempted_at": "2026-12-08T20:44:07+08:00"
+    },
+    "mops_annual_eps:7872:2023": {
+      "status": "ok",
+      "value": 0.12,
+      "attempted_at": "2026-12-08T20:44:08+08:00"
+    },
+    "mops_annual_eps:7872:2022": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:08+08:00"
+    },
+    "mops_annual_eps:7872:2021": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:09+08:00"
+    },
+    "mops_annual_eps:7872:2020": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:09+08:00"
+    },
+    "mops_annual_eps:7872:2019": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:10+08:00"
+    },
+    "mops_annual_eps:7872:2018": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:10+08:00"
+    },
+    "mops_annual_eps:7872:2017": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:11+08:00"
+    },
+    "mops_annual_eps:7872:2016": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:11+08:00"
+    },
+    "mops_annual_eps:7872:2015": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:12+08:00"
+    },
+    "mops_annual_eps:7872:2014": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:12+08:00"
+    },
+    "mops_annual_eps:7872:2013": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:13+08:00"
+    },
+    "mops_annual_eps:7901:2025": {
+      "status": "ok",
+      "value": 8.42,
+      "attempted_at": "2026-12-08T20:44:13+08:00"
+    },
+    "mops_annual_eps:7901:2024": {
+      "status": "ok",
+      "value": 19.48,
+      "attempted_at": "2026-12-08T20:44:14+08:00"
+    },
+    "mops_annual_eps:7901:2023": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:14+08:00"
+    },
+    "mops_annual_eps:7901:2022": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:15+08:00"
+    },
+    "mops_annual_eps:7901:2021": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:15+08:00"
+    },
+    "mops_annual_eps:7901:2020": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:16+08:00"
+    },
+    "mops_annual_eps:7901:2019": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:16+08:00"
+    },
+    "mops_annual_eps:7901:2018": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:17+08:00"
+    },
+    "mops_annual_eps:7901:2017": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:17+08:00"
+    },
+    "mops_annual_eps:7901:2016": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:18+08:00"
+    },
+    "mops_annual_eps:7901:2015": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:18+08:00"
+    },
+    "mops_annual_eps:7901:2014": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:19+08:00"
+    },
+    "mops_annual_eps:7901:2013": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:19+08:00"
+    },
+    "mops_annual_eps:7801:2025": {
+      "status": "ok",
+      "value": 6.72,
+      "attempted_at": "2026-12-08T20:44:20+08:00"
+    },
+    "mops_annual_eps:7801:2024": {
+      "status": "ok",
+      "value": 6.5,
+      "attempted_at": "2026-12-08T20:44:21+08:00"
+    },
+    "mops_annual_eps:7801:2023": {
+      "status": "ok",
+      "value": 6.99,
+      "attempted_at": "2026-12-08T20:44:21+08:00"
+    },
+    "mops_annual_eps:7801:2022": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:22+08:00"
+    },
+    "mops_annual_eps:7801:2021": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:22+08:00"
+    },
+    "mops_annual_eps:7801:2020": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:22+08:00"
+    },
+    "mops_annual_eps:7801:2019": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:23+08:00"
+    },
+    "mops_annual_eps:7801:2018": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:23+08:00"
+    },
+    "mops_annual_eps:7801:2017": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:24+08:00"
+    },
+    "mops_annual_eps:7801:2016": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:24+08:00"
+    },
+    "mops_annual_eps:7801:2015": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:25+08:00"
+    },
+    "mops_annual_eps:7801:2014": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:25+08:00"
+    },
+    "mops_annual_eps:7801:2013": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:26+08:00"
+    },
+    "mops_annual_eps:7861:2025": {
+      "status": "ok",
+      "value": 18.01,
+      "attempted_at": "2026-12-08T20:44:26+08:00"
+    },
+    "mops_annual_eps:7861:2024": {
+      "status": "ok",
+      "value": 5.84,
+      "attempted_at": "2026-12-08T20:44:27+08:00"
+    },
+    "mops_annual_eps:7861:2023": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:27+08:00"
+    },
+    "mops_annual_eps:7861:2022": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:28+08:00"
+    },
+    "mops_annual_eps:7861:2021": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:28+08:00"
+    },
+    "mops_annual_eps:7861:2020": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:29+08:00"
+    },
+    "mops_annual_eps:7861:2019": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:29+08:00"
+    },
+    "mops_annual_eps:7861:2018": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:30+08:00"
+    },
+    "mops_annual_eps:7861:2017": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:30+08:00"
+    },
+    "mops_annual_eps:7861:2016": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:30+08:00"
+    },
+    "mops_annual_eps:7861:2015": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:31+08:00"
+    },
+    "mops_annual_eps:7861:2014": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:31+08:00"
+    },
+    "mops_annual_eps:7861:2013": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:32+08:00"
+    },
+    "mops_annual_eps:8058:2025": {
+      "status": "ok",
+      "value": 1.95,
+      "attempted_at": "2026-12-08T20:44:33+08:00"
+    },
+    "mops_annual_eps:8058:2024": {
+      "status": "ok",
+      "value": 2.27,
+      "attempted_at": "2026-12-08T20:44:33+08:00"
+    },
+    "mops_annual_eps:8058:2023": {
+      "status": "ok",
+      "value": 1.06,
+      "attempted_at": "2026-12-08T20:44:34+08:00"
+    },
+    "mops_annual_eps:8058:2022": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:34+08:00"
+    },
+    "mops_annual_eps:8058:2021": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:35+08:00"
+    },
+    "mops_annual_eps:8058:2020": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:35+08:00"
+    },
+    "mops_annual_eps:8058:2019": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:36+08:00"
+    },
+    "mops_annual_eps:8058:2018": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:36+08:00"
+    },
+    "mops_annual_eps:8058:2017": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:37+08:00"
+    },
+    "mops_annual_eps:8058:2016": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:38+08:00"
+    },
+    "mops_annual_eps:8058:2015": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:39+08:00"
+    },
+    "mops_annual_eps:8058:2014": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:39+08:00"
+    },
+    "mops_annual_eps:8058:2013": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:40+08:00"
+    },
+    "mops_annual_eps:2414:2025": {
+      "status": "ok",
+      "value": 3.17,
+      "attempted_at": "2026-12-08T20:44:40+08:00"
+    },
+    "mops_annual_eps:2414:2024": {
+      "status": "ok",
+      "value": 2.67,
+      "attempted_at": "2026-12-08T20:44:41+08:00"
+    },
+    "mops_annual_eps:2414:2023": {
+      "status": "ok",
+      "value": 2.38,
+      "attempted_at": "2026-12-08T20:44:41+08:00"
+    },
+    "mops_annual_eps:2414:2022": {
+      "status": "ok",
+      "value": 3.08,
+      "attempted_at": "2026-12-08T20:44:42+08:00"
+    },
+    "mops_annual_eps:2414:2021": {
+      "status": "ok",
+      "value": 3.44,
+      "attempted_at": "2026-12-08T20:44:42+08:00"
+    },
+    "mops_annual_eps:2414:2020": {
+      "status": "ok",
+      "value": 2.25,
+      "attempted_at": "2026-12-08T20:44:43+08:00"
+    },
+    "mops_annual_eps:2414:2019": {
+      "status": "ok",
+      "value": 1.81,
+      "attempted_at": "2026-12-08T20:44:43+08:00"
+    },
+    "mops_annual_eps:2414:2018": {
+      "status": "ok",
+      "value": 1.58,
+      "attempted_at": "2026-12-08T20:44:44+08:00"
+    },
+    "mops_annual_eps:2414:2017": {
+      "status": "ok",
+      "value": 1.59,
+      "attempted_at": "2026-12-08T20:44:44+08:00"
+    },
+    "mops_annual_eps:2414:2016": {
+      "status": "ok",
+      "value": 1.44,
+      "attempted_at": "2026-12-08T20:44:45+08:00"
+    },
+    "mops_annual_eps:2414:2015": {
+      "status": "ok",
+      "value": 1.38,
+      "attempted_at": "2026-12-08T20:44:45+08:00"
+    },
+    "mops_annual_eps:2414:2014": {
+      "status": "ok",
+      "value": 1.56,
+      "attempted_at": "2026-12-08T20:44:46+08:00"
+    },
+    "mops_annual_eps:2414:2013": {
+      "status": "ok",
+      "value": 0.97,
+      "attempted_at": "2026-12-08T20:44:46+08:00"
+    },
+    "mops_annual_eps:1711:2025": {
+      "status": "ok",
+      "value": -0.21,
+      "attempted_at": "2026-12-08T20:44:47+08:00"
+    },
+    "mops_annual_eps:1711:2024": {
+      "status": "ok",
+      "value": 0.44,
+      "attempted_at": "2026-12-08T20:44:47+08:00"
+    },
+    "mops_annual_eps:1711:2023": {
+      "status": "ok",
+      "value": 0.16,
+      "attempted_at": "2026-12-08T20:44:48+08:00"
+    },
+    "mops_annual_eps:1711:2022": {
+      "status": "ok",
+      "value": 0.68,
+      "attempted_at": "2026-12-08T20:44:49+08:00"
+    },
+    "mops_annual_eps:1711:2021": {
+      "status": "ok",
+      "value": 0.86,
+      "attempted_at": "2026-12-08T20:44:49+08:00"
+    },
+    "mops_annual_eps:1711:2020": {
+      "status": "ok",
+      "value": 0.39,
+      "attempted_at": "2026-12-08T20:44:51+08:00"
+    },
+    "mops_annual_eps:1711:2019": {
+      "status": "ok",
+      "value": 0.66,
+      "attempted_at": "2026-12-08T20:44:51+08:00"
+    },
+    "mops_annual_eps:1711:2018": {
+      "status": "ok",
+      "value": 0.73,
+      "attempted_at": "2026-12-08T20:44:52+08:00"
+    },
+    "mops_annual_eps:1711:2017": {
+      "status": "ok",
+      "value": 0.67,
+      "attempted_at": "2026-12-08T20:44:52+08:00"
+    },
+    "mops_annual_eps:1711:2016": {
+      "status": "ok",
+      "value": 0.86,
+      "attempted_at": "2026-12-08T20:44:53+08:00"
+    },
+    "mops_annual_eps:1711:2015": {
+      "status": "ok",
+      "value": 1.08,
+      "attempted_at": "2026-12-08T20:44:53+08:00"
+    },
+    "mops_annual_eps:1711:2014": {
+      "status": "ok",
+      "value": 1.16,
+      "attempted_at": "2026-12-08T20:44:54+08:00"
+    },
+    "mops_annual_eps:1711:2013": {
+      "status": "ok",
+      "value": 1.24,
+      "attempted_at": "2026-12-08T20:44:54+08:00"
+    },
+    "mops_annual_eps:7889:2025": {
+      "status": "ok",
+      "value": 5.65,
+      "attempted_at": "2026-12-08T20:44:55+08:00"
+    },
+    "mops_annual_eps:7889:2024": {
+      "status": "ok",
+      "value": 2.4,
+      "attempted_at": "2026-12-08T20:44:56+08:00"
+    },
+    "mops_annual_eps:7889:2023": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:56+08:00"
+    },
+    "mops_annual_eps:7889:2022": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:57+08:00"
+    },
+    "mops_annual_eps:7889:2021": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:57+08:00"
+    },
+    "mops_annual_eps:7889:2020": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:58+08:00"
+    },
+    "mops_annual_eps:7889:2019": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:58+08:00"
+    },
+    "mops_annual_eps:7889:2018": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:58+08:00"
+    },
+    "mops_annual_eps:7889:2017": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:59+08:00"
+    },
+    "mops_annual_eps:7889:2016": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:44:59+08:00"
+    },
+    "mops_annual_eps:7889:2015": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:45:00+08:00"
+    },
+    "mops_annual_eps:7889:2014": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:45:00+08:00"
+    },
+    "mops_annual_eps:7889:2013": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:45:01+08:00"
+    },
+    "mops_annual_eps:7869:2025": {
+      "status": "ok",
+      "value": 12.24,
+      "attempted_at": "2026-12-08T20:45:02+08:00"
+    },
+    "mops_annual_eps:7869:2024": {
+      "status": "ok",
+      "value": 9.97,
+      "attempted_at": "2026-12-08T20:45:02+08:00"
+    },
+    "mops_annual_eps:7869:2023": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:45:03+08:00"
+    },
+    "mops_annual_eps:7869:2022": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:45:03+08:00"
+    },
+    "mops_annual_eps:7869:2021": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:45:04+08:00"
+    },
+    "mops_annual_eps:7869:2020": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:45:04+08:00"
+    },
+    "mops_annual_eps:7869:2019": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:45:05+08:00"
+    },
+    "mops_annual_eps:7869:2018": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:45:06+08:00"
+    },
+    "mops_annual_eps:7869:2017": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:45:06+08:00"
+    },
+    "mops_annual_eps:7869:2016": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:45:07+08:00"
+    },
+    "mops_annual_eps:7869:2015": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:45:07+08:00"
+    },
+    "mops_annual_eps:7869:2014": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:45:08+08:00"
+    },
+    "mops_annual_eps:7869:2013": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:45:08+08:00"
+    },
+    "mops_annual_eps:3691:2025": {
+      "status": "ok",
+      "value": -7.62,
+      "attempted_at": "2026-12-08T20:45:09+08:00"
+    },
+    "mops_annual_eps:3691:2024": {
+      "status": "ok",
+      "value": -5.61,
+      "attempted_at": "2026-12-08T20:45:09+08:00"
+    },
+    "mops_annual_eps:3691:2023": {
+      "status": "ok",
+      "value": -8.82,
+      "attempted_at": "2026-12-08T20:45:10+08:00"
+    },
+    "mops_annual_eps:3691:2022": {
+      "status": "ok",
+      "value": -6.14,
+      "attempted_at": "2026-12-08T20:45:10+08:00"
+    },
+    "mops_annual_eps:3691:2021": {
+      "status": "ok",
+      "value": -5.34,
+      "attempted_at": "2026-12-08T20:45:11+08:00"
+    },
+    "mops_annual_eps:3691:2020": {
+      "status": "ok",
+      "value": 3.18,
+      "attempted_at": "2026-12-08T20:45:11+08:00"
+    },
+    "mops_annual_eps:3691:2019": {
+      "status": "ok",
+      "value": 3.07,
+      "attempted_at": "2026-12-08T20:45:12+08:00"
+    },
+    "mops_annual_eps:3691:2018": {
+      "status": "ok",
+      "value": -15.83,
+      "attempted_at": "2026-12-08T20:45:12+08:00"
+    },
+    "mops_annual_eps:3691:2017": {
+      "status": "ok",
+      "value": -3.45,
+      "attempted_at": "2026-12-08T20:45:13+08:00"
+    },
+    "mops_annual_eps:3691:2016": {
+      "status": "ok",
+      "value": 26.42,
+      "attempted_at": "2026-12-08T20:45:14+08:00"
+    },
+    "mops_annual_eps:3691:2015": {
+      "status": "ok",
+      "value": 39.65,
+      "attempted_at": "2026-12-08T20:45:15+08:00"
+    },
+    "mops_annual_eps:3691:2014": {
+      "status": "ok",
+      "value": 24.54,
+      "attempted_at": "2026-12-08T20:45:16+08:00"
+    },
+    "mops_annual_eps:3691:2013": {
+      "status": "ok",
+      "value": 12.24,
+      "attempted_at": "2026-12-08T20:45:16+08:00"
+    },
+    "mops_annual_eps:6834:2025": {
+      "status": "ok",
+      "value": 0.5,
+      "attempted_at": "2026-12-08T20:45:17+08:00"
+    },
+    "mops_annual_eps:6834:2024": {
+      "status": "ok",
+      "value": 0.64,
+      "attempted_at": "2026-12-08T20:45:17+08:00"
+    },
+    "mops_annual_eps:6834:2023": {
+      "status": "ok",
+      "value": -1.09,
+      "attempted_at": "2026-12-08T20:45:18+08:00"
+    },
+    "mops_annual_eps:6834:2022": {
+      "status": "ok",
+      "value": 1.26,
+      "attempted_at": "2026-12-08T20:45:19+08:00"
+    },
+    "mops_annual_eps:6834:2021": {
+      "status": "ok",
+      "value": 2.25,
+      "attempted_at": "2026-12-08T20:45:19+08:00"
+    },
+    "mops_annual_eps:6834:2020": {
+      "status": "ok",
+      "value": 0.51,
+      "attempted_at": "2026-12-08T20:45:20+08:00"
+    },
+    "mops_annual_eps:6834:2019": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:45:21+08:00"
+    },
+    "mops_annual_eps:6834:2018": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:45:21+08:00"
+    },
+    "mops_annual_eps:6834:2017": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:45:22+08:00"
+    },
+    "mops_annual_eps:6834:2016": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:45:22+08:00"
+    },
+    "mops_annual_eps:6834:2015": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:45:23+08:00"
+    },
+    "mops_annual_eps:6834:2014": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:45:23+08:00"
+    },
+    "mops_annual_eps:6834:2013": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:45:24+08:00"
+    },
+    "mops_annual_eps:2890:2025": {
+      "status": "ok",
+      "value": 1.97,
+      "attempted_at": "2026-12-08T20:45:24+08:00"
+    },
+    "mops_annual_eps:2890:2024": {
+      "status": "ok",
+      "value": 1.75,
+      "attempted_at": "2026-12-08T20:45:25+08:00"
+    },
+    "mops_annual_eps:2890:2023": {
+      "status": "ok",
+      "value": 1.62,
+      "attempted_at": "2026-12-08T20:45:26+08:00"
+    },
+    "mops_annual_eps:2890:2022": {
+      "status": "ok",
+      "value": 1.4,
+      "attempted_at": "2026-12-08T20:45:27+08:00"
+    },
+    "mops_annual_eps:2890:2021": {
+      "status": "ok",
+      "value": 1.44,
+      "attempted_at": "2026-12-08T20:45:27+08:00"
+    },
+    "mops_annual_eps:2890:2020": {
+      "status": "ok",
+      "value": 1.09,
+      "attempted_at": "2026-12-08T20:45:28+08:00"
+    },
+    "mops_annual_eps:2890:2019": {
+      "status": "ok",
+      "value": 1.11,
+      "attempted_at": "2026-12-08T20:45:28+08:00"
+    },
+    "mops_annual_eps:2890:2018": {
+      "status": "ok",
+      "value": 0.84,
+      "attempted_at": "2026-12-08T20:45:29+08:00"
+    },
+    "mops_annual_eps:2890:2017": {
+      "status": "ok",
+      "value": 0.82,
+      "attempted_at": "2026-12-08T20:45:29+08:00"
+    },
+    "mops_annual_eps:2890:2016": {
+      "status": "ok",
+      "value": 0.78,
+      "attempted_at": "2026-12-08T20:45:30+08:00"
+    },
+    "mops_annual_eps:2890:2015": {
+      "status": "ok",
+      "value": 1.07,
+      "attempted_at": "2026-12-08T20:45:31+08:00"
+    },
+    "mops_annual_eps:2890:2014": {
+      "status": "ok",
+      "value": 1.45,
+      "attempted_at": "2026-12-08T20:45:31+08:00"
+    },
+    "mops_annual_eps:2890:2013": {
+      "status": "ok",
+      "value": 1.32,
+      "attempted_at": "2026-12-08T20:45:32+08:00"
+    },
+    "mops_annual_eps:8042:2025": {
+      "status": "ok",
+      "value": 0.89,
+      "attempted_at": "2026-12-08T20:45:33+08:00"
+    },
+    "mops_annual_eps:8042:2024": {
+      "status": "ok",
+      "value": 0.6,
+      "attempted_at": "2026-12-08T20:45:34+08:00"
+    },
+    "mops_annual_eps:8042:2023": {
+      "status": "ok",
+      "value": 0.72,
+      "attempted_at": "2026-12-08T20:45:35+08:00"
+    },
+    "mops_annual_eps:8042:2022": {
+      "status": "ok",
+      "value": 0.81,
+      "attempted_at": "2026-12-08T20:45:35+08:00"
+    },
+    "mops_annual_eps:8042:2021": {
+      "status": "ok",
+      "value": 1.24,
+      "attempted_at": "2026-12-08T20:45:36+08:00"
+    },
+    "mops_annual_eps:8042:2020": {
+      "status": "ok",
+      "value": 0.09,
+      "attempted_at": "2026-12-08T20:45:37+08:00"
+    },
+    "mops_annual_eps:8042:2019": {
+      "status": "ok",
+      "value": 0.03,
+      "attempted_at": "2026-12-08T20:45:38+08:00"
+    },
+    "mops_annual_eps:8042:2018": {
+      "status": "ok",
+      "value": 1.02,
+      "attempted_at": "2026-12-08T20:45:39+08:00"
+    },
+    "mops_annual_eps:8042:2017": {
+      "status": "ok",
+      "value": 4.1,
+      "attempted_at": "2026-12-08T20:45:39+08:00"
+    },
+    "mops_annual_eps:8042:2016": {
+      "status": "ok",
+      "value": 5.37,
+      "attempted_at": "2026-12-08T20:45:40+08:00"
+    },
+    "mops_annual_eps:8042:2015": {
+      "status": "ok",
+      "value": 4.06,
+      "attempted_at": "2026-12-08T20:45:41+08:00"
+    },
+    "mops_annual_eps:8042:2014": {
+      "status": "ok",
+      "value": 4.73,
+      "attempted_at": "2026-12-08T20:45:41+08:00"
+    },
+    "mops_annual_eps:8042:2013": {
+      "status": "ok",
+      "value": 5.3,
+      "attempted_at": "2026-12-08T20:45:42+08:00"
+    },
+    "mops_annual_eps:7848:2025": {
+      "status": "ok",
+      "value": 12.11,
+      "attempted_at": "2026-12-08T20:45:43+08:00"
+    },
+    "mops_annual_eps:7848:2024": {
+      "status": "ok",
+      "value": 21.1,
+      "attempted_at": "2026-12-08T20:45:44+08:00"
+    },
+    "mops_annual_eps:7848:2023": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:45:44+08:00"
+    },
+    "mops_annual_eps:7848:2022": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:45:45+08:00"
+    },
+    "mops_annual_eps:7848:2021": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:45:45+08:00"
+    },
+    "mops_annual_eps:7848:2020": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:45:46+08:00"
+    },
+    "mops_annual_eps:7848:2019": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:45:46+08:00"
+    },
+    "mops_annual_eps:7848:2018": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:45:47+08:00"
+    },
+    "mops_annual_eps:7848:2017": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:45:48+08:00"
+    },
+    "mops_annual_eps:7848:2016": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:45:48+08:00"
+    },
+    "mops_annual_eps:7848:2015": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:45:49+08:00"
+    },
+    "mops_annual_eps:7848:2014": {
+      "status": "empty",
+      "reason": "查無相符資料",
+      "attempted_at": "2026-12-08T20:45:49+08:00"
+    },
+    "finmind:dividends:7821": {
+      "status": "ok",
+      "rows": 1,
+      "years": [
+        "2025"
+      ],
+      "attempted_at": "2026-12-08T20:45:50+08:00"
+    },
+    "finmind:dividends:7822": {
+      "status": "ok",
+      "rows": 1,
+      "years": [
+        "2025"
+      ],
+      "attempted_at": "2026-12-08T20:45:50+08:00"
+    },
+    "finmind:dividends:7825": {
+      "status": "ok",
+      "rows": 2,
+      "years": [
+        "2024",
+        "2025"
+      ],
+      "attempted_at": "2026-12-08T20:45:51+08:00"
+    },
+    "finmind:dividends:7828": {
+      "status": "ok",
+      "rows": 2,
+      "years": [
+        "2024",
+        "2025"
+      ],
+      "attempted_at": "2026-12-08T20:45:51+08:00"
+    },
+    "finmind:dividends:7839": {
+      "status": "ok",
+      "rows": 2,
+      "years": [
+        "2024",
+        "2025"
+      ],
+      "attempted_at": "2026-12-08T20:45:52+08:00"
+    },
+    "finmind:dividends:7842": {
+      "status": "ok",
+      "rows": 2,
+      "years": [
+        "2024",
+        "2025"
+      ],
+      "attempted_at": "2026-12-08T20:45:52+08:00"
+    },
+    "finmind:dividends:7843": {
+      "status": "ok",
+      "rows": 1,
+      "years": [
+        "2025"
+      ],
+      "attempted_at": "2026-12-08T20:45:53+08:00"
+    },
+    "finmind:dividends:7848": {
+      "status": "ok",
+      "rows": 2,
+      "years": [
+        "2024",
+        "2025"
+      ],
+      "attempted_at": "2026-12-08T20:45:53+08:00"
+    },
+    "finmind:dividends:7855": {
+      "status": "ok",
+      "rows": 1,
+      "years": [
+        "2025"
+      ],
+      "attempted_at": "2026-12-08T20:45:53+08:00"
+    },
+    "finmind:dividends:7856": {
+      "status": "ok",
+      "rows": 2,
+      "years": [
+        "2025"
+      ],
+      "attempted_at": "2026-12-08T20:45:54+08:00"
+    },
+    "finmind:dividends:7861": {
+      "status": "ok",
+      "rows": 1,
+      "years": [
+        "2025"
+      ],
+      "attempted_at": "2026-12-08T20:45:54+08:00"
+    },
+    "finmind:dividends:7867": {
+      "status": "ok",
+      "rows": 1,
+      "years": [
+        "2025"
+      ],
+      "attempted_at": "2026-12-08T20:45:55+08:00"
+    },
+    "finmind:dividends:7869": {
+      "status": "ok",
+      "rows": 1,
+      "years": [
+        "2025"
+      ],
+      "attempted_at": "2026-12-08T20:45:55+08:00"
+    },
+    "finmind:dividends:7872": {
+      "status": "ok",
+      "rows": 1,
+      "years": [
+        "2025"
+      ],
+      "attempted_at": "2026-12-08T20:45:56+08:00"
+    },
+    "finmind:dividends:7874": {
+      "status": "empty",
+      "rows": 0,
+      "attempted_at": "2026-12-08T20:45:56+08:00"
+    },
+    "finmind:dividends:7889": {
+      "status": "ok",
+      "rows": 1,
+      "years": [
+        "2025"
+      ],
+      "attempted_at": "2026-12-08T20:45:56+08:00"
+    },
+    "finmind:dividends:7901": {
+      "status": "ok",
+      "rows": 1,
+      "years": [
+        "2025"
+      ],
+      "attempted_at": "2026-12-08T20:45:57+08:00"
+    },
+    "finmind:dividends:8021": {
+      "status": "ok",
+      "rows": 24,
+      "years": [
+        "2005",
+        "2006",
+        "2007",
+        "2008",
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ],
+      "attempted_at": "2026-12-08T20:45:57+08:00"
+    },
+    "finmind:dividends:8033": {
+      "status": "ok",
+      "rows": 10,
+      "years": [
+        "2005",
+        "2006",
+        "2007",
+        "2008"
+      ],
+      "attempted_at": "2026-12-08T20:45:58+08:00"
+    },
+    "finmind:dividends:8042": {
+      "status": "ok",
+      "rows": 26,
+      "years": [
+        "2005",
+        "2006",
+        "2007",
+        "2008",
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ],
+      "attempted_at": "2026-12-08T20:45:58+08:00"
+    },
+    "finmind:dividends:8054": {
+      "status": "ok",
+      "rows": 21,
+      "years": [
+        "2005",
+        "2006",
+        "2007",
+        "2008",
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2021",
+        "2022"
+      ],
+      "attempted_at": "2026-12-08T20:45:59+08:00"
+    },
+    "finmind:dividends:8058": {
+      "status": "ok",
+      "rows": 1,
+      "years": [
+        "2025"
+      ],
+      "attempted_at": "2026-12-08T20:45:59+08:00"
+    },
+    "finmind:dividends:8066": {
+      "status": "ok",
+      "rows": 13,
+      "years": [
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023"
+      ],
+      "attempted_at": "2026-12-08T20:46:00+08:00"
+    },
+    "finmind:dividends:8074": {
+      "status": "ok",
+      "rows": 21,
+      "years": [
+        "2005",
+        "2006",
+        "2007",
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ],
+      "attempted_at": "2026-12-08T20:46:00+08:00"
+    },
+    "finmind:dividends:8084": {
+      "status": "ok",
+      "rows": 4,
+      "years": [
+        "2005",
+        "2006"
+      ],
+      "attempted_at": "2026-12-08T20:46:00+08:00"
+    },
+    "finmind:dividends:8112": {
+      "status": "ok",
+      "rows": 27,
+      "years": [
+        "2005",
+        "2006",
+        "2007",
+        "2008",
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ],
+      "attempted_at": "2026-12-08T20:46:01+08:00"
+    },
+    "finmind:dividends:8421": {
+      "status": "ok",
+      "rows": 11,
+      "years": [
+        "2011",
+        "2012",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2022"
+      ],
+      "attempted_at": "2026-12-08T20:46:01+08:00"
+    },
+    "finmind:dividends:8926": {
+      "status": "ok",
+      "rows": 23,
+      "years": [
+        "2005",
+        "2006",
+        "2007",
+        "2008",
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ],
+      "attempted_at": "2026-12-08T20:46:02+08:00"
+    },
+    "finmind:dividends:9955": {
+      "status": "ok",
+      "rows": 8,
+      "years": [
+        "2005",
+        "2006",
+        "2007",
+        "2008",
+        "2010",
+        "2011",
+        "2012"
+      ],
+      "attempted_at": "2026-12-08T20:46:02+08:00"
+    },
+    "finmind:dividends:9958": {
+      "status": "ok",
+      "rows": 22,
+      "years": [
+        "2005",
+        "2006",
+        "2007",
+        "2008",
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ],
+      "attempted_at": "2026-12-08T20:46:03+08:00"
+    }
+  },
+  "mops_eps": {
+    "7843": {
+      "2025": {
+        "year": 2025,
+        "value": 0.53,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2025-12-31"
+      },
+      "2024": {
+        "year": 2024,
+        "value": 1.81,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2024-12-31"
+      }
+    },
+    "4565": {
+      "2025": {
+        "year": 2025,
+        "value": 6.93,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2025-12-31"
+      },
+      "2024": {
+        "year": 2024,
+        "value": 8.0,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2024-12-31"
+      },
+      "2023": {
+        "year": 2023,
+        "value": 8.42,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2023-12-31"
+      },
+      "2022": {
+        "year": 2022,
+        "value": 7.13,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2022-12-31"
+      },
+      "2021": {
+        "year": 2021,
+        "value": 8.2,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2021-12-31"
+      },
+      "2020": {
+        "year": 2020,
+        "value": 4.82,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2020-12-31"
+      },
+      "2019": {
+        "year": 2019,
+        "value": 4.31,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2019-12-31"
+      },
+      "2018": {
+        "year": 2018,
+        "value": 3.67,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2018-12-31"
+      },
+      "2017": {
+        "year": 2017,
+        "value": 3.8,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2017-12-31"
+      },
+      "2016": {
+        "year": 2016,
+        "value": 4.15,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2016-12-31"
+      },
+      "2015": {
+        "year": 2015,
+        "value": 1.0,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2015-12-31"
+      }
+    },
+    "7872": {
+      "2025": {
+        "year": 2025,
+        "value": 2.26,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2025-12-31"
+      },
+      "2024": {
+        "year": 2024,
+        "value": 1.39,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2024-12-31"
+      },
+      "2023": {
+        "year": 2023,
+        "value": 0.12,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2023-12-31"
+      }
+    },
+    "7901": {
+      "2025": {
+        "year": 2025,
+        "value": 8.42,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2025-12-31"
+      },
+      "2024": {
+        "year": 2024,
+        "value": 19.48,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2024-12-31"
+      }
+    },
+    "7801": {
+      "2025": {
+        "year": 2025,
+        "value": 6.72,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2025-12-31"
+      },
+      "2024": {
+        "year": 2024,
+        "value": 6.5,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2024-12-31"
+      },
+      "2023": {
+        "year": 2023,
+        "value": 6.99,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2023-12-31"
+      }
+    },
+    "7861": {
+      "2025": {
+        "year": 2025,
+        "value": 18.01,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2025-12-31"
+      },
+      "2024": {
+        "year": 2024,
+        "value": 5.84,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2024-12-31"
+      }
+    },
+    "8058": {
+      "2025": {
+        "year": 2025,
+        "value": 1.95,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2025-12-31"
+      },
+      "2024": {
+        "year": 2024,
+        "value": 2.27,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2024-12-31"
+      },
+      "2023": {
+        "year": 2023,
+        "value": 1.06,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2023-12-31"
+      }
+    },
+    "2414": {
+      "2025": {
+        "year": 2025,
+        "value": 3.17,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2025-12-31"
+      },
+      "2024": {
+        "year": 2024,
+        "value": 2.67,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2024-12-31"
+      },
+      "2023": {
+        "year": 2023,
+        "value": 2.38,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2023-12-31"
+      },
+      "2022": {
+        "year": 2022,
+        "value": 3.08,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2022-12-31"
+      },
+      "2021": {
+        "year": 2021,
+        "value": 3.44,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2021-12-31"
+      },
+      "2020": {
+        "year": 2020,
+        "value": 2.25,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2020-12-31"
+      },
+      "2019": {
+        "year": 2019,
+        "value": 1.81,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2019-12-31"
+      },
+      "2018": {
+        "year": 2018,
+        "value": 1.58,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2018-12-31"
+      },
+      "2017": {
+        "year": 2017,
+        "value": 1.59,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2017-12-31"
+      },
+      "2016": {
+        "year": 2016,
+        "value": 1.44,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2016-12-31"
+      },
+      "2015": {
+        "year": 2015,
+        "value": 1.38,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2015-12-31"
+      },
+      "2014": {
+        "year": 2014,
+        "value": 1.56,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2014-12-31"
+      },
+      "2013": {
+        "year": 2013,
+        "value": 0.97,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2013-12-31"
+      }
+    },
+    "1711": {
+      "2025": {
+        "year": 2025,
+        "value": -0.21,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2025-12-31"
+      },
+      "2024": {
+        "year": 2024,
+        "value": 0.44,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2024-12-31"
+      },
+      "2023": {
+        "year": 2023,
+        "value": 0.16,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2023-12-31"
+      },
+      "2022": {
+        "year": 2022,
+        "value": 0.68,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2022-12-31"
+      },
+      "2021": {
+        "year": 2021,
+        "value": 0.86,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2021-12-31"
+      },
+      "2020": {
+        "year": 2020,
+        "value": 0.39,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2020-12-31"
+      },
+      "2019": {
+        "year": 2019,
+        "value": 0.66,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2019-12-31"
+      },
+      "2018": {
+        "year": 2018,
+        "value": 0.73,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2018-12-31"
+      },
+      "2017": {
+        "year": 2017,
+        "value": 0.67,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2017-12-31"
+      },
+      "2016": {
+        "year": 2016,
+        "value": 0.86,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2016-12-31"
+      },
+      "2015": {
+        "year": 2015,
+        "value": 1.08,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2015-12-31"
+      },
+      "2014": {
+        "year": 2014,
+        "value": 1.16,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2014-12-31"
+      },
+      "2013": {
+        "year": 2013,
+        "value": 1.24,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2013-12-31"
+      }
+    },
+    "7889": {
+      "2025": {
+        "year": 2025,
+        "value": 5.65,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2025-12-31"
+      },
+      "2024": {
+        "year": 2024,
+        "value": 2.4,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "個別",
+        "report_date": "2024-12-31"
+      }
+    },
+    "7869": {
+      "2025": {
+        "year": 2025,
+        "value": 12.24,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2025-12-31"
+      },
+      "2024": {
+        "year": 2024,
+        "value": 9.97,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2024-12-31"
+      }
+    },
+    "3691": {
+      "2025": {
+        "year": 2025,
+        "value": -7.62,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2025-12-31"
+      },
+      "2024": {
+        "year": 2024,
+        "value": -5.61,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2024-12-31"
+      },
+      "2023": {
+        "year": 2023,
+        "value": -8.82,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2023-12-31"
+      },
+      "2022": {
+        "year": 2022,
+        "value": -6.14,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2022-12-31"
+      },
+      "2021": {
+        "year": 2021,
+        "value": -5.34,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2021-12-31"
+      },
+      "2020": {
+        "year": 2020,
+        "value": 3.18,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2020-12-31"
+      },
+      "2019": {
+        "year": 2019,
+        "value": 3.07,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2019-12-31"
+      },
+      "2018": {
+        "year": 2018,
+        "value": -15.83,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2018-12-31"
+      },
+      "2017": {
+        "year": 2017,
+        "value": -3.45,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2017-12-31"
+      },
+      "2016": {
+        "year": 2016,
+        "value": 26.42,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2016-12-31"
+      },
+      "2015": {
+        "year": 2015,
+        "value": 39.65,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2015-12-31"
+      },
+      "2014": {
+        "year": 2014,
+        "value": 24.54,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2014-12-31"
+      },
+      "2013": {
+        "year": 2013,
+        "value": 12.24,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2013-12-31"
+      }
+    },
+    "6834": {
+      "2025": {
+        "year": 2025,
+        "value": 0.5,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2025-12-31"
+      },
+      "2024": {
+        "year": 2024,
+        "value": 0.64,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2024-12-31"
+      },
+      "2023": {
+        "year": 2023,
+        "value": -1.09,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2023-12-31"
+      },
+      "2022": {
+        "year": 2022,
+        "value": 1.26,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2022-12-31"
+      },
+      "2021": {
+        "year": 2021,
+        "value": 2.25,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2021-12-31"
+      },
+      "2020": {
+        "year": 2020,
+        "value": 0.51,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2020-12-31"
+      }
+    },
+    "2890": {
+      "2025": {
+        "year": 2025,
+        "value": 1.97,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2025-12-31"
+      },
+      "2024": {
+        "year": 2024,
+        "value": 1.75,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2024-12-31"
+      },
+      "2023": {
+        "year": 2023,
+        "value": 1.62,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2023-12-31"
+      },
+      "2022": {
+        "year": 2022,
+        "value": 1.4,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2022-12-31"
+      },
+      "2021": {
+        "year": 2021,
+        "value": 1.44,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2021-12-31"
+      },
+      "2020": {
+        "year": 2020,
+        "value": 1.09,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2020-12-31"
+      },
+      "2019": {
+        "year": 2019,
+        "value": 1.11,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2019-12-31"
+      },
+      "2018": {
+        "year": 2018,
+        "value": 0.84,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2018-12-31"
+      },
+      "2017": {
+        "year": 2017,
+        "value": 0.82,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2017-12-31"
+      },
+      "2016": {
+        "year": 2016,
+        "value": 0.78,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2016-12-31"
+      },
+      "2015": {
+        "year": 2015,
+        "value": 1.07,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2015-12-31"
+      },
+      "2014": {
+        "year": 2014,
+        "value": 1.45,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2014-12-31"
+      },
+      "2013": {
+        "year": 2013,
+        "value": 1.32,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2013-12-31"
+      }
+    },
+    "8042": {
+      "2025": {
+        "year": 2025,
+        "value": 0.89,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2025-12-31"
+      },
+      "2024": {
+        "year": 2024,
+        "value": 0.6,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2024-12-31"
+      },
+      "2023": {
+        "year": 2023,
+        "value": 0.72,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2023-12-31"
+      },
+      "2022": {
+        "year": 2022,
+        "value": 0.81,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2022-12-31"
+      },
+      "2021": {
+        "year": 2021,
+        "value": 1.24,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2021-12-31"
+      },
+      "2020": {
+        "year": 2020,
+        "value": 0.09,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2020-12-31"
+      },
+      "2019": {
+        "year": 2019,
+        "value": 0.03,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2019-12-31"
+      },
+      "2018": {
+        "year": 2018,
+        "value": 1.02,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2018-12-31"
+      },
+      "2017": {
+        "year": 2017,
+        "value": 4.1,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2017-12-31"
+      },
+      "2016": {
+        "year": 2016,
+        "value": 5.37,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2016-12-31"
+      },
+      "2015": {
+        "year": 2015,
+        "value": 4.06,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2015-12-31"
+      },
+      "2014": {
+        "year": 2014,
+        "value": 4.73,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2014-12-31"
+      },
+      "2013": {
+        "year": 2013,
+        "value": 5.3,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2013-12-31"
+      }
+    },
+    "7848": {
+      "2025": {
+        "year": 2025,
+        "value": 12.11,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2025-12-31"
+      },
+      "2024": {
+        "year": 2024,
+        "value": 21.1,
+        "source": "MOPS 個股年度綜合損益表 t164sb04",
+        "report_type": "合併",
+        "report_date": "2024-12-31"
+      }
     }
   }
 }
