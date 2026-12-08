@@ -473,12 +473,12 @@ def current_dividend_rows(session):
 
 def finmind_year(value, fallback_date=None):
     text = normalize_text(value)
-    match = re.search(r"(\\d{3,4})", text)
+    match = re.search(r"(\d{3,4})", text)
     if match:
         year = int(match.group(1))
         return year + 1911 if year < 300 else year
     if fallback_date:
-        match = re.match(r"(\\d{4})", str(fallback_date))
+        match = re.match(r"(\d{4})", str(fallback_date))
         if match:
             return int(match.group(1))
     return None
@@ -539,7 +539,7 @@ def fetch_finmind_history(session, items, cache, max_requests=250):
                             continue
                         report_date = normalize_text(row.get("date"))
                         # FinMind's EPS row is reported at quarter end; 12/31 is the full-year report.
-                        if not re.match(r"^\\d{4}-12-31$", report_date):
+                        if not re.match(r"^\d{4}-12-31$", report_date):
                             continue
                         row_type = normalize_text(row.get("type"))
                         origin = normalize_text(row.get("origin_name"))
