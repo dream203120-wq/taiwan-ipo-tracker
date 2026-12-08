@@ -43,6 +43,8 @@ class Tables(HTMLParser):
             self.row = []
         elif tag in ("td", "th") and self.row is not None:
             self.cell = []
+        elif tag == "br" and self.cell is not None:
+            self.cell.append(" ")
 
     def handle_data(self, data):
         if self.cell is not None:
@@ -235,7 +237,7 @@ def parse_mops_business(html_text):
 def decode_mops_html(response):
     raw = response.content
     decoded = raw.decode("utf-8", errors="replace")
-    if decoded.count("\\ufffd") > 5 or "主要經營業務" not in decoded:
+    if decoded.count("\ufffd") > 5 or "主要經營業務" not in decoded:
         for encoding in ("cp950", "big5"):
             candidate = raw.decode(encoding, errors="replace")
             if candidate.count("\\ufffd") < decoded.count("\\ufffd"):
@@ -1078,9 +1080,14 @@ def enrich_items(items):
     cache = cache_read()
 
     profiles = profile_records(session)
-    # Maintain the last verified profile if an endpoint is briefly unavailable.
+    # Merge fresh profile rows with cached optional fields, including previously verified MOPS business text.
+    profile_cache = cache.setdefault("profiles", {})
     for code, profile in profiles.items():
-        cache.setdefault("profiles", {})[code] = profile
+        previous = profile_cache.get(code, {})
+        profile_cache[code] = {
+            key: (value if value not in (None, "") else previous.get(key))
+            for key, value in profile.items()
+        }
 
     # Retrieve each IPO candidate's self-reported primary business from official MOPS company basic data.
     fetch_mops_business(session, items, cache, max_requests=160)
