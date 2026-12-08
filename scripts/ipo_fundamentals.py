@@ -101,6 +101,17 @@ def json_rows(payload):
                 fields = payload.get("fields")
                 if isinstance(fields, list):
                     return [dict(zip(fields, row)) for row in value if isinstance(row, (list, tuple))]
+        tables = payload.get("tables")
+        if isinstance(tables, list):
+            for table in tables:
+                if not isinstance(table, dict):
+                    continue
+                value = table.get("data") or table.get("rows")
+                fields = table.get("fields") or table.get("columns")
+                if isinstance(value, list) and isinstance(fields, list):
+                    return [dict(zip(fields, row)) for row in value if isinstance(row, (list, tuple))]
+                if isinstance(value, list) and value and isinstance(value[0], dict):
+                    return value
         return []
     return []
 
@@ -664,7 +675,6 @@ def fetch_finmind_history(session, items, cache, max_requests=250):
 
     for code in symbols:
         for dataset, kind, start_date in (
-            ("TaiwanStockFinancialStatements", "eps", "2013-01-01"),
             ("TaiwanStockDividend", "dividends", "2005-01-01"),
         ):
             key = f"finmind:{kind}:{code}"
@@ -835,18 +845,26 @@ def parse_foreign_rows(rows):
         code = code_text(first_value(row, ["證券代號", "公司代號", "股票代號", "代號", "Code", "StockNo", "SecuritiesCompanyCode"]))
         if not code:
             continue
-        pct = None
-        for key, value in row.items():
-            label = normalize_text(key)
-            if ("持股比率" in label or "持股比例" in label or "holdingratio" in label.lower()
-                    or "sharesheldper" in label.lower() or "percentageofsharesoc/fmiheld" in label.lower()):
-                if "外資" in label or "僑外資" in label or "foreign" in label.lower() or "percentageofsharesoc/fmiheld" in label.lower():
-                    pct = number(value)
-                    if pct is not None:
-                        break
+        pct = number(first_value(row, [
+            "IssuePct", "ForeignOwnershipPct", "foreign_ratio", "foreign_holding_ratio",
+            "全體外資及陸資持股比率", "外資及陸資持股比率", "外資持股比例"
+        ]))
         if pct is None:
-            held = number(first_value(row, ["CurrentlySharesOC/FIHeld", "全體外資及陸資持有股數"]))
-            issued = number(first_value(row, ["NumberOfSharesIssued", "發行股數"]))
+            for key, value in row.items():
+                label = normalize_text(key)
+                if ("持股比率" in label or "持股比例" in label or "holdingratio" in label.lower()
+                        or "sharesheldper" in label.lower() or "percentageofsharesoc/fmiheld" in label.lower()):
+                    if "外資" in label or "僑外資" in label or "foreign" in label.lower() or "percentageofsharesoc/fmiheld" in label.lower():
+                        pct = number(value)
+                        if pct is not None:
+                            break
+        if pct is None:
+            held = number(first_value(row, [
+                "SharesHeld", "CurrentlySharesOC/FIHeld", "全體外資及陸資持有股數"
+            ]))
+            issued = number(first_value(row, [
+                "IssuedShares", "NumberOfSharesIssued", "發行股數"
+            ]))
             if held is not None and issued:
                 pct = held / issued * 100.0
         if pct is not None:
