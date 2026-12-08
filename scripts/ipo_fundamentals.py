@@ -165,7 +165,9 @@ def profile_records(session):
             if not code:
                 continue
             industry_code = normalize_text(first_value(row, ["產業別", "產業類別", "Industry"]))
-            industry = INDUSTRIES.get(industry_code, f"產業代碼 {industry_code}" if industry_code else None)
+            industry = INDUSTRIES.get(industry_code)
+            if industry is None and industry_code and industry_code.isdigit():
+                industry = f"產業代碼 {industry_code}"
             capital = number(first_value(row, ["實收資本額", "實收資本額(元)", "實收資本額（元）"]))
             shares = number(first_value(row, ["已發行普通股數或TDR原股發行股數", "已發行普通股數", "普通股發行股數", "發行股數"]))
             business = first_value(row, ["主要營業項目", "營業項目", "主要商品及服務", "主要產品", "所營事業"])
@@ -374,7 +376,7 @@ def current_dividend_rows(session):
                 value = number(raw)
                 if value is None:
                     continue
-                if "現金股利" in label or ("現金" in label and "股利" in label):
+                if "現金股利" in label or ("現金" in label and ("股利" in label or "發放" in label)):
                     cash += value
                 elif "轉增資配股" in label or "盈餘配股" in label or "公積配股" in label or "股票股利" in label:
                     stock += value
