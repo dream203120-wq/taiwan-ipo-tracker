@@ -12,6 +12,7 @@ CACHE_PATH = os.path.join("data", "ipo_fundamentals_history.json")
 TWSE = "https://openapi.twse.com.tw/v1"
 TPEX = "https://www.tpex.org.tw/openapi/v1"
 MOPS_FIN = "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04"
+MOPS_COMPANY = "https://mopsov.twse.com.tw/mops/web/ajax_t05st03"
 MOPS_DIV = "https://mops.twse.com.tw/server-java/t05st09sub"
 USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36"
 
@@ -200,6 +201,145 @@ def profile_records(session):
             # Preserve a useful field from earlier sources when the later source is blank.
             merged[code] = {k: (v if v not in (None, "") else previous.get(k)) for k, v in candidate.items()}
     return merged
+
+
+def parse_mops_business(html_text):
+    """Extract the self-reported '主要經營業務' field from MOPS company profile HTML."""
+    parser = Tables()
+    parser.feed(html_text)
+    labels = ("主要經營業務", "主要營業項目", "公司經營業務")
+    for table in parser.tables:
+        for row in table:
+            for index, cell in enumerate(row):
+                key = normalize_text(cell).replace(" ", "").replace("：", ":")
+                if not any(label in key for label in labels):
+                    continue
+                # MOPS profile tables are rendered as label/value cell pairs.
+                values = []
+                for value in row[index + 1:]:
+                    text = normalize_text(value)
+                    compact = text.replace(" ", "").replace("：", ":")
+                    if not text:
+                        continue
+                    if any(label in compact for label in labels):
+                        break
+                    if compact in ("資料來源", "公司提供", "公司資料"):
+                        continue
+                    values.append(text)
+                business = normalize_text(" ".join(values))
+                if business and business not in ("-", "--", "無"):
+                    return business
+    return None
+
+
+def decode_mops_html(response):
+    raw = response.content
+    decoded = raw.decode("utf-8", errors="replace")
+    if decoded.count("\\ufffd") > 5 or "主要經營業務" not in decoded:
+        for encoding in ("cp950", "big5"):
+            candidate = raw.decode(encoding, errors="replace")
+            if candidate.count("\\ufffd") < decoded.count("\\ufffd"):
+                decoded = candidate
+            if "主要經營業務" in candidate:
+                decoded = candidate
+                break
+    return decoded
+
+
+def fetch_mops_business(session, items, cache, max_requests=160):
+    """Fetch official MOPS company-profile business text for IPO calendar symbols."""
+    processed = cache.setdefault("processed", {})
+    profiles = cache.setdefault("profiles", {})
+    codes = []
+    seen = set()
+    for item in sorted(items, key=lambda x: str(x.get("draw_date") or ""), reverse=True):
+        code = code_text(item.get("code"))
+        if code and code not in seen:
+            seen.add(code)
+            codes.append(code)
+
+    requests_used = 0
+    obtained = 0
+    empty = 0
+    errors = 0
+    for code in codes:
+        key = f"mops_business:{code}"
+        state = processed.get(key) or {}
+        if state.get("status") == "ok" and profiles.get(code, {}).get("business"):
+            continue
+        if state.get("status") == "empty" and recent_attempt(processed, key, days=45):
+            continue
+        if state.get("status") == "retry" and recent_attempt(processed, key, days=3):
+            continue
+        if requests_used >= max_requests:
+            cache_write(cache)
+            print(f"[fundamentals] MOPS business request budget reached ({requests_used}/{max_requests}); remaining symbols continue next schedule")
+            break
+
+        form = {
+            "encodeURIComponent": "1",
+            "step": "1",
+            "firstin": "1",
+            "off": "1",
+            "queryName": "co_id",
+            "inpuType": "co_id",
+            "TYPEK": "all",
+            "co_id": code
+        }
+        try:
+            response = session.post(
+                MOPS_COMPANY,
+                data=form,
+                timeout=30,
+                headers={
+                    "User-Agent": USER_AGENT,
+                    "Content-Type": "application/x-www-form-urlencoded",
+                    "Referer": "https://mopsov.twse.com.tw/mops/web/t05st03",
+                    "Origin": "https://mopsov.twse.com.tw",
+                    "Accept": "text/html,*/*"
+                }
+            )
+            response.raise_for_status()
+            html = decode_mops_html(response)
+            if len(html) < 500 or "FOR SECURITY REASONS" in html or "安全性考量" in html:
+                raise RuntimeError("MOPS 公司基本資料回應為安全檢查頁或空白頁")
+            business = parse_mops_business(html)
+            now = datetime.now(TZ).isoformat(timespec="seconds")
+            if business:
+                profile = profiles.setdefault(code, {})
+                profile["business"] = business
+                profile["business_source"] = "公開資訊觀測站（公司基本資料／主要經營業務）"
+                profile["business_retrieved_at"] = now
+                processed[key] = {
+                    "status": "ok",
+                    "attempted_at": now,
+                    "chars": len(business)
+                }
+                obtained += 1
+            else:
+                processed[key] = {
+                    "status": "empty",
+                    "attempted_at": now,
+                    "reason": "公司基本資料頁未找到主要經營業務欄位"
+                }
+                empty += 1
+        except Exception as exc:
+            errors += 1
+            processed[key] = {
+                "status": "retry",
+                "attempted_at": datetime.now(TZ).isoformat(timespec="seconds"),
+                "error": str(exc)[:240]
+            }
+            print(f"[fundamentals] MOPS business unavailable {code}: {exc}")
+
+        requests_used += 1
+        if requests_used % 10 == 0:
+            cache_write(cache)
+            print(f"[fundamentals] MOPS business progress: {requests_used}/{min(len(codes), max_requests)} requests, obtained={obtained}, empty={empty}, errors={errors}")
+        time.sleep(0.45)
+
+    cache_write(cache)
+    print(f"[fundamentals] MOPS business complete: requests={requests_used}, obtained={obtained}, empty={empty}, errors={errors}, symbols={len(codes)}")
 
 def fetch_eps_openapi(session, cache):
     sources = [
@@ -942,6 +1082,9 @@ def enrich_items(items):
     for code, profile in profiles.items():
         cache.setdefault("profiles", {})[code] = profile
 
+    # Retrieve each IPO candidate's self-reported primary business from official MOPS company basic data.
+    fetch_mops_business(session, items, cache, max_requests=160)
+
     # One official MOPS Q4 summary request per market/year supplies annual EPS for all companies.
     fetch_annual_eps(session, cache)
     # FinMind is retained for non-commercial historical dividend summaries only.
@@ -963,7 +1106,7 @@ def enrich_items(items):
         if not code:
             continue
         profile = cache.get("profiles", {}).get(code, {})
-        for field in ("business", "industry", "capital", "auditor", "profile_date", "industry_code"):
+        for field in ("business", "business_source", "business_retrieved_at", "industry", "capital", "auditor", "profile_date", "industry_code"):
             if profile.get(field) not in (None, ""):
                 item[field] = profile[field]
         issued = profile.get("shares_outstanding")
