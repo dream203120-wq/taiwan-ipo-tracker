@@ -217,20 +217,30 @@ def fetch_annual_eps(session, cache):
     start_year = 2013  # IFRS quarterly summary series.
     processed = cache.setdefault("processed", {})
     eps_cache = cache.setdefault("eps", {})
-    for year in range(start_year, end_year + 1):
-        roc_year = year - 1911
-        for typek in ("sii", "otc", "rotc"):
+    for typek in ("sii", "otc", "rotc"):
+        market_blocked = False
+        for year in range(end_year, start_year - 1, -1):
             key = f"eps:{year}:{typek}"
             info = processed.get(key) or {}
-            if info.get("status") == "ok" or recent_attempt(processed, key):
+            if info.get("status") == "ok":
                 continue
+            if recent_attempt(processed, key):
+                market_blocked = True
+                continue
+            if market_blocked:
+                processed[key] = {
+                    "status": "retry", "error": "同市場最新期別查詢失敗，暫停本次較舊年度回補",
+                    "attempted_at": datetime.now(TZ).isoformat(timespec="seconds")
+                }
+                continue
+            roc_year = year - 1911
             form = {
                 "encodeURIComponent": "1", "step": "1", "firstin": "1", "off": "1",
                 "isQuery": "Y", "TYPEK": typek, "year": str(roc_year), "season": "04"
             }
             try:
                 response = session.post(
-                    MOPS_FIN, data=form, timeout=45,
+                    MOPS_FIN, data=form, timeout=20,
                     headers={"Content-Type": "application/x-www-form-urlencoded",
                              "Referer": "https://mopsov.twse.com.tw/",
                              "Accept": "text/html,*/*"}
@@ -254,10 +264,11 @@ def fetch_annual_eps(session, cache):
                     "status": "retry", "error": str(exc)[:240],
                     "attempted_at": datetime.now(TZ).isoformat(timespec="seconds")
                 }
+                market_blocked = True
                 print(f"[fundamentals] annual EPS unavailable {year} {typek}: {exc}")
             cache_write(cache)
-            time.sleep(2.0)
-
+            time.sleep(1.5)
+    cache_write(cache)
 def parse_mops_dividend(html_text, default_year):
     parser = Tables()
     parser.feed(html_text)
@@ -307,17 +318,27 @@ def fetch_annual_dividends(session, cache):
     start_year = 2002
     processed = cache.setdefault("processed", {})
     dividends_cache = cache.setdefault("dividends", {})
-    for year in range(start_year, end_year + 1):
-        roc_year = year - 1911
-        for typek in ("sii", "otc"):
+    for typek in ("sii", "otc"):
+        market_blocked = False
+        for year in range(end_year, start_year - 1, -1):
             key = f"dividend:{year}:{typek}"
             info = processed.get(key) or {}
-            if info.get("status") == "ok" or recent_attempt(processed, key):
+            if info.get("status") == "ok":
                 continue
+            if recent_attempt(processed, key):
+                market_blocked = True
+                continue
+            if market_blocked:
+                processed[key] = {
+                    "status": "retry", "error": "同市場最新年度查詢失敗，暫停本次較舊年度回補",
+                    "attempted_at": datetime.now(TZ).isoformat(timespec="seconds")
+                }
+                continue
+            roc_year = year - 1911
             try:
                 response = session.get(
                     MOPS_DIV, params={"step": "1", "TYPEK": typek, "YEAR": str(roc_year)},
-                    timeout=45,
+                    timeout=20,
                     headers={"User-Agent": USER_AGENT, "Referer": "https://mops.twse.com.tw/mops/web/t05st09",
                              "Accept": "text/html,*/*"}
                 )
@@ -342,10 +363,11 @@ def fetch_annual_dividends(session, cache):
                     "status": "retry", "error": str(exc)[:240],
                     "attempted_at": datetime.now(TZ).isoformat(timespec="seconds")
                 }
+                market_blocked = True
                 print(f"[fundamentals] annual dividends unavailable {year} {typek}: {exc}")
             cache_write(cache)
-            time.sleep(2.0)
-
+            time.sleep(1.5)
+    cache_write(cache)
 def current_dividend_rows(session):
     sources = [
         ("TWSE 股利分派", f"{TWSE}/opendata/t187ap45_L"),
@@ -440,16 +462,23 @@ def holdings_sources(session):
 def parse_foreign_rows(rows):
     out = {}
     for row in rows:
-        code = code_text(first_value(row, ["證券代號", "公司代號", "股票代號", "Code", "StockNo"]))
+        code = code_text(first_value(row, ["證券代號", "公司代號", "股票代號", "代號", "Code", "StockNo", "SecuritiesCompanyCode"]))
         if not code:
             continue
         pct = None
         for key, value in row.items():
             label = normalize_text(key)
-            if ("持股比率" in label or "持股比例" in label or "holdingratio" in label.lower() or "sharesheldper" in label.lower()) and ("外資" in label or "僑外資" in label or "foreign" in label.lower()):
-                pct = number(value)
-                if pct is not None:
-                    break
+            if ("持股比率" in label or "持股比例" in label or "holdingratio" in label.lower()
+                    or "sharesheldper" in label.lower() or "percentageofsharesoc/fmiheld" in label.lower()):
+                if "外資" in label or "僑外資" in label or "foreign" in label.lower() or "percentageofsharesoc/fmiheld" in label.lower():
+                    pct = number(value)
+                    if pct is not None:
+                        break
+        if pct is None:
+            held = number(first_value(row, ["CurrentlySharesOC/FIHeld", "全體外資及陸資持有股數"]))
+            issued = number(first_value(row, ["NumberOfSharesIssued", "發行股數"]))
+            if held is not None and issued:
+                pct = held / issued * 100.0
         if pct is not None:
             out[code] = pct
     return out
