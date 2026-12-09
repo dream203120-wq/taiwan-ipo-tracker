@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 09:41:43 UTC+08:00",
+  "updated_at": "2026-12-09 13:56:27 UTC+08:00",
   "profiles": {
     "000104": {
       "name": "臺銀綜合證券股份有限公司",
@@ -77145,6 +77145,38 @@
         "total": 1.3,
         "source": "FinMind TaiwanStockDividend"
       }
+    },
+    "7762": {
+      "2023": {
+        "year": 2023,
+        "cash": 0.19832467,
+        "stock": 0.0,
+        "total": 0.198325,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2024": {
+        "year": 2024,
+        "cash": 0.08947231,
+        "stock": 0.1342084713,
+        "total": 0.223681,
+        "source": "FinMind TaiwanStockDividend"
+      },
+      "2025": {
+        "year": 2025,
+        "cash": 0.25,
+        "stock": 0.15,
+        "total": 0.4,
+        "source": "FinMind TaiwanStockDividend"
+      }
+    },
+    "7881": {
+      "2025": {
+        "year": 2025,
+        "cash": 5.0,
+        "stock": 0.0,
+        "total": 5.0,
+        "source": "FinMind TaiwanStockDividend"
+      }
     }
   },
   "processed": {
@@ -87348,6 +87380,34 @@
       "status": "empty",
       "attempted_at": "2026-12-08T22:03:15+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
+    },
+    "mops_business:7762": {
+      "status": "empty",
+      "attempted_at": "2026-12-09T13:56:05+08:00",
+      "reason": "公司基本資料頁未找到主要經營業務欄位"
+    },
+    "mops_business:7881": {
+      "status": "empty",
+      "attempted_at": "2026-12-09T13:56:06+08:00",
+      "reason": "公司基本資料頁未找到主要經營業務欄位"
+    },
+    "finmind:dividends_v2:7762": {
+      "status": "ok",
+      "rows": 5,
+      "years": [
+        "2023",
+        "2024",
+        "2025"
+      ],
+      "attempted_at": "2026-12-09T13:56:07+08:00"
+    },
+    "finmind:dividends_v2:7881": {
+      "status": "ok",
+      "rows": 1,
+      "years": [
+        "2025"
+      ],
+      "attempted_at": "2026-12-09T13:56:07+08:00"
     }
   },
   "mops_eps": {
