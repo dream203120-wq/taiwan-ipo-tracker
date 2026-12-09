@@ -305,7 +305,7 @@ def fetch_mops_business(session, items, cache, max_requests=220):
         if state.get("status") == "ok" and profiles.get(code, {}).get("business"):
             continue
         # Recheck legacy empty results once after the MOPS parser/source update.
-        if state.get("parser_version") == 2 and state.get("status") in ("empty", "retry") and recent_attempt(processed, key, days=3):
+        if state.get("parser_version") == 3 and state.get("status") in ("empty", "retry") and recent_attempt(processed, key, days=3):
             continue
         if requests_used >= max_requests:
             cache_write(cache)
@@ -352,7 +352,7 @@ def fetch_mops_business(session, items, cache, max_requests=220):
                 profile["business_retrieved_at"] = now
                 processed[key] = {
                     "status": "ok",
-                    "parser_version": 2,
+                    "parser_version": 3,
                     "attempted_at": now,
                     "chars": len(business)
                 }
