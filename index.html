@@ -57,8 +57,8 @@ function currentYearItems(){
 }
 function render(){
  const s=document.getElementById("search").value.trim().toLowerCase(),m=document.getElementById("market").value,sort=document.getElementById("sort").value;
- const a=currentYearItems().filter(x=>(!s||(String(x.code)+x.name).toLowerCase().includes(s))&&(!m||x.market===m));
  const today=new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Taipei",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
+ const a=currentYearItems().filter(x=>(sort!=="draw"||(x.draw_date&&String(x.draw_date).slice(0,10)>=today))&&(!s||(String(x.code)+x.name).toLowerCase().includes(s))&&(!m||x.market===m));
  a.sort((x,y)=>{
   if(sort==="spread")return (y.spread??-Infinity)-(x.spread??-Infinity);
   if(sort==="premium")return (y.premium??-Infinity)-(x.premium??-Infinity);
