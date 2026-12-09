@@ -206,31 +206,66 @@ def profile_records(session):
 
 
 def parse_mops_business(html_text):
-    """Extract the self-reported '主要經營業務' field from MOPS company profile HTML."""
-    parser = Tables()
-    parser.feed(html_text)
+    """Extract the self-reported primary business field from MOPS company profile HTML."""
     labels = ("主要經營業務", "主要營業項目", "公司經營業務")
-    for table in parser.tables:
-        for row in table:
-            for index, cell in enumerate(row):
-                key = normalize_text(cell).replace(" ", "").replace("：", ":")
-                if not any(label in key for label in labels):
+    # MOPS markup varies by company and may contain nested tables. Parse every
+    # table row independently rather than relying on the older nested-table parser.
+    class BusinessRows(HTMLParser):
+        def __init__(self):
+            super().__init__(convert_charrefs=True)
+            self.rows, self.row, self.cell = [], None, None
+        def handle_starttag(self, tag, attrs):
+            tag = tag.lower()
+            if tag == "tr":
+                self.row = []
+            elif tag in ("td", "th") and self.row is not None:
+                self.cell = []
+            elif tag == "br" and self.cell is not None:
+                self.cell.append(" ")
+        def handle_data(self, data):
+            if self.cell is not None:
+                self.cell.append(data)
+        def handle_endtag(self, tag):
+            tag = tag.lower()
+            if tag in ("td", "th") and self.cell is not None and self.row is not None:
+                self.row.append(normalize_text("".join(self.cell)))
+                self.cell = None
+            elif tag == "tr" and self.row is not None:
+                if self.row:
+                    self.rows.append(self.row)
+                self.row = None
+
+    parser = BusinessRows()
+    parser.feed(html_text or "")
+    for row in parser.rows:
+        for index, cell in enumerate(row):
+            key = normalize_text(cell).replace(" ", "").replace("：", ":")
+            if not any(label in key for label in labels):
+                continue
+            values = []
+            for value in row[index + 1:]:
+                text = normalize_text(value)
+                compact = text.replace(" ", "").replace("：", ":")
+                if not text:
                     continue
-                # MOPS profile tables are rendered as label/value cell pairs.
-                values = []
-                for value in row[index + 1:]:
-                    text = normalize_text(value)
-                    compact = text.replace(" ", "").replace("：", ":")
-                    if not text:
-                        continue
-                    if any(label in compact for label in labels):
-                        break
-                    if compact in ("資料來源", "公司提供", "公司資料"):
-                        continue
-                    values.append(text)
-                business = normalize_text(" ".join(values))
-                if business and business not in ("-", "--", "無"):
-                    return business
+                if any(label in compact for label in labels):
+                    break
+                if compact in ("資料來源", "公司提供", "公司資料"):
+                    continue
+                values.append(text)
+            business = normalize_text(" ".join(values))
+            if business and business not in ("-", "--", "無"):
+                return business
+
+    # Fallback for MOPS versions that render the label/value pair outside a
+    # conventional table row. Strip markup and inspect the text following label.
+    plain = normalize_text(re.sub(r"<[^>]*>", " ", html_text or ""))
+    for label in labels:
+        match = re.search(re.escape(label) + r"\\s*[:：]?\\s*(.{3,500}?)(?=(?:公司地址|公司電話|董事長|總經理|資料來源|公司基本資料)|$)", plain)
+        if match:
+            business = normalize_text(match.group(1))
+            if business and business not in ("-", "--", "無"):
+                return business
     return None
 
 
@@ -248,7 +283,7 @@ def decode_mops_html(response):
     return decoded
 
 
-def fetch_mops_business(session, items, cache, max_requests=160):
+def fetch_mops_business(session, items, cache, max_requests=220):
     """Fetch official MOPS company-profile business text for IPO calendar symbols."""
     processed = cache.setdefault("processed", {})
     profiles = cache.setdefault("profiles", {})
@@ -269,7 +304,7 @@ def fetch_mops_business(session, items, cache, max_requests=160):
         state = processed.get(key) or {}
         if state.get("status") == "ok" and profiles.get(code, {}).get("business"):
             continue
-        if state.get("status") == "empty" and recent_attempt(processed, key, days=45):
+        if state.get("status") == "empty" and recent_attempt(processed, key, days=3):
             continue
         if state.get("status") == "retry" and recent_attempt(processed, key, days=3):
             continue
