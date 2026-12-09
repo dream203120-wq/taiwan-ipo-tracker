@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 04:31:29 UTC+08:00",
+  "updated_at": "2026-12-10 04:39:13 UTC+08:00",
   "profiles": {
     "000104": {
       "name": "臺銀綜合證券股份有限公司",
@@ -86674,943 +86674,943 @@
     "mops_business:7874": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:27:40+08:00",
+      "attempted_at": "2026-12-10T04:34:25+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:7843": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:27:41+08:00",
+      "attempted_at": "2026-12-10T04:34:27+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:4565": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:27:42+08:00",
+      "attempted_at": "2026-12-10T04:34:28+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:7872": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:27:43+08:00",
+      "attempted_at": "2026-12-10T04:34:29+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:7901": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:27:44+08:00",
+      "attempted_at": "2026-12-10T04:34:30+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:7801": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:27:45+08:00",
+      "attempted_at": "2026-12-10T04:34:32+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:7861": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:27:46+08:00",
+      "attempted_at": "2026-12-10T04:34:33+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:8058": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:27:48+08:00",
+      "attempted_at": "2026-12-10T04:34:34+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:2414": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:27:49+08:00",
+      "attempted_at": "2026-12-10T04:34:35+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:1711": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:27:50+08:00",
+      "attempted_at": "2026-12-10T04:34:37+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:7889": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:27:51+08:00",
+      "attempted_at": "2026-12-10T04:34:38+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:7869": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:27:52+08:00",
+      "attempted_at": "2026-12-10T04:34:39+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:3691": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:27:53+08:00",
+      "attempted_at": "2026-12-10T04:34:40+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:6834": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:27:54+08:00",
+      "attempted_at": "2026-12-10T04:34:41+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:2890": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:27:55+08:00",
+      "attempted_at": "2026-12-10T04:34:42+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:8042": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:27:56+08:00",
+      "attempted_at": "2026-12-10T04:34:43+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:7848": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:27:57+08:00",
+      "attempted_at": "2026-12-10T04:34:44+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:2614": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:27:58+08:00",
+      "attempted_at": "2026-12-10T04:34:46+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:6129": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:27:59+08:00",
+      "attempted_at": "2026-12-10T04:34:47+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:8021": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:28:00+08:00",
+      "attempted_at": "2026-12-10T04:34:48+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:6825": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:28:01+08:00",
+      "attempted_at": "2026-12-10T04:34:49+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:7867": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:28:02+08:00",
+      "attempted_at": "2026-12-10T04:34:50+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:6533": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:28:03+08:00",
+      "attempted_at": "2026-12-10T04:34:51+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:7710": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:28:04+08:00",
+      "attempted_at": "2026-12-10T04:34:53+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:6898": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:28:05+08:00",
+      "attempted_at": "2026-12-10T04:34:54+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:6938": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:28:06+08:00",
+      "attempted_at": "2026-12-10T04:34:55+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:2249": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:28:07+08:00",
+      "attempted_at": "2026-12-10T04:34:57+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:9955": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:28:08+08:00",
+      "attempted_at": "2026-12-10T04:34:58+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:6467": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:28:09+08:00",
+      "attempted_at": "2026-12-10T04:34:59+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:3260": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:28:10+08:00",
+      "attempted_at": "2026-12-10T04:35:00+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:7806": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:28:11+08:00",
+      "attempted_at": "2026-12-10T04:35:02+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:6830": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:28:12+08:00",
+      "attempted_at": "2026-12-10T04:35:03+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:3028": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:28:13+08:00",
+      "attempted_at": "2026-12-10T04:35:04+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:6698": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:28:14+08:00",
+      "attempted_at": "2026-12-10T04:35:05+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:4541": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:28:15+08:00",
+      "attempted_at": "2026-12-10T04:35:06+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:6604": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:28:16+08:00",
+      "attempted_at": "2026-12-10T04:35:07+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:2464": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:28:17+08:00",
+      "attempted_at": "2026-12-10T04:35:08+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:4977": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:28:18+08:00",
+      "attempted_at": "2026-12-10T04:35:10+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:3234": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:28:19+08:00",
+      "attempted_at": "2026-12-10T04:35:11+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:7856": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:28:20+08:00",
+      "attempted_at": "2026-12-10T04:35:12+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:6225": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:28:21+08:00",
+      "attempted_at": "2026-12-10T04:35:13+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:8084": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:28:22+08:00",
+      "attempted_at": "2026-12-10T04:35:14+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:3016": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:28:23+08:00",
+      "attempted_at": "2026-12-10T04:35:15+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:5284": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:28:24+08:00",
+      "attempted_at": "2026-12-10T04:35:16+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:6667": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:28:25+08:00",
+      "attempted_at": "2026-12-10T04:35:17+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:6186": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:28:25+08:00",
+      "attempted_at": "2026-12-10T04:35:18+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:7777": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:28:26+08:00",
+      "attempted_at": "2026-12-10T04:35:19+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:2938": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:28:28+08:00",
+      "attempted_at": "2026-12-10T04:35:21+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:4764": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:28:29+08:00",
+      "attempted_at": "2026-12-10T04:35:22+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:1529": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:28:29+08:00",
+      "attempted_at": "2026-12-10T04:35:23+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:6715": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:28:30+08:00",
+      "attempted_at": "2026-12-10T04:35:24+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:9958": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:28:31+08:00",
+      "attempted_at": "2026-12-10T04:35:25+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:5206": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:28:32+08:00",
+      "attempted_at": "2026-12-10T04:35:26+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:7825": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:28:33+08:00",
+      "attempted_at": "2026-12-10T04:35:27+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:6967": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:28:34+08:00",
+      "attempted_at": "2026-12-10T04:35:29+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:8421": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:28:35+08:00",
+      "attempted_at": "2026-12-10T04:35:30+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:6023": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:28:36+08:00",
+      "attempted_at": "2026-12-10T04:35:31+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:8054": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:28:37+08:00",
+      "attempted_at": "2026-12-10T04:35:32+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:5263": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:28:38+08:00",
+      "attempted_at": "2026-12-10T04:35:33+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:6492": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:28:39+08:00",
+      "attempted_at": "2026-12-10T04:35:34+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:1295": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:28:40+08:00",
+      "attempted_at": "2026-12-10T04:35:36+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:6569": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:28:41+08:00",
+      "attempted_at": "2026-12-10T04:35:37+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:7855": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:28:42+08:00",
+      "attempted_at": "2026-12-10T04:35:38+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:2237": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:28:43+08:00",
+      "attempted_at": "2026-12-10T04:35:39+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:3149": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:28:44+08:00",
+      "attempted_at": "2026-12-10T04:35:40+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:4749": {
-      "status": "retry",
+      "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:29:00+08:00",
-      "error": "HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t05st03 (Caused by NewConnectionError(\"HTTPSConnection(host='mopsov.twse.com.tw', port=443): Failed to establish a new connection: [Errn"
+      "attempted_at": "2026-12-10T04:35:41+08:00",
+      "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:3465": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:29:01+08:00",
+      "attempted_at": "2026-12-10T04:35:42+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:8112": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:29:02+08:00",
+      "attempted_at": "2026-12-10T04:35:43+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:4989": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:29:03+08:00",
+      "attempted_at": "2026-12-10T04:35:44+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:7689": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:29:04+08:00",
+      "attempted_at": "2026-12-10T04:35:46+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:2313": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:29:05+08:00",
+      "attempted_at": "2026-12-10T04:35:47+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:6947": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:29:06+08:00",
+      "attempted_at": "2026-12-10T04:35:48+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:1717": {
-      "status": "retry",
+      "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:29:22+08:00",
-      "error": "HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t05st03 (Caused by NewConnectionError(\"HTTPSConnection(host='mopsov.twse.com.tw', port=443): Failed to establish a new connection: [Errn"
+      "attempted_at": "2026-12-10T04:35:49+08:00",
+      "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:3372": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:29:42+08:00",
+      "attempted_at": "2026-12-10T04:35:50+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:6465": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:29:43+08:00",
+      "attempted_at": "2026-12-10T04:35:51+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:5227": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:29:53+08:00",
+      "attempted_at": "2026-12-10T04:35:52+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:3709": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:29:54+08:00",
+      "attempted_at": "2026-12-10T04:35:53+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:1586": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:29:55+08:00",
+      "attempted_at": "2026-12-10T04:35:54+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:7814": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:29:56+08:00",
+      "attempted_at": "2026-12-10T04:35:56+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:5291": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:29:57+08:00",
+      "attempted_at": "2026-12-10T04:35:57+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:6721": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:29:58+08:00",
+      "attempted_at": "2026-12-10T04:35:59+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:4714": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:29:59+08:00",
+      "attempted_at": "2026-12-10T04:36:01+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:3540": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:30:01+08:00",
+      "attempted_at": "2026-12-10T04:36:02+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:1312": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:30:02+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T04:36:18+08:00",
+      "error": "HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t05st03 (Caused by NewConnectionError(\"HTTPSConnection(host='mopsov.twse.com.tw', port=443): Failed to establish a new connection: [Errn"
     },
     "mops_business:6986": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:30:02+08:00",
+      "attempted_at": "2026-12-10T04:36:19+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:8074": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:30:04+08:00",
+      "attempted_at": "2026-12-10T04:36:20+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:1780": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:30:05+08:00",
+      "attempted_at": "2026-12-10T04:36:22+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:3717": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:30:06+08:00",
+      "attempted_at": "2026-12-10T04:36:23+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:7839": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:30:07+08:00",
+      "attempted_at": "2026-12-10T04:36:24+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:8033": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:30:08+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T04:36:40+08:00",
+      "error": "HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t05st03 (Caused by NewConnectionError(\"HTTPSConnection(host='mopsov.twse.com.tw', port=443): Failed to establish a new connection: [Errn"
     },
     "mops_business:6182": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:30:09+08:00",
+      "attempted_at": "2026-12-10T04:36:41+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:6945": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:30:10+08:00",
+      "attempted_at": "2026-12-10T04:36:42+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:3362": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:30:11+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T04:36:58+08:00",
+      "error": "HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t05st03 (Caused by NewConnectionError(\"HTTPSConnection(host='mopsov.twse.com.tw', port=443): Failed to establish a new connection: [Errn"
     },
     "mops_business:7819": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:30:13+08:00",
+      "attempted_at": "2026-12-10T04:37:00+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:6983": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:30:14+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T04:37:16+08:00",
+      "error": "HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t05st03 (Caused by NewConnectionError(\"HTTPSConnection(host='mopsov.twse.com.tw', port=443): Failed to establish a new connection: [Errn"
     },
     "mops_business:8926": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:30:15+08:00",
+      "attempted_at": "2026-12-10T04:37:17+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:3605": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:30:17+08:00",
+      "attempted_at": "2026-12-10T04:37:18+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:7818": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:30:18+08:00",
+      "attempted_at": "2026-12-10T04:37:19+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:4195": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:30:20+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T04:37:36+08:00",
+      "error": "HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t05st03 (Caused by NewConnectionError(\"HTTPSConnection(host='mopsov.twse.com.tw', port=443): Failed to establish a new connection: [Errn"
     },
     "mops_business:7842": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:30:21+08:00",
+      "attempted_at": "2026-12-10T04:37:37+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:7772": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:30:22+08:00",
+      "attempted_at": "2026-12-10T04:37:39+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:7768": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:30:23+08:00",
+      "attempted_at": "2026-12-10T04:37:40+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:3485": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:30:24+08:00",
+      "attempted_at": "2026-12-10T04:37:41+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:4178": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:30:25+08:00",
+      "attempted_at": "2026-12-10T04:37:43+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:7760": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:30:26+08:00",
+      "attempted_at": "2026-12-10T04:37:44+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:7820": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:30:27+08:00",
+      "attempted_at": "2026-12-10T04:37:46+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:7828": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:30:29+08:00",
+      "attempted_at": "2026-12-10T04:37:47+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:7821": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:30:30+08:00",
+      "attempted_at": "2026-12-10T04:37:48+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:7794": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:30:31+08:00",
+      "attempted_at": "2026-12-10T04:37:50+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:6109": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:30:32+08:00",
+      "attempted_at": "2026-12-10T04:37:51+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:3587": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:30:33+08:00",
+      "attempted_at": "2026-12-10T04:37:52+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:4169": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:30:34+08:00",
+      "attempted_at": "2026-12-10T04:37:53+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:3322": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:30:35+08:00",
+      "attempted_at": "2026-12-10T04:37:54+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:6028": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:30:36+08:00",
+      "attempted_at": "2026-12-10T04:37:55+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:7822": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:30:37+08:00",
+      "attempted_at": "2026-12-10T04:37:57+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:4807": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:30:38+08:00",
+      "attempted_at": "2026-12-10T04:37:58+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:2072": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:30:39+08:00",
+      "attempted_at": "2026-12-10T04:38:00+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:6908": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:30:40+08:00",
+      "attempted_at": "2026-12-10T04:38:01+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:7811": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:30:41+08:00",
+      "attempted_at": "2026-12-10T04:38:02+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:5534": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:30:42+08:00",
+      "attempted_at": "2026-12-10T04:38:03+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:6733": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:30:43+08:00",
+      "attempted_at": "2026-12-10T04:38:05+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:2374": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:30:44+08:00",
+      "attempted_at": "2026-12-10T04:38:06+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:2421": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:30:45+08:00",
+      "attempted_at": "2026-12-10T04:38:07+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:3162": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:30:46+08:00",
+      "attempted_at": "2026-12-10T04:38:08+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:2338": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:30:47+08:00",
+      "attempted_at": "2026-12-10T04:38:09+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:3189": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:30:48+08:00",
+      "attempted_at": "2026-12-10T04:38:11+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:6179": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:30:49+08:00",
+      "attempted_at": "2026-12-10T04:38:12+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:2070": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:30:50+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T04:38:28+08:00",
+      "error": "HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t05st03 (Caused by NewConnectionError(\"HTTPSConnection(host='mopsov.twse.com.tw', port=443): Failed to establish a new connection: [Errn"
     },
     "mops_business:5457": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:30:51+08:00",
+      "attempted_at": "2026-12-10T04:38:30+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:6969": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:30:52+08:00",
+      "attempted_at": "2026-12-10T04:38:31+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:8066": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:30:53+08:00",
+      "attempted_at": "2026-12-10T04:38:32+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:3363": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:30:54+08:00",
+      "attempted_at": "2026-12-10T04:38:33+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:6804": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:30:55+08:00",
+      "attempted_at": "2026-12-10T04:38:34+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:4737": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:30:56+08:00",
+      "attempted_at": "2026-12-10T04:38:36+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:4130": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:30:57+08:00",
+      "attempted_at": "2026-12-10T04:38:37+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:5547": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:30:58+08:00",
+      "attempted_at": "2026-12-10T04:38:38+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:3522": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:30:59+08:00",
+      "attempted_at": "2026-12-10T04:38:39+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:6934": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:31:00+08:00",
+      "attempted_at": "2026-12-10T04:38:41+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:4104": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:31:01+08:00",
+      "attempted_at": "2026-12-10T04:38:42+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:6907": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:31:02+08:00",
+      "attempted_at": "2026-12-10T04:38:43+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:2442": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:31:03+08:00",
+      "attempted_at": "2026-12-10T04:38:45+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:7792": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:31:04+08:00",
+      "attempted_at": "2026-12-10T04:38:46+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:5704": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:31:05+08:00",
+      "attempted_at": "2026-12-10T04:38:47+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:6796": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:31:06+08:00",
+      "attempted_at": "2026-12-10T04:38:48+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:6961": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:31:07+08:00",
+      "attempted_at": "2026-12-10T04:38:49+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:6423": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:31:08+08:00",
+      "attempted_at": "2026-12-10T04:38:50+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:1623": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:31:09+08:00",
+      "attempted_at": "2026-12-10T04:38:51+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:4991": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:31:10+08:00",
+      "attempted_at": "2026-12-10T04:38:53+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:4739": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:31:11+08:00",
+      "attempted_at": "2026-12-10T04:38:54+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:3325": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:31:13+08:00",
+      "attempted_at": "2026-12-10T04:38:55+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:6722": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:31:14+08:00",
+      "attempted_at": "2026-12-10T04:38:56+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:7795": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:31:15+08:00",
+      "attempted_at": "2026-12-10T04:38:57+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:3037": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:31:16+08:00",
+      "attempted_at": "2026-12-10T04:38:58+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:3543": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:31:17+08:00",
+      "attempted_at": "2026-12-10T04:38:59+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:6949": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:31:18+08:00",
+      "attempted_at": "2026-12-10T04:39:00+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:7762": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:27:37+08:00",
+      "attempted_at": "2026-12-10T04:34:22+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "mops_business:7881": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:27:39+08:00",
+      "attempted_at": "2026-12-10T04:34:24+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "finmind:dividends_v2:7762": {
@@ -87634,7 +87634,7 @@
     "mops_business:6599": {
       "status": "empty",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:27:38+08:00",
+      "attempted_at": "2026-12-10T04:34:23+08:00",
       "reason": "公司基本資料頁未找到主要經營業務欄位"
     },
     "finmind:dividends_v2:6599": {
