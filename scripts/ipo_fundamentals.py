@@ -12,7 +12,7 @@ CACHE_PATH = os.path.join("data", "ipo_fundamentals_history.json")
 TWSE = "https://openapi.twse.com.tw/v1"
 TPEX = "https://www.tpex.org.tw/openapi/v1"
 MOPS_FIN = "https://mopsov.twse.com.tw/mops/web/ajax_t163sb04"
-MOPS_COMPANY = "https://mopsov.twse.com.tw/mops/web/ajax_t05st03"
+MOPS_COMPANY = "https://mops.twse.com.tw/mops/web/ajax_t05st03"
 MOPS_DIV = "https://mops.twse.com.tw/server-java/t05st09sub"
 USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36"
 
@@ -334,8 +334,8 @@ def fetch_mops_business(session, items, cache, max_requests=220):
                 headers={
                     "User-Agent": USER_AGENT,
                     "Content-Type": "application/x-www-form-urlencoded",
-                    "Referer": "https://mopsov.twse.com.tw/mops/web/t05st03",
-                    "Origin": "https://mopsov.twse.com.tw",
+                    "Referer": "https://mops.twse.com.tw/mops/web/t05st03",
+                    "Origin": "https://mops.twse.com.tw",
                     "Accept": "text/html,*/*"
                 }
             )
