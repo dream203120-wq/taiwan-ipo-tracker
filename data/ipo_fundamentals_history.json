@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 05:06:08 UTC+08:00",
+  "updated_at": "2026-12-10 05:21:16 UTC+08:00",
   "profiles": {
     "000104": {
       "name": "臺銀綜合證券股份有限公司",
@@ -86672,946 +86672,946 @@
       "attempted_at": "2026-12-08T21:14:41+08:00"
     },
     "mops_business:7874": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:59:37+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:18:22+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7843": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:59:38+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:18:23+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:4565": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:59:39+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:18:24+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7872": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:59:40+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:18:25+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7901": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:59:41+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:18:26+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7801": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:59:42+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:18:27+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7861": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:59:43+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:18:28+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:8058": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:59:44+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:18:30+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:2414": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:59:45+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:18:31+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:1711": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:59:46+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:18:32+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7889": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:59:47+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:18:33+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7869": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:59:48+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:18:34+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:3691": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:59:49+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:18:35+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6834": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:59:50+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:18:36+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:2890": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:59:51+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:18:37+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:8042": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:59:52+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:18:38+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7848": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:59:53+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:18:39+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:2614": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:59:55+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:18:40+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6129": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:59:56+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:18:41+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:8021": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:59:57+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:18:42+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6825": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:59:58+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:18:43+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7867": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:59:59+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:18:45+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6533": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:00:00+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:18:46+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7710": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:00:01+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:18:46+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6898": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:00:02+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:18:47+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6938": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:00:03+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:18:48+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:2249": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:00:04+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:18:50+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:9955": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:00:05+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:18:51+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6467": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:00:06+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:18:52+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:3260": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:00:07+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:18:53+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7806": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:00:08+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:18:54+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6830": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:00:09+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:18:55+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:3028": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:00:10+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:18:56+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6698": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:00:11+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:18:57+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:4541": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:00:13+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:18:58+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6604": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:00:14+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:18:59+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:2464": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:00:15+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:19:00+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:4977": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:00:16+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:19:01+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:3234": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:00:17+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:19:02+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7856": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:00:18+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:19:03+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6225": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:00:18+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:19:04+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:8084": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:00:19+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:19:05+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:3016": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:00:20+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:19:06+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:5284": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:00:21+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:19:07+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6667": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:00:22+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:19:08+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6186": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:00:23+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:19:09+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7777": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:00:24+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:19:10+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:2938": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:00:25+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:19:11+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:4764": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:00:26+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:19:12+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:1529": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:00:27+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:19:13+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6715": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:00:28+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:19:14+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:9958": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:00:29+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:19:15+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:5206": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:00:30+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:19:16+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7825": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:00:31+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:19:17+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6967": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:00:32+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:19:18+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:8421": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:00:33+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:19:19+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6023": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:00:34+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:19:20+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:8054": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:00:37+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:19:21+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:5263": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:00:38+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:19:22+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6492": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:00:39+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:19:23+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:1295": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:00:55+08:00",
-      "error": "HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t05st03 (Caused by NewConnectionError(\"HTTPSConnection(host='mopsov.twse.com.tw', port=443): Failed to establish a new connection: [Errn"
+      "attempted_at": "2026-12-10T05:19:24+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6569": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:00:57+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:19:25+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7855": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:00:58+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:19:26+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:2237": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:00:59+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:19:27+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:3149": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:01:00+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:19:28+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:4749": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:01:25+08:00",
-      "error": "HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t05st03 (Caused by NewConnectionError(\"HTTPSConnection(host='mopsov.twse.com.tw', port=443): Failed to establish a new connection: [Errn"
+      "attempted_at": "2026-12-10T05:19:29+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:3465": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:01:26+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:19:30+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:8112": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:01:57+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:19:31+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:4989": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:01:58+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:19:32+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7689": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:02:00+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:19:33+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:2313": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:02:01+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:19:34+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6947": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:02:02+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:19:35+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:1717": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:02:03+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:19:36+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:3372": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:02:04+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:19:37+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6465": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:02:05+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:19:38+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:5227": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:02:06+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:19:39+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:3709": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:02:07+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:19:40+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:1586": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:02:08+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:19:41+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7814": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:02:09+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:19:42+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:5291": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:02:10+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:19:43+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6721": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:02:12+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:19:44+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:4714": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:02:13+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:19:45+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:3540": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:02:14+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:19:46+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:1312": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:02:15+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:19:47+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6986": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:02:16+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:19:48+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:8074": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:02:17+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:19:49+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:1780": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:02:18+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:19:50+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:3717": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:02:19+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:19:51+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7839": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:02:20+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:19:52+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:8033": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:02:20+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:19:53+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6182": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:02:21+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:19:54+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6945": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:02:22+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:19:55+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:3362": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:02:23+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:19:56+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7819": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:02:24+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:19:57+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6983": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:02:25+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:19:58+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:8926": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:02:26+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:19:59+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:3605": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:02:27+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:20:00+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7818": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:02:29+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:20:01+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:4195": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:02:30+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:20:02+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7842": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:02:31+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:20:03+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7772": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:02:32+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:20:04+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7768": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:02:32+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:20:05+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:3485": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:02:34+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:20:06+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:4178": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:02:37+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:20:07+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7760": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:02:38+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:20:09+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7820": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:02:39+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:20:10+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7828": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:02:40+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:20:11+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7821": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:02:41+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:20:12+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7794": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:02:42+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:20:13+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6109": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:02:42+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:20:14+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:3587": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:02:43+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:20:15+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:4169": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:02:44+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:20:16+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:3322": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:02:45+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:20:17+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6028": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:02:46+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:20:18+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7822": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:02:47+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:20:19+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:4807": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:02:48+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:20:21+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:2072": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:02:49+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:20:22+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6908": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:02:50+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:20:23+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7811": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:02:51+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:20:24+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:5534": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:02:52+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:20:25+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6733": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:02:53+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:20:26+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:2374": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:02:54+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:20:27+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:2421": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:02:55+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:20:29+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:3162": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:02:56+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:20:29+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:2338": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:02:57+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:20:31+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:3189": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:02:57+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:20:32+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6179": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:02:58+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:20:33+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:2070": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:03:00+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:20:34+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:5457": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:03:01+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:20:35+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6969": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:03:02+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:20:36+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:8066": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:03:02+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:20:38+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:3363": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:03:03+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:20:39+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6804": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:03:04+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:20:40+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:4737": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:03:05+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:20:41+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:4130": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:03:06+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:20:42+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:5547": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:03:07+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:20:43+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:3522": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:03:08+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:20:44+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6934": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:03:09+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:20:45+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:4104": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:03:10+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:20:46+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6907": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:03:11+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:20:47+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:2442": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:03:12+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:20:48+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7792": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:03:13+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:20:49+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:5704": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:03:14+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:20:50+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6796": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:03:15+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:20:51+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6961": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:03:16+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:20:52+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6423": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:03:16+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:20:53+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:1623": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:03:17+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:20:54+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:4991": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:03:19+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:20:55+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:4739": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:03:19+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:20:56+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:3325": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:03:20+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:20:57+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6722": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:03:21+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:20:58+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7795": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:03:22+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:20:59+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:3037": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:03:23+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:21:00+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:3543": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:03:24+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:21:01+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6949": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T05:03:25+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:21:02+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7762": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:59:34+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:18:19+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7881": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:59:36+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:18:21+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "finmind:dividends_v2:7762": {
       "status": "ok",
@@ -87632,10 +87632,10 @@
       "attempted_at": "2026-12-09T13:56:07+08:00"
     },
     "mops_business:6599": {
-      "status": "empty",
+      "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T04:59:35+08:00",
-      "reason": "公司基本資料頁未找到主要經營業務欄位"
+      "attempted_at": "2026-12-10T05:18:20+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "finmind:dividends_v2:6599": {
       "status": "ok",
