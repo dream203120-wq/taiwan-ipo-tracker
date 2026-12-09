@@ -261,7 +261,7 @@ def parse_mops_business(html_text):
     # conventional table row. Strip markup and inspect the text following label.
     plain = normalize_text(re.sub(r"<[^>]*>", " ", html_text or ""))
     for label in labels:
-        match = re.search(re.escape(label) + r"\\s*[:：]?\\s*(.{3,500}?)(?=(?:公司地址|公司電話|董事長|總經理|資料來源|公司基本資料)|$)", plain)
+        match = re.search(re.escape(label) + r"\s*[:：]?\s*(.{3,500}?)(?=(?:公司地址|公司電話|董事長|總經理|資料來源|公司基本資料)|$)", plain)
         if match:
             business = normalize_text(match.group(1))
             if business and business not in ("-", "--", "無"):
