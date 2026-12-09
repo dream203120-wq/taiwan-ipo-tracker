@@ -304,9 +304,8 @@ def fetch_mops_business(session, items, cache, max_requests=220):
         state = processed.get(key) or {}
         if state.get("status") == "ok" and profiles.get(code, {}).get("business"):
             continue
-        if state.get("status") == "empty" and recent_attempt(processed, key, days=3):
-            continue
-        if state.get("status") == "retry" and recent_attempt(processed, key, days=3):
+        # Recheck legacy empty results once after the MOPS parser/source update.
+        if state.get("parser_version") == 2 and state.get("status") in ("empty", "retry") and recent_attempt(processed, key, days=3):
             continue
         if requests_used >= max_requests:
             cache_write(cache)
@@ -349,6 +348,7 @@ def fetch_mops_business(session, items, cache, max_requests=220):
                 profile["business_retrieved_at"] = now
                 processed[key] = {
                     "status": "ok",
+                    "parser_version": 2,
                     "attempted_at": now,
                     "chars": len(business)
                 }
@@ -356,6 +356,7 @@ def fetch_mops_business(session, items, cache, max_requests=220):
             else:
                 processed[key] = {
                     "status": "empty",
+                    "parser_version": 2,
                     "attempted_at": now,
                     "reason": "公司基本資料頁未找到主要經營業務欄位"
                 }
@@ -364,6 +365,7 @@ def fetch_mops_business(session, items, cache, max_requests=220):
             errors += 1
             processed[key] = {
                 "status": "retry",
+                "parser_version": 2,
                 "attempted_at": datetime.now(TZ).isoformat(timespec="seconds"),
                 "error": str(exc)[:240]
             }
