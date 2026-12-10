@@ -1199,14 +1199,13 @@ def enrich_items(items):
     # Retrieve each IPO candidate's self-reported primary business from official MOPS company basic data.
     fetch_mops_business(session, items, cache, max_requests=160)
 
-    # Supplement MOPS with manually verified TWSE prospectus summaries.
-    # Existing MOPS business text remains preferred when it is already available.
-    twse_overrides = load_company_business_overrides()
-    for code, record in twse_overrides.items():
+    # Prefer manually verified official exchange / issuer documents over stale cached business text.
+    # MOPS remains the fallback for symbols without a curated official override.
+    business_overrides = load_company_business_overrides()
+    for code, record in business_overrides.items():
         profile = profile_cache.setdefault(code, {})
-        if not profile.get("business"):
-            profile.update(record)
-    print(f"[fundamentals] verified TWSE business overrides loaded: {len(twse_overrides)}")
+        profile.update(record)
+    print(f"[fundamentals] verified official business overrides loaded: {len(business_overrides)}")
 
     # One official MOPS Q4 summary request per market/year supplies annual EPS for all companies.
     fetch_annual_eps(session, cache)
