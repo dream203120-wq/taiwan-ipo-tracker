@@ -267,6 +267,15 @@
     "document_date": "2023-03-31",
     "verified_at": "2026-12-11"
   },
+  "4989": {
+    "code": "4989",
+    "business": "電解銅箔之設計、製造及銷售，產品涵蓋標準銅箔及高頻高速應用銅箔",
+    "source_name": "李長榮科技官方網站－公司簡介及產品資訊",
+    "source_type": "issuer_official_website",
+    "source_url": "https://lcyt.lcycic.com/zh/uploads/20250930_4989_CN_12cbc1ffec.pdf",
+    "document_date": "2025-09-30",
+    "verified_at": "2026-12-11"
+  },
   "5206": {
     "code": "5206",
     "business": "房地產開發及維護服務，涵蓋住宅與大樓開發、興建及相關不動產服務",
@@ -283,6 +292,15 @@
     "source_name": "立凱電能官方網站－公司基本資料",
     "source_type": "issuer_official_website",
     "source_url": "https://www.aleees.com/zh/investor-relation/company-profile/",
+    "document_date": "",
+    "verified_at": "2026-12-11"
+  },
+  "5263": {
+    "code": "5263",
+    "business": "體感模擬遊樂設備及其關鍵組件之研發、設計、生產與銷售，並提供軟硬體系統整合、體感劇院設計建置及數位內容製作",
+    "source_name": "智崴資訊官方網站－公司概況及公司介紹",
+    "source_type": "issuer_official_website",
+    "source_url": "https://www.brogent.com/zh-tw/overview.html",
     "document_date": "",
     "verified_at": "2026-12-11"
   },
@@ -320,6 +338,15 @@
     "source_type": "issuer_official_website",
     "source_url": "https://www.aiptek.com.tw/home.jsp?lang=tw",
     "supporting_source_url": "https://www.i-comtec.com/about/",
+    "document_date": "",
+    "verified_at": "2026-12-11"
+  },
+  "6465": {
+    "code": "6465",
+    "business": "衛星定位監控器之研發、製造及銷售，提供車載資通訊與車隊、資產管理相關產品及服務",
+    "source_name": "威潤科技官方網站－投資人專區公司基本資料",
+    "source_type": "issuer_official_website",
+    "source_url": "https://www.atrack.com.tw/tw/investor/41",
     "document_date": "",
     "verified_at": "2026-12-11"
   },
@@ -446,12 +473,30 @@
     "document_date": "2024-01",
     "verified_at": "2026-12-11"
   },
+  "6947": {
+    "code": "6947",
+    "business": "事業廢棄物焚化處理、廢熱回收及蒸餾回收，提供廢棄物處理與資源循環相關服務",
+    "source_name": "台鎔科技材料官方網站－企業概要",
+    "source_type": "issuer_official_website",
+    "source_url": "https://www.tech-zone.com.tw/big5/about_01",
+    "document_date": "",
+    "verified_at": "2026-12-11"
+  },
   "6967": {
     "code": "6967",
     "business": "電子功能性材料之設計、製造與供應，產品涵蓋導電、散熱、電磁屏蔽、絕緣、網紗、透氣膜、連接、緩衝及保護膜等材料，並提供客製化材料整合方案",
     "source_name": "汎瑋材料官方網站－公司簡介",
     "source_type": "issuer_official_website",
     "source_url": "https://www.trans-sun.com.tw/page/about/index.aspx?kind=3&lang=TW",
+    "document_date": "",
+    "verified_at": "2026-12-11"
+  },
+  "7689": {
+    "code": "7689",
+    "business": "無線通訊安防警報系統及長照警報系統之研發、製造與銷售，並整合雲端平台提供智慧安防及照護解決方案",
+    "source_name": "大鵬科技官方網站－公司簡介及營業概況",
+    "source_type": "issuer_official_website",
+    "source_url": "https://www.climax.com.tw/tw/business_overview.php",
     "document_date": "",
     "verified_at": "2026-12-11"
   },
@@ -496,6 +541,15 @@
     "source_name": "精華生醫官方網站－公司基本資料",
     "source_type": "issuer_official_website",
     "source_url": "https://www.gin-hwa.com/basic-info",
+    "document_date": "",
+    "verified_at": "2026-12-11"
+  },
+  "7814": {
+    "code": "7814",
+    "business": "膠原蛋白醫療器材之研發與製造，產品包括外科及牙科用膠原蛋白基質、人工骨替代物、牙科基質、再生薄膜及骨填料",
+    "source_name": "海昌生技官方網站－公司簡介及產品介紹",
+    "source_type": "issuer_official_website",
+    "source_url": "https://www.biohorien.com/list/cate-125777.htm",
     "document_date": "",
     "verified_at": "2026-12-11"
   },
