@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 03:50:31 UTC+08:00",
+  "updated_at": "2026-12-11 03:51:40 UTC+08:00",
   "source": "公開申購承銷價：TWSE；上市收盤行情：TWSE OpenAPI；上櫃及興櫃行情：TPEx OpenAPI；主要經營業務及基本面：公開資訊觀測站／TWSE／TPEx",
   "items": [
     {
@@ -10047,7 +10047,7 @@
       "quote_status": "收盤價",
       "spread": -3.95,
       "premium": -9.4,
-      "business": null,
+      "business": "汽車長期與短期租賃、企業車隊及用車管理、共享移動服務，並經營中古車流通、汽車保修與相關後市場服務",
       "industry": "其他",
       "capital": 2773049280.0,
       "auditor": "資誠聯合會計師事務所",
@@ -10083,6 +10083,11 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "和運租車官方網站－公司簡介及服務項目",
+      "business_source_url": "https://www.hotaileasing.com.tw/company.htm",
+      "business_source_type": "issuer_official_website",
+      "business_retrieved_at": "2026-12-11",
+      "business_document_date": "2026-08-11",
       "website": "https://www.hotaileasing.com.tw",
       "profile_date": "1151209",
       "industry_code": "20"
@@ -10108,7 +10113,7 @@
       "quote_status": "收盤價",
       "spread": -7.76,
       "premium": -29.11,
-      "business": null,
+      "business": "電動商用車之研發、整車整合設計與製造，產品以電動巴士及相關車輛為主，並提供動力管理、充電與維修服務",
       "industry": "汽車工業",
       "capital": 1288839010.0,
       "auditor": "資誠聯合會計師事務所",
@@ -10195,6 +10200,10 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "華德動能官方網站－公司簡介",
+      "business_source_url": "https://www.racev.com/zh-TW/about/info",
+      "business_source_type": "issuer_official_website",
+      "business_retrieved_at": "2026-12-11",
       "website": "www.racev.com",
       "profile_date": "1151209",
       "industry_code": "12"
@@ -10220,7 +10229,7 @@
       "quote_status": "收盤價",
       "spread": -3.5,
       "premium": -5.74,
-      "business": null,
+      "business": "光電玻璃及高科技玻璃之精密加工，製程涵蓋切割、拋光、薄化、強化、精密鍍膜與3D成型，應用於消費電子、車用及建築領域",
       "industry": "光電業",
       "capital": 2862336040.0,
       "auditor": "安侯建業聯合會計師事務所",
@@ -10335,6 +10344,10 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "正達國際光電官方網站－公司簡介及主要產品",
+      "business_source_url": "https://www.gtoc.com.tw/webc/html/about/index.aspx?nav=1",
+      "business_source_type": "issuer_official_website",
+      "business_retrieved_at": "2026-12-11",
       "website": "www.gtoc.com.tw",
       "profile_date": "1151209",
       "industry_code": "26"
@@ -10360,7 +10373,7 @@
       "quote_status": "收盤價",
       "spread": -115.0,
       "premium": -15.44,
-      "business": null,
+      "business": "半導體及顯示器製程用特用化學材料之研發、合成、純化、配方設計與製造，涵蓋先進製程、先進封裝及光學材料",
       "industry": "半導體業",
       "capital": 947328650.0,
       "auditor": "勤業眾信聯合會計師事務所",
@@ -10471,6 +10484,10 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "新應材官方網站－公司簡介及產品應用",
+      "business_source_url": "https://www.aemc.com.tw/about/14/",
+      "business_source_type": "issuer_official_website",
+      "business_retrieved_at": "2026-12-11",
       "website": "http://www.aemc.com.tw",
       "profile_date": "1151210",
       "industry_code": "24"
@@ -10661,7 +10678,7 @@
       "quote_status": "收盤價",
       "spread": 10.3,
       "premium": 15.61,
-      "business": null,
+      "business": "電子零組件及半導體相關產品之代理經銷與供應鏈服務",
       "industry": "電子通路業",
       "capital": 5958829850.0,
       "auditor": "安侯建業聯合會計師事務所",
@@ -10896,6 +10913,11 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "臺灣證券交易所個股資訊－至上電子公司基本資料",
+      "business_source_url": "https://www.twse.com.tw/pdf/ch/8112_ch.pdf",
+      "business_source_type": "TWSE_company_profile",
+      "business_retrieved_at": "2026-12-11",
+      "business_document_date": "2026-11-02",
       "website": "https://www.supreme.com.tw/",
       "profile_date": "1151209",
       "industry_code": "29"
@@ -12182,7 +12204,7 @@
       "quote_status": "收盤價",
       "spread": -21.3,
       "premium": -30.0,
-      "business": null,
+      "business": "多元化投資控股及企業併購整合，透過子公司經營電子通路與相關產業，並尋求跨產業投資及企業轉型機會",
       "industry": "電腦及週邊設備",
       "capital": 1455694500.0,
       "auditor": "資誠聯合會計師事務所",
@@ -12318,6 +12340,10 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "鑫聯大投資控股官方網站－公司介紹",
+      "business_source_url": "https://www.trigoldholdings.com/infoProfile",
+      "business_source_type": "issuer_official_website",
+      "business_retrieved_at": "2026-12-11",
       "website": "www.TrigoldHoldings.com",
       "profile_date": "1151210",
       "industry_code": "25"
@@ -12343,7 +12369,7 @@
       "quote_status": "收盤價",
       "spread": -0.4,
       "premium": -2.33,
-      "business": null,
+      "business": "精密沖壓及精沖金屬零件之研發、製造與銷售，產品應用於電腦硬碟、汽車、手機電池殼及自行車等產業，並提供模具加工服務",
       "industry": "電機機械",
       "capital": 1295004670.0,
       "auditor": "安侯建業聯合會計師事務所",
@@ -12538,6 +12564,10 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "和勤精機官方網站－公司簡介及產品應用",
+      "business_source_url": "https://www.cftc-hc.com.tw/",
+      "business_source_type": "issuer_official_website",
+      "business_retrieved_at": "2026-12-11",
       "website": "http://www.cftc.tw",
       "profile_date": "1151210",
       "industry_code": "05"
