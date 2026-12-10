@@ -43,6 +43,15 @@
     "document_date": "2025-11",
     "verified_at": "2026-12-11"
   },
+  "7867": {
+    "code": "7867",
+    "business": "居家裝修及修繕相關商品與服務之銷售，涵蓋建材、五金、燈具、衛浴、廚具、家具及生活用品，並提供裝修設計、估價、安裝與施工服務",
+    "source_name": "證券櫃檯買賣中心興櫃公司概況資料（特力屋）",
+    "source_type": "TPEx_emerging_company_profile",
+    "source_url": "https://www.tpex.org.tw/storage/emerging_register/2025/10/1759482699_5264_CH_7867.pdf",
+    "document_date": "2025-10",
+    "verified_at": "2026-12-11"
+  },
   "7869": {
     "code": "7869",
     "business": "配電盤設備研發、製造及銷售，並提供智能配電系統整合、電力監測與設計安裝服務",
@@ -94,6 +103,15 @@
     "source_type": "TPEx_emerging_company_profile",
     "source_url": "https://www.tpex.org.tw/storage/emerging_register/2026/01/1768184572_CH_7901.pdf",
     "document_date": "2025-12",
+    "verified_at": "2026-12-11"
+  },
+  "8058": {
+    "code": "8058",
+    "business": "高階工程塑膠材料及複合材料之研發、製造及銷售，應用於半導體晶圓載具、汽機車零件、電子電機、連接器、機械設備、醫療器材及新能源儲能等領域",
+    "source_name": "證券櫃檯買賣中心興櫃公司概況資料（耐特科技材料）",
+    "source_type": "TPEx_emerging_company_profile",
+    "source_url": "https://www.tpex.org.tw/storage/emerging_register/2025/07/1751416489_13764_CH_8058.pdf",
+    "document_date": "2025-07",
     "verified_at": "2026-12-11"
   }
 }
