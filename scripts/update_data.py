@@ -78,7 +78,7 @@ def roc_date(value):
     value = clean(value)
     if not value:
         return None
-    digits = re.sub(r"\\D", "", value)
+    digits = re.sub(r"\D", "", value)
     if len(digits) == 7 and digits[:3].isdigit():
         return f"{int(digits[:3]) + 1911:04d}-{digits[3:5]}-{digits[5:7]}"
     if len(digits) == 8 and digits[:4].isdigit():
