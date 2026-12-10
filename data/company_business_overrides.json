@@ -8,6 +8,15 @@
     "document_date": "",
     "verified_at": "2026-12-11"
   },
+  "1312": {
+    "code": "1312",
+    "business": "苯乙烯及其下游石化塑膠產品之製造與銷售，主要產品包括苯乙烯、ABS、PS、SAN及尼龍等",
+    "source_name": "國喬石油化學官方網站－公司簡介及產品介紹",
+    "source_type": "issuer_official_website",
+    "source_url": "https://www.gppc.com.tw/gppc/product.asp",
+    "document_date": "",
+    "verified_at": "2026-12-11"
+  },
   "1529": {
     "code": "1529",
     "business": "高低壓配電盤、自動控制盤、馬達起動盤及試驗儀器之設計、製造、安裝與買賣，並從事電力、太陽能及水管系統工程之設計與承包",
@@ -186,6 +195,15 @@
     "document_date": "",
     "verified_at": "2026-12-11"
   },
+  "3540": {
+    "code": "3540",
+    "business": "電腦機殼、散熱器、電源供應器、記憶體及電競週邊產品之設計、品牌經營與銷售，並經營模擬賽車設備及單車相關產品與服務",
+    "source_name": "曜越科技官方年報（114年度）－研究發展成果及產銷策略",
+    "source_type": "issuer_official_annual_report",
+    "source_url": "https://file.thermaltake.com/pub/media/annual_report/annual_report_114.pdf",
+    "document_date": "2026-05-15",
+    "verified_at": "2026-12-11"
+  },
   "3691": {
     "code": "3691",
     "business": "太陽能電池導電漿料及鋰電池材料之研發、製造與銷售",
@@ -239,6 +257,15 @@
     "document_date": "2016 (約)",
     "verified_at": "2026-12-11",
     "source_note": "此為公司歷史簡介型錄，業務現況仍應以最新公司年報或公開說明書為準。"
+  },
+  "4714": {
+    "code": "4714",
+    "business": "PU合成樹脂、PU接著劑、表面處理劑、溶劑、尼龍樹脂、聚酯多元醇、複合材料、水性樹脂及熱塑性聚氨酯彈性體等產品之研發與製造，並涉及住宅及大樓開發租賃",
+    "source_name": "永捷創新科技官方網站－公司簡介及主要產品服務",
+    "source_type": "issuer_official_website",
+    "source_url": "https://u-best-inno.com/index/items",
+    "document_date": "",
+    "verified_at": "2026-12-11"
   },
   "4749": {
     "code": "4749",
@@ -311,6 +338,15 @@
     "source_type": "TWSE_official_publication",
     "source_url": "https://www.twse.com.tw/rwd/staticFiles/product/publication/0001069519.pdf",
     "document_date": "2023-03-31",
+    "verified_at": "2026-12-11"
+  },
+  "5291": {
+    "code": "5291",
+    "business": "印刷電路板（PCB）之研發與製造，產品包括雙層、多層、高階HDI、厚銅板及特殊材料板，另經營LED移動照明與電動輔助自行車相關產品",
+    "source_name": "邑昇實業官方網站－公司簡介及2024年永續報告書",
+    "source_type": "issuer_official_website",
+    "source_url": "https://eiso.com.tw/%E5%85%AC%E5%8F%B8%E7%B0%A1%E4%BB%8B/",
+    "document_date": "2025-08",
     "verified_at": "2026-12-11"
   },
   "6129": {
