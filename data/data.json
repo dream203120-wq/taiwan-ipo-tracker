@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 03:05:49 UTC+08:00",
+  "updated_at": "2026-12-11 03:08:33 UTC+08:00",
   "source": "TWSE/TPEx 公開申購與行情資料；主要經營業務：MOPS 公司基本資料；年度 EPS：MOPS 年度財報；歷年股利：TWSE/TPEx OpenAPI 與 FinMind",
   "items": [
     {
@@ -346,7 +346,7 @@
       "quote_time": null,
       "spread": null,
       "premium": null,
-      "business": null,
+      "business": "工業級資料儲存產品與技術開發，包括工業級SD／MicroSD記憶卡、SATA及PCIe／NVMe SSD等",
       "industry": "半導體業",
       "capital": 334400000.0,
       "auditor": "安永聯合會計師事務所",
@@ -381,6 +381,11 @@
         "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "櫃買中心興櫃公司概況資料",
+      "business_source_url": "https://www.tpex.org.tw/storage/emerging_register/2025/07/1751937478_14068_CH_7843.pdf",
+      "business_source_type": "TPEx_emerging_company_profile",
+      "business_retrieved_at": "2026-12-11",
+      "business_document_date": "2024-07",
       "website": "http://www.embestor.com",
       "profile_date": "1151210",
       "industry_code": "24"
@@ -571,7 +576,7 @@
       "quote_time": null,
       "spread": null,
       "premium": null,
-      "business": null,
+      "business": "電源管理IC之設計、研發及銷售，產品包括線性穩壓器、PWM控制器、電池保護及驅動器IC等",
       "industry": "半導體業",
       "capital": 300000000.0,
       "auditor": "資誠聯合會計師事務所",
@@ -612,6 +617,11 @@
         "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "櫃買中心興櫃公司概況資料",
+      "business_source_url": "https://www.tpex.org.tw/storage/emerging_register/2025/12/1765413976_CH_7872.pdf",
+      "business_source_type": "TPEx_emerging_company_profile",
+      "business_retrieved_at": "2026-12-11",
+      "business_document_date": "2025-12",
       "website": "http://www.gstekic.com",
       "profile_date": "1151210",
       "industry_code": "24"
@@ -631,7 +641,7 @@
       "quote_time": null,
       "spread": null,
       "premium": null,
-      "business": null,
+      "business": "固定寬頻上網服務，以光纖到府（FTTH）為主，並提供家庭及企業寬頻相關加值服務",
       "industry": "通信網路業",
       "capital": 600000000.0,
       "auditor": "資誠聯合會計師事務所",
@@ -666,6 +676,11 @@
         "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "櫃買中心興櫃公司概況資料",
+      "business_source_url": "https://www.tpex.org.tw/storage/emerging_register/2026/01/1768184572_CH_7901.pdf",
+      "business_source_type": "TPEx_emerging_company_profile",
+      "business_retrieved_at": "2026-12-11",
+      "business_document_date": "2025-12",
       "website": "https://www.dadabroadband.com/",
       "profile_date": "1151210",
       "industry_code": "27"
@@ -752,7 +767,7 @@
       "quote_time": null,
       "spread": null,
       "premium": null,
-      "business": null,
+      "business": "電腦、電子及通訊產品銷售，包括電子連接器、線束及其他相關產品",
       "industry": "電子零組件業",
       "capital": 646000000.0,
       "auditor": "安侯建業聯合會計師事務所",
@@ -787,6 +802,11 @@
         "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "臺灣證券交易所公開說明書摘要",
+      "business_source_url": "https://wwwc.twse.com.tw/staticFiles/news/news/tsecnews/8a8216d69e5dd6ae019e63103b7e0032.pdf",
+      "business_source_type": "TWSE_prospectus_summary",
+      "business_retrieved_at": "2026-12-11",
+      "business_document_date": "2026-05-25",
       "website": "www.bellwether-corp.com",
       "profile_date": "1151210",
       "industry_code": "28"
@@ -1366,7 +1386,7 @@
       "quote_time": "13:30:00",
       "spread": -0.49,
       "premium": -1.04,
-      "business": null,
+      "business": "保健食品研發、銷售及品牌經營，並經營寵物食品、用品等相關產品",
       "industry": "食品工業",
       "capital": 227312710.0,
       "auditor": "資誠聯合會計師事務所",
@@ -1401,6 +1421,11 @@
         "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "櫃買中心興櫃公司概況資料",
+      "business_source_url": "https://www.tpex.org.tw/storage/emerging_register/2025/12/1767058088_CH_7889.pdf",
+      "business_source_type": "TPEx_emerging_company_profile",
+      "business_retrieved_at": "2026-12-11",
+      "business_document_date": "2025-12",
       "website": "https://tsagroup.com.tw/",
       "profile_date": "1151210",
       "industry_code": "02"
@@ -1420,7 +1445,7 @@
       "quote_time": "13:30:00",
       "spread": -41.11,
       "premium": -20.44,
-      "business": null,
+      "business": "配電盤設備研發、製造及銷售，並提供智能配電系統整合、電力監測與設計安裝服務",
       "industry": "電機機械",
       "capital": 299520000.0,
       "auditor": "勤業眾信聯合會計師事務所",
@@ -1455,6 +1480,11 @@
         "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "櫃買中心興櫃公司概況資料",
+      "business_source_url": "https://www.tpex.org.tw/storage/emerging_register/2025/12/1765338199_CH_7869.pdf",
+      "business_source_type": "TPEx_emerging_company_profile",
+      "business_retrieved_at": "2026-12-11",
+      "business_document_date": "2025-12",
       "website": "https://www.horngyu.com",
       "profile_date": "1151210",
       "industry_code": "05"
