@@ -26,6 +26,15 @@
     "document_date": "",
     "verified_at": "2026-12-11"
   },
+  "6129": {
+    "code": "6129",
+    "business": "專業 IC 設計，產品涵蓋顯示器驅動 IC、LED 照明驅動 IC、馬達驅動 IC、多媒體語音 IC、射頻 IC、客製化 IC 及微控制器等",
+    "source_name": "普誠科技官方網站－簡介與經營策略",
+    "source_type": "issuer_official_website",
+    "source_url": "https://www.princeton.com.tw/%E9%97%9C%E6%96%BC%E6%99%AE%E8%AA%A0/%E7%B0%A1%E4%BB%8B%E8%88%87%E7%B6%93%E7%87%9F%E7%AD%96%E7%95%A5",
+    "document_date": "",
+    "verified_at": "2026-12-11"
+  },
   "6467": {
     "code": "6467",
     "business": "新劑型藥物開發，運用透皮及透黏膜藥物傳輸平台技術，開發貼片、口溶膜與口頰溶膜等創新藥品",
@@ -42,6 +51,16 @@
     "source_type": "issuer_official_website",
     "source_url": "https://www.poindus.com/zh/about/%E6%99%AE%E9%81%94%E7%B3%BB%E7%B5%B1/",
     "document_date": "",
+    "verified_at": "2026-12-11"
+  },
+  "6667": {
+    "code": "6667",
+    "business": "高科技及半導體廠務系統整合，提供廠務主系統、製程支援系統、特氣與特化、純水及排水系統之設計、設備製造、工程規劃施工、安裝測試與維運服務",
+    "source_name": "信紘科技官方網站－公司簡介",
+    "source_type": "issuer_official_website",
+    "source_url": "https://www.trusval.com.tw/big5/about",
+    "supporting_source_url": "https://esg.trusval.com.tw/wp-content/uploads/2025/08/%E4%BF%A1%E7%B4%98%E7%A7%91%E6%8A%80%E4%B8%AD%E6%96%87%E5%A0%B1%E5%91%8A%E6%9B%B8-%E9%9B%BB%E5%AD%90%E6%9B%B8-16MB%E4%BB%A5%E4%B8%8B0811.pdf",
+    "document_date": "2025-08",
     "verified_at": "2026-12-11"
   },
   "6834": {
@@ -186,6 +205,15 @@
     "document_date": "2025-12",
     "verified_at": "2026-12-11"
   },
+  "8021": {
+    "code": "8021",
+    "business": "印刷電路板（PCB）精密微型鑽針及銑刀之研發、製造與銷售，並提供 PCB 機械鑽孔及雷射鑽孔加工服務",
+    "source_name": "尖點科技官方網站－公司簡介及產品服務",
+    "source_type": "issuer_official_website",
+    "source_url": "https://www.topoint.tw/tw/company",
+    "document_date": "",
+    "verified_at": "2026-12-11"
+  },
   "8058": {
     "code": "8058",
     "business": "高階工程塑膠材料及複合材料之研發、製造及銷售，應用於半導體晶圓載具、汽機車零件、電子電機、連接器、機械設備、醫療器材及新能源儲能等領域",
@@ -193,6 +221,16 @@
     "source_type": "TPEx_emerging_company_profile",
     "source_url": "https://www.tpex.org.tw/storage/emerging_register/2025/07/1751416489_13764_CH_8058.pdf",
     "document_date": "2025-07",
+    "verified_at": "2026-12-11"
+  },
+  "9955": {
+    "code": "9955",
+    "business": "電子及半導體產業廢料回收處理與資源再生，並提供半導體零件清洗、廢資訊品處理、貴金屬回收精鍊、半導體應用材料及廢液處理等服務",
+    "source_name": "佳龍科技官方網站及法人說明會資料",
+    "source_type": "issuer_official_website",
+    "source_url": "https://www.sdti.com.tw/about_introduction.html",
+    "supporting_source_url": "https://www.sdti.com.tw/995520251124M001.pdf",
+    "document_date": "2025-11-21",
     "verified_at": "2026-12-11"
   }
 }
