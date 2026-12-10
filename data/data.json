@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 03:34:59 UTC+08:00",
+  "updated_at": "2026-12-11 03:36:31 UTC+08:00",
   "source": "公開申購承銷價：TWSE；上市收盤行情：TWSE OpenAPI；上櫃及興櫃行情：TPEx OpenAPI；主要經營業務及基本面：公開資訊觀測站／TWSE／TPEx",
   "items": [
     {
@@ -3413,7 +3413,7 @@
       "quote_status": "收盤價",
       "spread": -5.66,
       "premium": -24.81,
-      "business": null,
+      "business": "ARM 架構工業電腦與智慧終端設備之研發、設計及製造，產品涵蓋智慧面板電腦、工業電腦、設施管理設備、家庭自動化、嵌入式系統、數位看板及 AIoT，並提供客製化設計製造服務",
       "industry": "電腦及週邊設備",
       "capital": 445845430.0,
       "auditor": "勤業眾信聯合會計師事務所",
@@ -3499,6 +3499,10 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "和暢科技官方網站－About Qbic",
+      "business_source_url": "https://www.qbictechnology.com/about-qbic/",
+      "business_source_type": "issuer_official_website",
+      "business_retrieved_at": "2026-12-11",
       "website": "https://www.qbictechnology.com",
       "profile_date": "1151210",
       "industry_code": "25"
@@ -4013,7 +4017,7 @@
       "quote_status": "收盤價",
       "spread": -6.1,
       "premium": -9.24,
-      "business": null,
+      "business": "汽車空調壓縮機、熱交換器及相關零部件之製造與銷售",
       "industry": "電機機械",
       "capital": 316796900.0,
       "auditor": "安侯建業聯合會計師事務所",
@@ -4126,6 +4130,10 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "湧盛電機官方網站－產品資訊",
+      "business_source_url": "https://www.young-shine.com.tw/",
+      "business_source_type": "issuer_official_website",
+      "business_retrieved_at": "2026-12-11",
       "website": "https://www.young-shine.com.tw/",
       "profile_date": "1151210",
       "industry_code": "05"
@@ -6354,7 +6362,7 @@
       "quote_status": null,
       "spread": null,
       "premium": null,
-      "business": null,
+      "business": "通訊、消費性及個人電腦周邊 IC 產品之研發與銷售，產品及業務涵蓋無線通訊 IC／模組、記憶卡及手機安全防護相關電子產品",
       "industry": "電子通路業",
       "capital": 695141490.0,
       "auditor": "南台聯合會計師事務所",
@@ -6462,6 +6470,10 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "巨虹電子官方網站－公司簡介",
+      "business_source_url": "https://www.chiphope.com/about",
+      "business_source_type": "issuer_official_website",
+      "business_retrieved_at": "2026-12-11",
       "website": "www.chiphope.com",
       "profile_date": "1151210",
       "industry_code": "29"
@@ -21166,7 +21178,7 @@
       "quote_status": null,
       "spread": null,
       "premium": null,
-      "business": null,
+      "business": "特色學名藥研發、藥品製造與代工，並提供新藥開發技術服務及臨床試驗服務",
       "industry": null,
       "capital": null,
       "auditor": null,
@@ -21274,7 +21286,12 @@
         "other": null,
         "date": null
       },
-      "source_url": "https://www.twse.com.tw/zh/announcement/public.html"
+      "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "經濟部產業發展署廠商基本簡介（健亞生物科技）",
+      "business_source_url": "https://www.ida.gov.tw/ctlr?PRO=filepath.DownloadFile&f=executive&id=20098&t=f",
+      "business_source_type": "government_official_industry_profile",
+      "business_retrieved_at": "2026-12-11",
+      "business_document_date": "2025-06-12"
     },
     {
       "draw_date": "2026-01-28",

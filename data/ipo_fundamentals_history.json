@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 03:34:41 UTC+08:00",
+  "updated_at": "2026-12-11 03:36:12 UTC+08:00",
   "profiles": {
     "000104": {
       "name": "臺銀綜合證券股份有限公司",
@@ -17273,9 +17273,14 @@
       "shares_outstanding": 31679690.0,
       "auditor": "安侯建業聯合會計師事務所",
       "website": "https://www.young-shine.com.tw/",
-      "business": null,
+      "business": "汽車空調壓縮機、熱交換器及相關零部件之製造與銷售",
       "profile_date": "1151210",
-      "profile_source": "TPEx 上櫃公司基本資料"
+      "profile_source": "TPEx 上櫃公司基本資料",
+      "business_source": "湧盛電機官方網站－產品資訊",
+      "business_source_url": "https://www.young-shine.com.tw/",
+      "business_source_type": "issuer_official_website",
+      "business_document_date": "",
+      "business_retrieved_at": "2026-12-11"
     },
     "2596": {
       "name": null,
@@ -25160,9 +25165,14 @@
       "shares_outstanding": 44584543.0,
       "auditor": "勤業眾信聯合會計師事務所",
       "website": "https://www.qbictechnology.com",
-      "business": null,
+      "business": "ARM 架構工業電腦與智慧終端設備之研發、設計及製造，產品涵蓋智慧面板電腦、工業電腦、設施管理設備、家庭自動化、嵌入式系統、數位看板及 AIoT，並提供客製化設計製造服務",
       "profile_date": "1151210",
-      "profile_source": "TPEx 上櫃公司基本資料"
+      "profile_source": "TPEx 上櫃公司基本資料",
+      "business_source": "和暢科技官方網站－About Qbic",
+      "business_source_url": "https://www.qbictechnology.com/about-qbic/",
+      "business_source_type": "issuer_official_website",
+      "business_document_date": "",
+      "business_retrieved_at": "2026-12-11"
     },
     "6829": {
       "name": null,
@@ -26577,9 +26587,14 @@
       "shares_outstanding": 69514149.0,
       "auditor": "南台聯合會計師事務所",
       "website": "www.chiphope.com",
-      "business": null,
+      "business": "通訊、消費性及個人電腦周邊 IC 產品之研發與銷售，產品及業務涵蓋無線通訊 IC／模組、記憶卡及手機安全防護相關電子產品",
       "profile_date": "1151210",
-      "profile_source": "TPEx 上櫃公司基本資料"
+      "profile_source": "TPEx 上櫃公司基本資料",
+      "business_source": "巨虹電子官方網站－公司簡介",
+      "business_source_url": "https://www.chiphope.com/about",
+      "business_source_type": "issuer_official_website",
+      "business_document_date": "",
+      "business_retrieved_at": "2026-12-11"
     },
     "8085": {
       "name": null,
@@ -32253,6 +32268,14 @@
       "business": null,
       "profile_date": "1151209",
       "profile_source": "TWSE 公開發行公司基本資料"
+    },
+    "4130": {
+      "business": "特色學名藥研發、藥品製造與代工，並提供新藥開發技術服務及臨床試驗服務",
+      "business_source": "經濟部產業發展署廠商基本簡介（健亞生物科技）",
+      "business_source_url": "https://www.ida.gov.tw/ctlr?PRO=filepath.DownloadFile&f=executive&id=20098&t=f",
+      "business_source_type": "government_official_industry_profile",
+      "business_document_date": "2025-06-12",
+      "business_retrieved_at": "2026-12-11"
     }
   },
   "eps": {
