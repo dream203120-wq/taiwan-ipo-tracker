@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 05:31:18 UTC+08:00",
+  "updated_at": "2026-12-10 10:08:37 UTC+08:00",
   "source": "TWSE/TPEx 公開申購與行情資料；主要經營業務：MOPS 公司基本資料；年度 EPS：MOPS 年度財報；歷年股利：TWSE/TPEx OpenAPI 與 FinMind",
   "items": [
     {
@@ -314,7 +314,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "20"
     },
     {
@@ -842,7 +842,7 @@
       "listing_date": "2026-12-07",
       "underwriter": "凱基",
       "market_price": 44.9,
-      "quote_time": "13:30:00",
+      "quote_time": "10:01:51",
       "spread": -1.1,
       "premium": -2.39,
       "business": null,
@@ -1080,7 +1080,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "29"
     },
     {
@@ -1095,7 +1095,7 @@
       "listing_date": "2026-12-03",
       "underwriter": "兆豐",
       "market_price": 32.5,
-      "quote_time": "13:30:00",
+      "quote_time": "10:02:05",
       "spread": -1.5,
       "premium": -4.41,
       "business": null,
@@ -1325,7 +1325,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "21"
     },
     {
@@ -1339,10 +1339,10 @@
       "offer_price": 47.19,
       "listing_date": "2026-12-01",
       "underwriter": "凱基",
-      "market_price": 46.2,
-      "quote_time": "13:30:00",
-      "spread": -0.99,
-      "premium": -2.1,
+      "market_price": 46.7,
+      "quote_time": "09:45:27",
+      "spread": -0.49,
+      "premium": -1.04,
       "business": null,
       "industry": "食品工業",
       "capital": 227312710.0,
@@ -1393,7 +1393,7 @@
       "listing_date": "2026-11-26",
       "underwriter": "大",
       "market_price": 160.0,
-      "quote_time": "13:30:00",
+      "quote_time": "09:56:28",
       "spread": -41.11,
       "premium": -20.44,
       "business": null,
@@ -1446,7 +1446,7 @@
       "listing_date": "2026-11-25",
       "underwriter": "宏遠",
       "market_price": 128.5,
-      "quote_time": "13:30:00",
+      "quote_time": "10:02:05",
       "spread": 48.5,
       "premium": 60.62,
       "business": null,
@@ -1623,7 +1623,7 @@
       "listing_date": "2026-11-25",
       "underwriter": "台新",
       "market_price": 98.3,
-      "quote_time": "13:30:00",
+      "quote_time": "10:02:03",
       "spread": 18.3,
       "premium": 22.87,
       "business": null,
@@ -1707,7 +1707,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "28"
     },
     {
@@ -1950,10 +1950,10 @@
       "offer_price": 35.15,
       "listing_date": "2026-11-19",
       "underwriter": "富邦",
-      "market_price": 36.0,
-      "quote_time": "13:30:00",
-      "spread": 0.85,
-      "premium": 2.42,
+      "market_price": 36.05,
+      "quote_time": "10:02:01",
+      "spread": 0.9,
+      "premium": 2.56,
       "business": null,
       "industry": "金融保險",
       "capital": 154321687210.0,
@@ -2189,7 +2189,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "17"
     },
     {
@@ -2204,7 +2204,7 @@
       "listing_date": "2026-11-19",
       "underwriter": "富邦",
       "market_price": 80.9,
-      "quote_time": "13:30:00",
+      "quote_time": "10:01:52",
       "spread": -17.1,
       "premium": -17.45,
       "business": null,
@@ -2458,10 +2458,10 @@
       "offer_price": 249.65,
       "listing_date": "2026-11-16",
       "underwriter": "永豐金",
-      "market_price": 208.0,
-      "quote_time": "13:30:00",
-      "spread": -41.65,
-      "premium": -16.68,
+      "market_price": 203.0,
+      "quote_time": "10:01:40",
+      "spread": -46.65,
+      "premium": -18.69,
       "business": null,
       "industry": "其他電子業",
       "capital": 378760000.0,
@@ -2519,7 +2519,7 @@
       "listing_date": "2026-11-11",
       "underwriter": "永豐金",
       "market_price": 11.2,
-      "quote_time": "13:30:00",
+      "quote_time": "10:02:02",
       "spread": -1.6,
       "premium": -12.5,
       "business": null,
@@ -2694,7 +2694,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "20"
     },
     {
@@ -2708,10 +2708,10 @@
       "offer_price": 11.75,
       "listing_date": "2026-11-09",
       "underwriter": "福邦",
-      "market_price": 11.0,
-      "quote_time": "13:30:00",
-      "spread": -0.75,
-      "premium": -6.38,
+      "market_price": 11.15,
+      "quote_time": "09:59:38",
+      "spread": -0.6,
+      "premium": -5.11,
       "business": null,
       "industry": "半導體業",
       "capital": 1805741200.0,
@@ -2884,7 +2884,7 @@
       "listing_date": "2026-11-06",
       "underwriter": "福邦",
       "market_price": 263.5,
-      "quote_time": "13:30:00",
+      "quote_time": "10:01:58",
       "spread": -124.5,
       "premium": -32.09,
       "business": null,
@@ -3122,7 +3122,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "31"
     },
     {
@@ -3137,7 +3137,7 @@
       "listing_date": "2026-10-30",
       "underwriter": "宏遠",
       "market_price": 17.0,
-      "quote_time": "13:30:00",
+      "quote_time": "09:52:47",
       "spread": -5.81,
       "premium": -25.47,
       "business": null,
@@ -3241,7 +3241,7 @@
       "listing_date": "2026-10-30",
       "underwriter": "福邦",
       "market_price": 43.25,
-      "quote_time": "13:30:00",
+      "quote_time": "10:01:57",
       "spread": -0.81,
       "premium": -1.84,
       "business": null,
@@ -3280,7 +3280,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "38"
     },
     {
@@ -3295,7 +3295,7 @@
       "listing_date": "2026-11-03",
       "underwriter": "富邦",
       "market_price": 223.0,
-      "quote_time": "13:30:00",
+      "quote_time": "10:01:58",
       "spread": 28.0,
       "premium": 14.36,
       "business": null,
@@ -3429,7 +3429,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "24"
     },
     {
@@ -3444,7 +3444,7 @@
       "listing_date": "2026-10-27",
       "underwriter": "大",
       "market_price": 107.5,
-      "quote_time": "13:30:00",
+      "quote_time": "10:01:58",
       "spread": -30.5,
       "premium": -22.1,
       "business": null,
@@ -3489,7 +3489,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "25"
     },
     {
@@ -3504,7 +3504,7 @@
       "listing_date": "2026-10-23",
       "underwriter": "兆豐",
       "market_price": 61.1,
-      "quote_time": "13:30:00",
+      "quote_time": "10:01:08",
       "spread": 1.1,
       "premium": 1.83,
       "business": null,
@@ -3596,7 +3596,7 @@
       "listing_date": "2026-10-23",
       "underwriter": "國票",
       "market_price": 81.2,
-      "quote_time": "13:30:00",
+      "quote_time": "09:59:42",
       "spread": 13.2,
       "premium": 19.41,
       "business": null,
@@ -3674,10 +3674,10 @@
       "offer_price": 66.0,
       "listing_date": "2026-10-22",
       "underwriter": "凱基",
-      "market_price": 58.3,
-      "quote_time": "13:30:00",
-      "spread": -7.7,
-      "premium": -11.67,
+      "market_price": 58.6,
+      "quote_time": "09:52:40",
+      "spread": -7.4,
+      "premium": -11.21,
       "business": null,
       "industry": "電機機械",
       "capital": 316796900.0,
@@ -3806,7 +3806,7 @@
       "listing_date": "2026-10-22",
       "underwriter": "凱基",
       "market_price": 18.35,
-      "quote_time": "13:30:00",
+      "quote_time": "09:59:47",
       "spread": -1.65,
       "premium": -8.25,
       "business": null,
@@ -3952,7 +3952,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "35"
     },
     {
@@ -3966,10 +3966,10 @@
       "offer_price": 105.6,
       "listing_date": "2026-10-20",
       "underwriter": "大",
-      "market_price": 216.0,
-      "quote_time": "13:30:00",
-      "spread": 110.4,
-      "premium": 104.55,
+      "market_price": 217.5,
+      "quote_time": "10:01:49",
+      "spread": 111.9,
+      "premium": 105.97,
       "business": null,
       "industry": "生技醫療",
       "capital": 599886150.0,
@@ -4033,7 +4033,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "22"
     },
     {
@@ -4048,7 +4048,7 @@
       "listing_date": "2026-10-19",
       "underwriter": "群益金鼎",
       "market_price": 269.0,
-      "quote_time": "13:30:00",
+      "quote_time": "10:02:00",
       "spread": -21.0,
       "premium": -7.24,
       "business": null,
@@ -4309,10 +4309,10 @@
       "offer_price": 55.0,
       "listing_date": "2026-10-15",
       "underwriter": "永豐金",
-      "market_price": 39.5,
-      "quote_time": "13:30:00",
-      "spread": -15.5,
-      "premium": -28.18,
+      "market_price": 38.8,
+      "quote_time": "09:46:03",
+      "spread": -16.2,
+      "premium": -29.45,
       "business": null,
       "industry": "食品工業",
       "capital": 322530000.0,
@@ -4376,7 +4376,7 @@
       "listing_date": "2026-10-15",
       "underwriter": "台新",
       "market_price": 364.0,
-      "quote_time": "13:30:00",
+      "quote_time": "10:02:00",
       "spread": -136.0,
       "premium": -27.2,
       "business": null,
@@ -4474,7 +4474,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "31"
     },
     {
@@ -4489,7 +4489,7 @@
       "listing_date": "2026-10-14",
       "underwriter": "富邦",
       "market_price": 52.5,
-      "quote_time": "13:30:00",
+      "quote_time": "10:02:00",
       "spread": -5.5,
       "premium": -9.48,
       "business": null,
@@ -4727,7 +4727,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "29"
     },
     {
@@ -4742,7 +4742,7 @@
       "listing_date": "2026-10-13",
       "underwriter": "兆豐",
       "market_price": 27.4,
-      "quote_time": "13:30:00",
+      "quote_time": "09:56:36",
       "spread": 1.9,
       "premium": 7.45,
       "business": null,
@@ -4844,7 +4844,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "31"
     },
     {
@@ -4859,7 +4859,7 @@
       "listing_date": "2026-10-12",
       "underwriter": "凱基",
       "market_price": 48.9,
-      "quote_time": "13:30:00",
+      "quote_time": "10:02:00",
       "spread": -1.1,
       "premium": -2.2,
       "business": null,
@@ -5051,7 +5051,7 @@
       "listing_date": "2026-10-06",
       "underwriter": "永豐金",
       "market_price": 22.35,
-      "quote_time": "13:30:00",
+      "quote_time": "09:49:59",
       "spread": -1.65,
       "premium": -6.87,
       "business": null,
@@ -5104,7 +5104,7 @@
       "listing_date": "2026-10-01",
       "underwriter": "中國信託",
       "market_price": 171.5,
-      "quote_time": "13:30:00",
+      "quote_time": "10:02:51",
       "spread": 33.5,
       "premium": 24.28,
       "business": null,
@@ -5335,7 +5335,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "31"
     },
     {
@@ -5350,7 +5350,7 @@
       "listing_date": "2026-09-30",
       "underwriter": "凱基",
       "market_price": 126.5,
-      "quote_time": "13:30:00",
+      "quote_time": "10:02:02",
       "spread": 21.5,
       "premium": 20.48,
       "business": null,
@@ -5546,7 +5546,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "27"
     },
     {
@@ -5561,7 +5561,7 @@
       "listing_date": "2026-09-24",
       "underwriter": "第一金",
       "market_price": 128.0,
-      "quote_time": "13:30:00",
+      "quote_time": "10:02:04",
       "spread": 18.0,
       "premium": 16.36,
       "business": null,
@@ -5728,10 +5728,10 @@
       "offer_price": 2250.0,
       "listing_date": "2026-09-22",
       "underwriter": "永豐金",
-      "market_price": 1590.0,
-      "quote_time": "13:30:00",
-      "spread": -660.0,
-      "premium": -29.33,
+      "market_price": 1635.0,
+      "quote_time": "10:01:37",
+      "spread": -615.0,
+      "premium": -27.33,
       "business": null,
       "industry": "半導體業",
       "capital": 330000000.0,
@@ -5782,7 +5782,7 @@
       "listing_date": "2026-09-22",
       "underwriter": "第一金",
       "market_price": 103.5,
-      "quote_time": "13:30:00",
+      "quote_time": "10:01:13",
       "spread": 85.85,
       "premium": 486.4,
       "business": null,
@@ -5886,7 +5886,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "26"
     },
     {
@@ -6027,7 +6027,7 @@
       "listing_date": "2026-09-22",
       "underwriter": "凱基",
       "market_price": 84.9,
-      "quote_time": "13:30:00",
+      "quote_time": "10:02:06",
       "spread": 2.9,
       "premium": 3.54,
       "business": null,
@@ -6223,7 +6223,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "24"
     },
     {
@@ -6238,7 +6238,7 @@
       "listing_date": "2026-09-22",
       "underwriter": "凱基",
       "market_price": 167.5,
-      "quote_time": "13:30:00",
+      "quote_time": "10:02:08",
       "spread": -82.5,
       "premium": -33.0,
       "business": null,
@@ -6420,7 +6420,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "20"
     },
     {
@@ -6435,7 +6435,7 @@
       "listing_date": "2026-09-21",
       "underwriter": "富邦",
       "market_price": 260.0,
-      "quote_time": "13:30:00",
+      "quote_time": "10:02:37",
       "spread": 95.0,
       "premium": 57.58,
       "business": null,
@@ -6595,7 +6595,7 @@
       "listing_date": "2026-09-18",
       "underwriter": "合庫",
       "market_price": 29.35,
-      "quote_time": "13:30:00",
+      "quote_time": "10:02:05",
       "spread": 0.85,
       "premium": 2.98,
       "business": null,
@@ -6808,7 +6808,7 @@
       "listing_date": "2026-09-18",
       "underwriter": "第一金",
       "market_price": 24.45,
-      "quote_time": "13:30:00",
+      "quote_time": "10:02:13",
       "spread": -4.35,
       "premium": -15.1,
       "business": null,
@@ -6866,10 +6866,10 @@
       "offer_price": 18.0,
       "listing_date": "2026-09-16",
       "underwriter": "統一",
-      "market_price": 15.5,
-      "quote_time": "13:30:00",
-      "spread": -2.5,
-      "premium": -13.89,
+      "market_price": 15.25,
+      "quote_time": "09:41:53",
+      "spread": -2.75,
+      "premium": -15.28,
       "business": null,
       "industry": "居家生活",
       "capital": 228400000.0,
@@ -7037,7 +7037,7 @@
       "listing_date": "2026-09-17",
       "underwriter": "凱基",
       "market_price": 90.8,
-      "quote_time": "13:30:00",
+      "quote_time": "10:02:16",
       "spread": -78.2,
       "premium": -46.27,
       "business": null,
@@ -7179,7 +7179,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "21"
     },
     {
@@ -7194,7 +7194,7 @@
       "listing_date": "2026-09-16",
       "underwriter": "統一",
       "market_price": 10.75,
-      "quote_time": "13:30:00",
+      "quote_time": "10:00:12",
       "spread": -3.25,
       "premium": -23.21,
       "business": null,
@@ -7348,7 +7348,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "05"
     },
     {
@@ -7363,7 +7363,7 @@
       "listing_date": "2026-09-16",
       "underwriter": "中國信託",
       "market_price": 259.5,
-      "quote_time": "13:30:00",
+      "quote_time": "10:01:21",
       "spread": -50.5,
       "premium": -16.29,
       "business": null,
@@ -7499,7 +7499,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "28"
     },
     {
@@ -7514,7 +7514,7 @@
       "listing_date": "2026-09-16",
       "underwriter": "永豐金",
       "market_price": 59.3,
-      "quote_time": "13:30:00",
+      "quote_time": "10:02:03",
       "spread": -23.7,
       "premium": -28.55,
       "business": null,
@@ -7745,7 +7745,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "10"
     },
     {
@@ -7760,7 +7760,7 @@
       "listing_date": "2026-09-15",
       "underwriter": "國泰",
       "market_price": 22.35,
-      "quote_time": "13:30:00",
+      "quote_time": "10:01:19",
       "spread": 2.35,
       "premium": 11.75,
       "business": null,
@@ -7952,7 +7952,7 @@
       "listing_date": "2026-09-10",
       "underwriter": "群益金鼎",
       "market_price": 38.6,
-      "quote_time": "13:30:00",
+      "quote_time": "10:00:29",
       "spread": -10.28,
       "premium": -21.03,
       "business": null,
@@ -8012,7 +8012,7 @@
       "listing_date": "2026-09-10",
       "underwriter": "台新",
       "market_price": 61.4,
-      "quote_time": "13:30:00",
+      "quote_time": "09:58:52",
       "spread": 6.4,
       "premium": 11.64,
       "business": null,
@@ -8097,7 +8097,7 @@
       "listing_date": "2026-09-07",
       "underwriter": "台中銀",
       "market_price": 13.6,
-      "quote_time": "13:30:00",
+      "quote_time": "10:00:05",
       "spread": 2.6,
       "premium": 23.64,
       "business": null,
@@ -8259,7 +8259,7 @@
       "listing_date": "2026-09-07",
       "underwriter": "中國信託",
       "market_price": 83.7,
-      "quote_time": "13:30:00",
+      "quote_time": "10:00:46",
       "spread": 10.2,
       "premium": 13.88,
       "business": null,
@@ -8507,7 +8507,7 @@
       "listing_date": "2026-08-28",
       "underwriter": "福邦",
       "market_price": 63.2,
-      "quote_time": "13:30:00",
+      "quote_time": "10:02:22",
       "spread": -13.8,
       "premium": -17.92,
       "business": null,
@@ -8740,7 +8740,7 @@
       "listing_date": "2026-08-21",
       "underwriter": "兆豐",
       "market_price": 85.5,
-      "quote_time": "13:30:00",
+      "quote_time": "10:02:51",
       "spread": -0.3,
       "premium": -0.35,
       "business": null,
@@ -8931,7 +8931,7 @@
       "listing_date": "2026-08-21",
       "underwriter": "國泰",
       "market_price": 27.7,
-      "quote_time": "13:30:00",
+      "quote_time": "10:01:07",
       "spread": -6.3,
       "premium": -18.53,
       "business": null,
@@ -9036,7 +9036,7 @@
       "listing_date": "2026-08-18",
       "underwriter": "台新",
       "market_price": 40.0,
-      "quote_time": "13:30:00",
+      "quote_time": "09:44:23",
       "spread": -5.0,
       "premium": -11.11,
       "business": null,
@@ -9114,10 +9114,10 @@
       "offer_price": 88.0,
       "listing_date": "2026-08-18",
       "underwriter": "台新",
-      "market_price": 71.8,
-      "quote_time": "13:30:00",
-      "spread": -16.2,
-      "premium": -18.41,
+      "market_price": 71.9,
+      "quote_time": "09:54:47",
+      "spread": -16.1,
+      "premium": -18.3,
       "business": null,
       "industry": "生技醫療",
       "capital": 428207450.0,
@@ -9295,7 +9295,7 @@
       "listing_date": "2026-08-11",
       "underwriter": "台新",
       "market_price": 38.05,
-      "quote_time": "13:30:00",
+      "quote_time": "10:01:38",
       "spread": -3.95,
       "premium": -9.4,
       "business": null,
@@ -9334,7 +9334,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "20"
     },
     {
@@ -9348,10 +9348,10 @@
       "offer_price": 26.66,
       "listing_date": "2026-08-10",
       "underwriter": "群益金鼎",
-      "market_price": 19.0,
-      "quote_time": "13:30:00",
-      "spread": -7.66,
-      "premium": -28.73,
+      "market_price": 18.9,
+      "quote_time": "10:01:37",
+      "spread": -7.76,
+      "premium": -29.11,
       "business": null,
       "industry": "汽車工業",
       "capital": 1288839010.0,
@@ -9439,7 +9439,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "12"
     },
     {
@@ -9454,7 +9454,7 @@
       "listing_date": "2026-08-12",
       "underwriter": "台新",
       "market_price": 57.5,
-      "quote_time": "13:30:00",
+      "quote_time": "10:02:00",
       "spread": -3.5,
       "premium": -5.74,
       "business": null,
@@ -9572,7 +9572,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "26"
     },
     {
@@ -9587,7 +9587,7 @@
       "listing_date": "2026-08-06",
       "underwriter": "兆豐",
       "market_price": 635.0,
-      "quote_time": "13:30:00",
+      "quote_time": "10:02:43",
       "spread": -110.0,
       "premium": -14.77,
       "business": null,
@@ -9716,7 +9716,7 @@
       "listing_date": "2026-08-05",
       "underwriter": "富邦",
       "market_price": 22.8,
-      "quote_time": "13:30:00",
+      "quote_time": "09:46:57",
       "spread": -7.2,
       "premium": -24.0,
       "business": null,
@@ -9870,7 +9870,7 @@
       "listing_date": "2026-08-03",
       "underwriter": "凱基",
       "market_price": 76.3,
-      "quote_time": "13:30:00",
+      "quote_time": "10:02:52",
       "spread": 10.3,
       "premium": 15.61,
       "business": null,
@@ -10108,7 +10108,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "29"
     },
     {
@@ -10123,7 +10123,7 @@
       "listing_date": "2026-08-03",
       "underwriter": "大",
       "market_price": 44.6,
-      "quote_time": "13:30:00",
+      "quote_time": "10:02:07",
       "spread": -15.4,
       "premium": -25.67,
       "business": null,
@@ -10256,7 +10256,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "28"
     },
     {
@@ -10271,7 +10271,7 @@
       "listing_date": "2026-07-28",
       "underwriter": "富邦",
       "market_price": 139.0,
-      "quote_time": "13:30:00",
+      "quote_time": "10:01:20",
       "spread": -41.53,
       "premium": -23.0,
       "business": null,
@@ -10310,7 +10310,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "27"
     },
     {
@@ -10324,10 +10324,10 @@
       "offer_price": 205.0,
       "listing_date": "2026-07-27",
       "underwriter": "凱基",
-      "market_price": 214.5,
-      "quote_time": "13:30:00",
-      "spread": 9.5,
-      "premium": 4.63,
+      "market_price": 221.0,
+      "quote_time": "10:03:08",
+      "spread": 16.0,
+      "premium": 7.8,
       "business": null,
       "industry": "電子零組件業",
       "capital": 12338205890.0,
@@ -10542,7 +10542,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "28"
     },
     {
@@ -10557,7 +10557,7 @@
       "listing_date": "2026-07-23",
       "underwriter": "永豐金",
       "market_price": 50.8,
-      "quote_time": "13:30:00",
+      "quote_time": "10:01:54",
       "spread": -15.2,
       "premium": -23.03,
       "business": null,
@@ -10629,7 +10629,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "35"
     },
     {
@@ -10644,7 +10644,7 @@
       "listing_date": "2026-07-27",
       "underwriter": "台新",
       "market_price": 51.2,
-      "quote_time": "13:30:00",
+      "quote_time": "10:03:15",
       "spread": 1.2,
       "premium": 2.4,
       "business": null,
@@ -10882,7 +10882,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "21"
     },
     {
@@ -10897,7 +10897,7 @@
       "listing_date": "2026-07-24",
       "underwriter": "大",
       "market_price": 11.5,
-      "quote_time": "13:33:00",
+      "quote_time": "10:01:29",
       "spread": -5.3,
       "premium": -31.55,
       "business": null,
@@ -11051,7 +11051,7 @@
       "listing_date": "2026-07-23",
       "underwriter": "統一",
       "market_price": 39.6,
-      "quote_time": "13:30:00",
+      "quote_time": "10:02:37",
       "spread": -7.1,
       "premium": -15.2,
       "business": null,
@@ -11200,7 +11200,7 @@
       "listing_date": "2026-07-23",
       "underwriter": "華南永昌",
       "market_price": 23.8,
-      "quote_time": "13:30:00",
+      "quote_time": "10:01:48",
       "spread": -2.7,
       "premium": -10.19,
       "business": null,
@@ -11311,7 +11311,7 @@
       "listing_date": "2026-07-21",
       "underwriter": "大",
       "market_price": 47.8,
-      "quote_time": "13:30:00",
+      "quote_time": "10:02:15",
       "spread": -23.2,
       "premium": -32.68,
       "business": null,
@@ -11465,7 +11465,7 @@
       "listing_date": "2026-07-20",
       "underwriter": "群益金鼎",
       "market_price": 16.75,
-      "quote_time": "13:30:00",
+      "quote_time": "09:55:22",
       "spread": -0.45,
       "premium": -2.62,
       "business": null,
@@ -11677,10 +11677,10 @@
       "offer_price": 28.47,
       "listing_date": "2026-07-16",
       "underwriter": "永豐金",
-      "market_price": 25.25,
-      "quote_time": "13:30:00",
-      "spread": -3.22,
-      "premium": -11.31,
+      "market_price": 25.65,
+      "quote_time": "09:54:17",
+      "spread": -2.82,
+      "premium": -9.91,
       "business": null,
       "industry": "生技醫療",
       "capital": 450000000.0,
@@ -11729,7 +11729,7 @@
       "listing_date": "2026-07-16",
       "underwriter": "統一",
       "market_price": 41.95,
-      "quote_time": "13:30:00",
+      "quote_time": "10:02:17",
       "spread": -11.05,
       "premium": -20.85,
       "business": null,
@@ -11898,10 +11898,10 @@
       "offer_price": 50.0,
       "listing_date": "2026-07-15",
       "underwriter": "第一金",
-      "market_price": 45.2,
-      "quote_time": "13:30:00",
-      "spread": -4.8,
-      "premium": -9.6,
+      "market_price": 45.05,
+      "quote_time": "09:41:48",
+      "spread": -4.95,
+      "premium": -9.9,
       "business": null,
       "industry": "其他",
       "capital": 245000000.0,
@@ -12049,7 +12049,7 @@
       "listing_date": "2026-07-16",
       "underwriter": "台新",
       "market_price": 9.14,
-      "quote_time": "13:30:00",
+      "quote_time": "10:02:11",
       "spread": -1.86,
       "premium": -16.91,
       "business": null,
@@ -12246,7 +12246,7 @@
       "listing_date": "2026-07-14",
       "underwriter": "福邦",
       "market_price": 19.9,
-      "quote_time": "13:30:00",
+      "quote_time": "10:00:03",
       "spread": -1.1,
       "premium": -5.24,
       "business": null,
@@ -12480,7 +12480,7 @@
       "listing_date": "2026-07-14",
       "underwriter": "台新",
       "market_price": 10.3,
-      "quote_time": "13:30:00",
+      "quote_time": "10:03:27",
       "spread": -3.7,
       "premium": -26.43,
       "business": null,
@@ -12654,7 +12654,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "03"
     },
     {
@@ -12719,10 +12719,10 @@
       "offer_price": 43.91,
       "listing_date": "2026-06-26",
       "underwriter": "台新",
-      "market_price": 31.2,
-      "quote_time": "13:30:00",
-      "spread": -12.71,
-      "premium": -28.95,
+      "market_price": 33.0,
+      "quote_time": "10:01:54",
+      "spread": -10.91,
+      "premium": -24.85,
       "business": null,
       "industry": "生技醫療",
       "capital": 521340000.0,
@@ -12785,7 +12785,7 @@
       "listing_date": "2026-06-26",
       "underwriter": "福邦",
       "market_price": 40.8,
-      "quote_time": "13:30:00",
+      "quote_time": "10:03:16",
       "spread": -9.2,
       "premium": -18.4,
       "business": null,
@@ -13033,7 +13033,7 @@
       "listing_date": "2026-06-17",
       "underwriter": "台新",
       "market_price": 24.4,
-      "quote_time": "13:30:00",
+      "quote_time": "10:03:28",
       "spread": 5.52,
       "premium": 29.24,
       "business": null,
@@ -13222,12 +13222,12 @@
       "listing_date": "2026-06-18",
       "underwriter": "國泰",
       "market_price": 19.0,
-      "quote_time": "13:30:00",
+      "quote_time": "10:02:21",
       "spread": -1.0,
       "premium": -5.0,
       "business": null,
       "industry": "汽車工業",
-      "capital": 2109482860.0,
+      "capital": 2203008650.0,
       "auditor": "勤業眾信聯合會計師事務所",
       "dividends": [
         {
@@ -13248,14 +13248,14 @@
         }
       ],
       "ownership": {
-        "directors": 14.85,
+        "directors": 14.22,
         "directors_shares": 31332572.0,
         "foreign": null,
         "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "12"
     },
     {
@@ -13269,10 +13269,10 @@
       "offer_price": 36.0,
       "listing_date": "2026-06-15",
       "underwriter": "福邦",
-      "market_price": 40.55,
-      "quote_time": "13:30:00",
-      "spread": 4.55,
-      "premium": 12.64,
+      "market_price": 39.95,
+      "quote_time": "09:43:59",
+      "spread": 3.95,
+      "premium": 10.97,
       "business": null,
       "industry": "數位雲端",
       "capital": 150960250.0,
@@ -13330,7 +13330,7 @@
       "listing_date": "2026-06-10",
       "underwriter": "福邦",
       "market_price": 112.5,
-      "quote_time": "13:30:00",
+      "quote_time": "10:02:49",
       "spread": 4.5,
       "premium": 4.17,
       "business": null,
@@ -13455,7 +13455,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "20"
     },
     {
@@ -13469,10 +13469,10 @@
       "offer_price": 27.8,
       "listing_date": "2026-06-10",
       "underwriter": "富邦",
-      "market_price": 62.9,
-      "quote_time": "13:30:00",
-      "spread": 35.1,
-      "premium": 126.26,
+      "market_price": 65.4,
+      "quote_time": "10:03:37",
+      "spread": 37.6,
+      "premium": 135.25,
       "business": null,
       "industry": "半導體業",
       "capital": 6253056620.0,
@@ -13669,7 +13669,7 @@
       "listing_date": "2026-06-05",
       "underwriter": "大",
       "market_price": 113.5,
-      "quote_time": "13:30:00",
+      "quote_time": "10:03:43",
       "spread": 8.1,
       "premium": 7.69,
       "business": null,
@@ -13726,7 +13726,7 @@
       "listing_date": "2026-06-04",
       "underwriter": "中國信託",
       "market_price": 89.8,
-      "quote_time": "13:30:00",
+      "quote_time": "10:03:58",
       "spread": -2.2,
       "premium": -2.39,
       "business": null,
@@ -13902,7 +13902,7 @@
       "listing_date": "2026-05-27",
       "underwriter": "大",
       "market_price": 31.7,
-      "quote_time": "13:30:00",
+      "quote_time": "10:03:56",
       "spread": -18.8,
       "premium": -37.23,
       "business": null,
@@ -13974,7 +13974,7 @@
       "listing_date": "2026-05-25",
       "underwriter": "福邦",
       "market_price": 241.5,
-      "quote_time": "13:30:00",
+      "quote_time": "10:03:22",
       "spread": 156.5,
       "premium": 184.12,
       "business": null,
@@ -14053,7 +14053,7 @@
       "listing_date": "2026-05-25",
       "underwriter": "臺銀證券",
       "market_price": 48.35,
-      "quote_time": "13:30:00",
+      "quote_time": "10:03:59",
       "spread": 15.62,
       "premium": 47.72,
       "business": null,
@@ -14291,7 +14291,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "23"
     },
     {
@@ -14306,12 +14306,12 @@
       "listing_date": "2026-05-22",
       "underwriter": "凱基",
       "market_price": 108.0,
-      "quote_time": "13:30:00",
+      "quote_time": "10:03:19",
       "spread": 50.0,
       "premium": 86.21,
       "business": null,
       "industry": "電子零組件業",
-      "capital": 1752703390.0,
+      "capital": 1770126570.0,
       "auditor": "安侯建業聯合會計師事務所",
       "dividends": [
         {
@@ -14509,14 +14509,14 @@
         }
       ],
       "ownership": {
-        "directors": 9.11,
+        "directors": 9.02,
         "directors_shares": 15967912.0,
         "foreign": null,
         "other": null,
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "28"
     },
     {
@@ -14530,10 +14530,10 @@
       "offer_price": 70.0,
       "listing_date": "2026-05-18",
       "underwriter": "凱基",
-      "market_price": 51.2,
-      "quote_time": "13:30:00",
-      "spread": -18.8,
-      "premium": -26.86,
+      "market_price": 51.0,
+      "quote_time": "09:57:19",
+      "spread": -19.0,
+      "premium": -27.14,
       "business": null,
       "industry": "綠能環保",
       "capital": 1649460000.0,
@@ -14583,7 +14583,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "35"
     },
     {
@@ -14598,7 +14598,7 @@
       "listing_date": "2026-05-11",
       "underwriter": "台中銀",
       "market_price": 11.9,
-      "quote_time": "13:30:00",
+      "quote_time": "10:02:46",
       "spread": -10.16,
       "premium": -46.06,
       "business": null,
@@ -14716,7 +14716,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "22"
     },
     {
@@ -14730,10 +14730,10 @@
       "offer_price": 108.0,
       "listing_date": "2026-05-11",
       "underwriter": "永豐金",
-      "market_price": 86.2,
-      "quote_time": "13:30:00",
-      "spread": -21.8,
-      "premium": -20.19,
+      "market_price": 82.2,
+      "quote_time": "10:03:53",
+      "spread": -25.8,
+      "premium": -23.89,
       "business": null,
       "industry": "綠能環保",
       "capital": 182500000.0,
@@ -14791,7 +14791,7 @@
       "listing_date": "2026-05-08",
       "underwriter": "台新",
       "market_price": 74.0,
-      "quote_time": "13:30:00",
+      "quote_time": "09:59:45",
       "spread": 21.0,
       "premium": 39.62,
       "business": null,
@@ -14851,7 +14851,7 @@
       "listing_date": "2026-05-07",
       "underwriter": "大",
       "market_price": 202.0,
-      "quote_time": "13:30:00",
+      "quote_time": "10:03:37",
       "spread": -56.0,
       "premium": -21.71,
       "business": null,
@@ -14909,7 +14909,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "24"
     },
     {
@@ -14924,7 +14924,7 @@
       "listing_date": "2026-05-06",
       "underwriter": "富邦",
       "market_price": 157.5,
-      "quote_time": "13:30:00",
+      "quote_time": "10:02:48",
       "spread": 29.5,
       "premium": 23.05,
       "business": null,
@@ -15126,10 +15126,10 @@
       "offer_price": 19.15,
       "listing_date": "2026-04-30",
       "underwriter": "台新",
-      "market_price": 12.2,
-      "quote_time": "13:30:00",
-      "spread": -6.95,
-      "premium": -36.29,
+      "market_price": 12.4,
+      "quote_time": "10:03:46",
+      "spread": -6.75,
+      "premium": -35.25,
       "business": null,
       "industry": "生技醫療",
       "capital": 2159053150.0,
@@ -15163,7 +15163,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "22"
     },
     {
@@ -15177,10 +15177,10 @@
       "offer_price": 30.0,
       "listing_date": "2026-04-28",
       "underwriter": "台新",
-      "market_price": 31.9,
-      "quote_time": "13:30:00",
-      "spread": 1.9,
-      "premium": 6.33,
+      "market_price": 31.65,
+      "quote_time": "09:45:50",
+      "spread": 1.65,
+      "premium": 5.5,
       "business": null,
       "industry": "觀光餐旅",
       "capital": 645480000.0,
@@ -15230,7 +15230,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "16"
     },
     {
@@ -15245,7 +15245,7 @@
       "listing_date": "2026-04-27",
       "underwriter": "大",
       "market_price": 83.6,
-      "quote_time": "13:33:00",
+      "quote_time": "10:02:04",
       "spread": -36.4,
       "premium": -30.33,
       "business": null,
@@ -15317,7 +15317,7 @@
       "listing_date": "2026-04-22",
       "underwriter": "凱基",
       "market_price": 1280.0,
-      "quote_time": "13:30:00",
+      "quote_time": "10:03:55",
       "spread": 652.0,
       "premium": 103.82,
       "business": null,
@@ -15377,7 +15377,7 @@
       "listing_date": "2026-04-20",
       "underwriter": "大",
       "market_price": 30.6,
-      "quote_time": "13:30:00",
+      "quote_time": "09:55:58",
       "spread": -7.9,
       "premium": -20.52,
       "business": null,
@@ -15422,7 +15422,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "12"
     },
     {
@@ -15436,10 +15436,10 @@
       "offer_price": 31.0,
       "listing_date": "2026-04-20",
       "underwriter": "台新",
-      "market_price": 25.95,
-      "quote_time": "13:30:00",
-      "spread": -5.05,
-      "premium": -16.29,
+      "market_price": 26.35,
+      "quote_time": "09:57:09",
+      "spread": -4.65,
+      "premium": -15.0,
       "business": null,
       "industry": "居家生活",
       "capital": 280000000.0,
@@ -15502,10 +15502,10 @@
       "offer_price": 10.3,
       "listing_date": "2026-04-20",
       "underwriter": "台新",
-      "market_price": 8.85,
-      "quote_time": "13:30:00",
-      "spread": -1.45,
-      "premium": -14.08,
+      "market_price": 8.79,
+      "quote_time": "10:01:27",
+      "spread": -1.51,
+      "premium": -14.66,
       "business": null,
       "industry": "通信網路業",
       "capital": 878254140.0,
@@ -15672,7 +15672,7 @@
       "listing_date": "2026-04-15",
       "underwriter": "大",
       "market_price": 167.0,
-      "quote_time": "13:30:00",
+      "quote_time": "10:03:43",
       "spread": 7.0,
       "premium": 4.38,
       "business": null,
@@ -15899,7 +15899,7 @@
       "listing_date": "2026-04-08",
       "underwriter": "大",
       "market_price": 104.5,
-      "quote_time": "13:30:00",
+      "quote_time": "10:03:35",
       "spread": 2.5,
       "premium": 2.45,
       "business": null,
@@ -16088,7 +16088,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "22"
     },
     {
@@ -16103,7 +16103,7 @@
       "listing_date": "2026-04-08",
       "underwriter": "德信",
       "market_price": 7.1,
-      "quote_time": "13:30:00",
+      "quote_time": "10:03:39",
       "spread": -4.03,
       "premium": -36.21,
       "business": null,
@@ -16286,7 +16286,7 @@
       "listing_date": "2026-03-30",
       "underwriter": "台新",
       "market_price": 99.6,
-      "quote_time": "13:30:00",
+      "quote_time": "10:03:17",
       "spread": 27.6,
       "premium": 38.33,
       "business": null,
@@ -16430,7 +16430,7 @@
       "listing_date": "2026-03-30",
       "underwriter": "凱基",
       "market_price": 484.0,
-      "quote_time": "13:30:00",
+      "quote_time": "10:04:18",
       "spread": -296.0,
       "premium": -37.95,
       "business": null,
@@ -16475,7 +16475,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "24"
     },
     {
@@ -16490,7 +16490,7 @@
       "listing_date": "2026-03-30",
       "underwriter": "富",
       "market_price": 29.65,
-      "quote_time": "13:30:00",
+      "quote_time": "10:04:25",
       "spread": 15.45,
       "premium": 108.8,
       "business": null,
@@ -16623,7 +16623,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "18"
     },
     {
@@ -16638,7 +16638,7 @@
       "listing_date": "2026-03-26",
       "underwriter": "永豐金",
       "market_price": 76.2,
-      "quote_time": "13:30:00",
+      "quote_time": "10:04:14",
       "spread": -109.8,
       "premium": -59.03,
       "business": null,
@@ -16749,7 +16749,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "35"
     },
     {
@@ -16763,10 +16763,10 @@
       "offer_price": 38.66,
       "listing_date": "2026-03-25",
       "underwriter": "富邦",
-      "market_price": 27.0,
-      "quote_time": "13:30:00",
-      "spread": -11.66,
-      "premium": -30.16,
+      "market_price": 27.8,
+      "quote_time": "10:04:06",
+      "spread": -10.86,
+      "premium": -28.09,
       "business": null,
       "industry": "電子通路業",
       "capital": 371800000.0,
@@ -16842,7 +16842,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "29"
     },
     {
@@ -16856,10 +16856,10 @@
       "offer_price": 93.33,
       "listing_date": "2026-03-25",
       "underwriter": "富邦",
-      "market_price": 72.0,
-      "quote_time": "13:30:00",
-      "spread": -21.33,
-      "premium": -22.85,
+      "market_price": 71.2,
+      "quote_time": "10:03:03",
+      "spread": -22.13,
+      "premium": -23.71,
       "business": null,
       "industry": "運動休閒",
       "capital": 333770000.0,
@@ -16929,7 +16929,7 @@
       "listing_date": "2026-03-25",
       "underwriter": "群益金鼎",
       "market_price": 66.4,
-      "quote_time": "13:30:00",
+      "quote_time": "10:03:57",
       "spread": 6.4,
       "premium": 10.67,
       "business": null,
@@ -17167,7 +17167,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "14"
     },
     {
@@ -17181,10 +17181,10 @@
       "offer_price": 36.0,
       "listing_date": "2026-03-23",
       "underwriter": "富",
-      "market_price": 19.95,
-      "quote_time": "13:30:00",
-      "spread": -16.05,
-      "premium": -44.58,
+      "market_price": 20.0,
+      "quote_time": "10:03:59",
+      "spread": -16.0,
+      "premium": -44.44,
       "business": null,
       "industry": "生技醫療",
       "capital": 1343160260.0,
@@ -17263,7 +17263,7 @@
       "listing_date": "2026-03-23",
       "underwriter": "凱基",
       "market_price": 51.2,
-      "quote_time": "13:30:00",
+      "quote_time": "10:04:01",
       "spread": -14.8,
       "premium": -22.42,
       "business": null,
@@ -17494,7 +17494,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "26"
     },
     {
@@ -17509,7 +17509,7 @@
       "listing_date": "2026-03-20",
       "underwriter": "台新",
       "market_price": 122.0,
-      "quote_time": "13:30:00",
+      "quote_time": "10:03:31",
       "spread": -3.0,
       "premium": -2.4,
       "business": null,
@@ -17747,7 +17747,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "28"
     },
     {
@@ -17762,7 +17762,7 @@
       "listing_date": "2026-03-20",
       "underwriter": "台新",
       "market_price": 57.3,
-      "quote_time": "13:30:00",
+      "quote_time": "10:04:04",
       "spread": 7.3,
       "premium": 14.6,
       "business": null,
@@ -17937,7 +17937,7 @@
       "listing_date": "2026-03-19",
       "underwriter": "國泰",
       "market_price": 33.45,
-      "quote_time": "13:30:00",
+      "quote_time": "10:03:58",
       "spread": 1.45,
       "premium": 4.53,
       "business": null,
@@ -18139,7 +18139,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "24"
     },
     {
@@ -18154,7 +18154,7 @@
       "listing_date": "2026-03-19",
       "underwriter": "富邦",
       "market_price": 483.0,
-      "quote_time": "13:30:00",
+      "quote_time": "10:04:37",
       "spread": 338.0,
       "premium": 233.1,
       "business": null,
@@ -18392,7 +18392,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "24"
     },
     {
@@ -18407,7 +18407,7 @@
       "listing_date": "2026-03-18",
       "underwriter": "富邦",
       "market_price": 26.75,
-      "quote_time": "13:30:00",
+      "quote_time": "10:04:02",
       "spread": 4.25,
       "premium": 18.89,
       "business": null,
@@ -18634,7 +18634,7 @@
       "listing_date": "2026-03-16",
       "underwriter": "福邦",
       "market_price": 46.2,
-      "quote_time": "13:30:00",
+      "quote_time": "10:01:49",
       "spread": 11.2,
       "premium": 32.0,
       "business": null,
@@ -18813,7 +18813,7 @@
       "listing_date": "2026-03-11",
       "underwriter": "凱基",
       "market_price": 28.4,
-      "quote_time": "13:30:00",
+      "quote_time": "10:03:53",
       "spread": -4.6,
       "premium": -13.94,
       "business": null,
@@ -18990,7 +18990,7 @@
       "listing_date": "2026-03-10",
       "underwriter": "台中銀",
       "market_price": 19.8,
-      "quote_time": "13:30:00",
+      "quote_time": "10:03:59",
       "spread": -8.2,
       "premium": -29.29,
       "business": null,
@@ -19032,7 +19032,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "35"
     },
     {
@@ -19047,7 +19047,7 @@
       "listing_date": "2026-03-06",
       "underwriter": "康和",
       "market_price": 13.15,
-      "quote_time": "13:30:00",
+      "quote_time": "09:59:13",
       "spread": -6.85,
       "premium": -34.25,
       "business": null,
@@ -19232,7 +19232,7 @@
       "listing_date": "2026-02-11",
       "underwriter": "台新",
       "market_price": 274.5,
-      "quote_time": "13:30:00",
+      "quote_time": "10:03:55",
       "spread": -41.5,
       "premium": -13.13,
       "business": null,
@@ -19445,7 +19445,7 @@
       "listing_date": "2026-02-10",
       "underwriter": "福邦",
       "market_price": 263.5,
-      "quote_time": "13:30:00",
+      "quote_time": "10:03:50",
       "spread": 136.5,
       "premium": 107.48,
       "business": null,
@@ -19683,7 +19683,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "31"
     },
     {
@@ -19698,7 +19698,7 @@
       "listing_date": "2026-02-10",
       "underwriter": "兆豐",
       "market_price": 13.7,
-      "quote_time": "13:30:00",
+      "quote_time": "10:03:56",
       "spread": -3.1,
       "premium": -18.45,
       "business": null,
@@ -19821,10 +19821,10 @@
       "offer_price": 50.0,
       "listing_date": "2026-02-10",
       "underwriter": "台新",
-      "market_price": 59.6,
-      "quote_time": "13:30:00",
-      "spread": 9.6,
-      "premium": 19.2,
+      "market_price": 59.5,
+      "quote_time": "09:51:48",
+      "spread": 9.5,
+      "premium": 19.0,
       "business": null,
       "industry": "生技醫療",
       "capital": 774092530.0,
@@ -20024,7 +20024,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "22"
     },
     {
@@ -20163,10 +20163,10 @@
       "offer_price": 20.4,
       "listing_date": "2026-02-03",
       "underwriter": "康和",
-      "market_price": 20.05,
-      "quote_time": "13:30:00",
-      "spread": -0.35,
-      "premium": -1.72,
+      "market_price": 20.8,
+      "quote_time": "09:53:35",
+      "spread": 0.4,
+      "premium": 1.96,
       "business": null,
       "industry": "建材營造",
       "capital": 510000000.0,
@@ -20294,10 +20294,10 @@
       "offer_price": 15.5,
       "listing_date": "2026-02-04",
       "underwriter": "兆豐",
-      "market_price": 9.77,
-      "quote_time": "13:30:00",
-      "spread": -5.73,
-      "premium": -36.97,
+      "market_price": 9.7,
+      "quote_time": "09:51:43",
+      "spread": -5.8,
+      "premium": -37.42,
       "business": null,
       "industry": "觀光餐旅",
       "capital": 1040962090.0,
@@ -20455,10 +20455,10 @@
       "offer_price": 48.0,
       "listing_date": "2026-02-02",
       "underwriter": "大",
-      "market_price": 70.0,
-      "quote_time": "13:30:00",
-      "spread": 22.0,
-      "premium": 45.83,
+      "market_price": 71.2,
+      "quote_time": "10:04:34",
+      "spread": 23.2,
+      "premium": 48.33,
       "business": null,
       "industry": "生技醫療",
       "capital": 361303040.0,
@@ -20498,7 +20498,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "22"
     },
     {
@@ -20513,7 +20513,7 @@
       "listing_date": "2026-02-03",
       "underwriter": "合庫",
       "market_price": 70.0,
-      "quote_time": "13:30:00",
+      "quote_time": "09:58:43",
       "spread": 10.0,
       "premium": 16.67,
       "business": null,
@@ -20751,7 +20751,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "22"
     },
     {
@@ -20766,7 +20766,7 @@
       "listing_date": "2026-01-29",
       "underwriter": "宏遠",
       "market_price": 100.5,
-      "quote_time": "13:30:00",
+      "quote_time": "10:03:52",
       "spread": 70.5,
       "premium": 235.0,
       "business": null,
@@ -20819,7 +20819,7 @@
       "listing_date": "2026-01-30",
       "underwriter": "富邦",
       "market_price": 11.2,
-      "quote_time": "13:30:00",
+      "quote_time": "10:03:54",
       "spread": -9.3,
       "premium": -45.37,
       "business": null,
@@ -21001,7 +21001,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "14"
     },
     {
@@ -21016,7 +21016,7 @@
       "listing_date": "2026-01-28",
       "underwriter": "大",
       "market_price": 218.5,
-      "quote_time": "13:30:00",
+      "quote_time": "10:03:43",
       "spread": 84.7,
       "premium": 63.3,
       "business": null,
@@ -21081,10 +21081,10 @@
       "offer_price": 22.0,
       "listing_date": "2026-01-29",
       "underwriter": "台新",
-      "market_price": 20.4,
-      "quote_time": "13:30:00",
-      "spread": -1.6,
-      "premium": -7.27,
+      "market_price": 20.55,
+      "quote_time": "10:02:57",
+      "spread": -1.45,
+      "premium": -6.59,
       "business": null,
       "industry": "觀光餐旅",
       "capital": 588616580.0,
@@ -21309,7 +21309,7 @@
       "listing_date": "2026-01-29",
       "underwriter": "富邦",
       "market_price": 41.75,
-      "quote_time": "13:30:00",
+      "quote_time": "09:58:12",
       "spread": -25.45,
       "premium": -37.87,
       "business": null,
@@ -21407,7 +21407,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "22"
     },
     {
@@ -21422,7 +21422,7 @@
       "listing_date": "2026-01-22",
       "underwriter": "福邦",
       "market_price": 38.75,
-      "quote_time": "13:30:00",
+      "quote_time": "09:55:13",
       "spread": -16.25,
       "premium": -29.55,
       "business": null,
@@ -21506,10 +21506,10 @@
       "offer_price": 60.0,
       "listing_date": "2026-01-22",
       "underwriter": "兆豐",
-      "market_price": 70.3,
-      "quote_time": "13:30:00",
-      "spread": 10.3,
-      "premium": 17.17,
+      "market_price": 77.3,
+      "quote_time": "10:03:40",
+      "spread": 17.3,
+      "premium": 28.83,
       "business": null,
       "industry": "半導體業",
       "capital": 310160000.0,
@@ -21654,7 +21654,7 @@
       "listing_date": "2026-01-22",
       "underwriter": "國泰",
       "market_price": 165.0,
-      "quote_time": "13:30:00",
+      "quote_time": "10:03:20",
       "spread": -23.0,
       "premium": -12.23,
       "business": null,
@@ -21706,7 +21706,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "06"
     },
     {
@@ -21721,7 +21721,7 @@
       "listing_date": "2026-01-23",
       "underwriter": "大",
       "market_price": 263.5,
-      "quote_time": "13:30:00",
+      "quote_time": "10:04:01",
       "spread": 132.5,
       "premium": 101.15,
       "business": null,
@@ -21891,7 +21891,7 @@
       "listing_date": "2026-01-22",
       "underwriter": "福邦",
       "market_price": 64.9,
-      "quote_time": "13:30:00",
+      "quote_time": "10:03:58",
       "spread": 6.9,
       "premium": 11.9,
       "business": null,
@@ -22094,7 +22094,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "21"
     },
     {
@@ -22109,7 +22109,7 @@
       "listing_date": "2026-01-21",
       "underwriter": "台新",
       "market_price": 10.1,
-      "quote_time": "13:30:00",
+      "quote_time": "10:03:12",
       "spread": -2.9,
       "premium": -22.31,
       "business": null,
@@ -22292,10 +22292,10 @@
       "offer_price": 40.0,
       "listing_date": "2026-01-16",
       "underwriter": "富邦",
-      "market_price": 28.4,
-      "quote_time": "13:30:00",
-      "spread": -11.6,
-      "premium": -29.0,
+      "market_price": 28.6,
+      "quote_time": "10:02:33",
+      "spread": -11.4,
+      "premium": -28.5,
       "business": null,
       "industry": "其他電子業",
       "capital": 884000000.0,
@@ -22382,7 +22382,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "31"
     },
     {
@@ -22397,7 +22397,7 @@
       "listing_date": "2026-01-16",
       "underwriter": "大",
       "market_price": 273.5,
-      "quote_time": "13:30:00",
+      "quote_time": "10:03:13",
       "spread": 148.5,
       "premium": 118.8,
       "business": null,
@@ -22455,7 +22455,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "28"
     },
     {
@@ -22470,7 +22470,7 @@
       "listing_date": "2026-01-16",
       "underwriter": "中國信託",
       "market_price": 670.0,
-      "quote_time": "13:30:00",
+      "quote_time": "10:04:01",
       "spread": 554.0,
       "premium": 477.59,
       "business": null,
@@ -22701,7 +22701,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "28"
     },
     {
@@ -22716,7 +22716,7 @@
       "listing_date": "2026-01-16",
       "underwriter": "福邦",
       "market_price": 41.55,
-      "quote_time": "13:30:00",
+      "quote_time": "10:03:58",
       "spread": 6.55,
       "premium": 18.71,
       "business": null,
@@ -22940,7 +22940,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "26"
     },
     {
@@ -22955,7 +22955,7 @@
       "listing_date": "2026-01-13",
       "underwriter": "台新",
       "market_price": 39.3,
-      "quote_time": "13:30:00",
+      "quote_time": "10:03:58",
       "spread": -270.7,
       "premium": -87.32,
       "business": null,
@@ -22997,7 +22997,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "profile_date": "1151208",
+      "profile_date": "1151209",
       "industry_code": "22"
     }
   ]
