@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 04:20:32 UTC+08:00",
+  "updated_at": "2026-12-11 04:22:05 UTC+08:00",
   "profiles": {
     "000104": {
       "name": "臺銀綜合證券股份有限公司",
@@ -22780,9 +22780,14 @@
       "shares_outstanding": 447972732.0,
       "auditor": "資誠聯合會計師事務所",
       "website": "http://www.yuantafutures.com.tw/",
-      "business": null,
+      "business": "期貨經紀、期貨自營、期貨顧問及槓桿交易商業務，提供國內外期貨與選擇權交易、研究分析及相關金融商品服務",
       "profile_date": "1151210",
-      "profile_source": "TPEx 上櫃公司基本資料"
+      "profile_source": "TPEx 上櫃公司基本資料",
+      "business_source": "元大期貨官方網站－營業內容與服務優勢",
+      "business_source_url": "https://www.yuantafutures.com.tw/companyprofile_02",
+      "business_source_type": "issuer_official_website",
+      "business_document_date": "",
+      "business_retrieved_at": "2026-12-11"
     },
     "6026": {
       "name": null,
@@ -23325,9 +23330,14 @@
       "shares_outstanding": 625305662.0,
       "auditor": "安永聯合會計師事務所",
       "website": "Http://www.waferworks.com",
-      "business": null,
+      "business": "半導體級拋光矽晶圓及半導體級磊晶圓之研發、製造與銷售",
       "profile_date": "1151210",
-      "profile_source": "TPEx 上櫃公司基本資料"
+      "profile_source": "TPEx 上櫃公司基本資料",
+      "business_source": "合晶科技官方網站－公司概況",
+      "business_source_url": "https://www.waferworks.com/tw/financial-information/company-overview",
+      "business_source_type": "issuer_official_website",
+      "business_document_date": "2025-12-23",
+      "business_retrieved_at": "2026-12-11"
     },
     "6185": {
       "name": null,
@@ -26409,9 +26419,14 @@
       "shares_outstanding": 25614500.0,
       "auditor": "資誠聯合會計師事務所",
       "website": "https://www.newsmart.com.tw/",
-      "business": null,
+      "business": "光學影像產品及服務之技術開發，涵蓋光學產品、車用電子、自動化設備、AI視覺檢測軟體、半導體檢測設備、系統整合及技術顧問服務",
       "profile_date": "1151210",
-      "profile_source": "TPEx 上櫃公司基本資料"
+      "profile_source": "TPEx 上櫃公司基本資料",
+      "business_source": "和亞智慧官方網站及114年度股東會年報",
+      "business_source_url": "https://newsmart.com.tw/wp-content/uploads/2025/09/%E5%92%8C%E4%BA%9E-114%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf",
+      "business_source_type": "issuer_official_annual_report",
+      "business_document_date": "2025",
+      "business_retrieved_at": "2026-12-11"
     },
     "7828": {
       "name": null,
