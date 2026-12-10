@@ -7,22 +7,31 @@
     "document_date": "2025-09-23",
     "verified_at": "2026-12-11"
   },
+  "7801": {
+    "code": "7801",
+    "business": "網路儲存裝置（NAS）設計，以及相關網路軟體、韌體、硬體與應用程式之研發及整合，提供私有雲儲存解決方案",
+    "source_name": "證券櫃檯買賣中心興櫃公司概況資料",
+    "source_type": "TPEx_emerging_company_profile",
+    "source_url": "https://www.tpex.org.tw/storage/emerging_register/2024/11/1731491929_18992_CH_7801.pdf",
+    "document_date": "2024-11",
+    "verified_at": "2026-12-11"
+  },
   "7843": {
     "code": "7843",
-    "business": "工業級資料儲存產品與技術開發，包括工業級SD／MicroSD記憶卡、SATA及PCIe／NVMe SSD等",
-    "source_name": "櫃買中心興櫃公司概況資料",
+    "business": "工業級儲存裝置與工業級動態隨機記憶體模組之研發、製造及銷售；產品包括工業級SD／Micro SD記憶卡、SATA及PCIe Gen3／Gen4 SSD與模組、DDR3／DDR4／DDR5工業級記憶體模組",
+    "source_name": "證券櫃檯買賣中心興櫃公司概況資料",
     "source_type": "TPEx_emerging_company_profile",
     "source_url": "https://www.tpex.org.tw/storage/emerging_register/2025/07/1751937478_14068_CH_7843.pdf",
-    "document_date": "2024-07",
+    "document_date": "2025-07",
     "verified_at": "2026-12-11"
   },
   "7861": {
     "code": "7861",
-    "business": "電腦、電子及通訊產品銷售，包括電子連接器、線束及其他相關產品",
-    "source_name": "臺灣證券交易所公開說明書摘要",
-    "source_type": "TWSE_prospectus_summary",
-    "source_url": "https://wwwc.twse.com.tw/staticFiles/news/news/tsecnews/8a8216d69e5dd6ae019e63103b7e0032.pdf",
-    "document_date": "2026-05-25",
+    "business": "各式電腦、電子及通訊產品相關電子連接器與零組件之研發、設計、製造及銷售",
+    "source_name": "證券櫃檯買賣中心興櫃公司概況資料",
+    "source_type": "TPEx_emerging_company_profile",
+    "source_url": "https://www.tpex.org.tw/storage/emerging_register/2025/11/1762150325_10988_CH_7861.pdf",
+    "document_date": "2025-11",
     "verified_at": "2026-12-11"
   },
   "7869": {
@@ -49,6 +58,15 @@
     "source_type": "TWSE_prospectus_summary",
     "source_url": "https://wwwc.twse.com.tw/staticFiles/news/news/tsecnews/8a8216d69dbea9fd019dd893f3d400ba.pdf",
     "document_date": "2026-04-29",
+    "verified_at": "2026-12-11"
+  },
+  "7881": {
+    "code": "7881",
+    "business": "眼科醫療設備及耗材代理經銷、銷售與租賃，主要包括人工水晶體、飛秒雷射白內障手術設備、眼科診斷及手術設備、屈光雷射設備，並提供屈光中心規劃與營運服務",
+    "source_name": "證券櫃檯買賣中心興櫃公司概況資料",
+    "source_type": "TPEx_emerging_company_profile",
+    "source_url": "https://www.tpex.org.tw/storage/emerging_register/2025/11/1763464236_CH_7881.pdf",
+    "document_date": "2025-11",
     "verified_at": "2026-12-11"
   },
   "7889": {
