@@ -1,4 +1,13 @@
 {
+  "6467": {
+    "code": "6467",
+    "business": "新劑型藥物開發，運用透皮及透黏膜藥物傳輸平台技術，開發貼片、口溶膜與口頰溶膜等創新藥品",
+    "source_name": "證券櫃檯買賣中心興櫃公司概況資料（泰合生技藥品）",
+    "source_type": "TPEx_emerging_company_profile",
+    "source_url": "https://www.tpex.org.tw/storage/emerging_register/2024/12/1734573859_20768_CH_6467.pdf",
+    "document_date": "2024-12",
+    "verified_at": "2026-12-11"
+  },
   "6599": {
     "code": "6599",
     "business": "端點銷售系統（POS）、自助服務機（Kiosk）、工業電腦及商用顯示器等商用運算設備之設計、製造與銷售",
@@ -24,6 +33,15 @@
     "source_type": "TPEx_emerging_company_profile",
     "source_url": "https://www.tpex.org.tw/storage/emerging_register/2024/01/1704961744_13992_CH_6938.pdf",
     "document_date": "2024-01",
+    "verified_at": "2026-12-11"
+  },
+  "7710": {
+    "code": "7710",
+    "business": "工業電腦主機板、嵌入式工業電腦系統及工業級強固邊緣 AIoT 系統平台之研發、設計與銷售，應用於智慧零售、工業自動化、機器人、博弈娛樂及影像監控",
+    "source_name": "證券櫃檯買賣中心興櫃公司概況資料（東擎科技）",
+    "source_type": "TPEx_emerging_company_profile",
+    "source_url": "https://www.tpex.org.tw/storage/emerging_register/2025/10/1760518319_9192_CH_7710.pdf",
+    "document_date": "2025-10",
     "verified_at": "2026-12-11"
   },
   "7762": {
