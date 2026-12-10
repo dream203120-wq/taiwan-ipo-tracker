@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 03:22:26 UTC+08:00",
+  "updated_at": "2026-12-11 03:23:51 UTC+08:00",
   "source": "公開申購承銷價：TWSE；上市收盤行情：TWSE OpenAPI；上櫃及興櫃行情：TPEx OpenAPI；主要經營業務及基本面：公開資訊觀測站／TWSE／TPEx",
   "items": [
     {
@@ -381,7 +381,7 @@
       "quote_status": null,
       "spread": null,
       "premium": null,
-      "business": "工業級資料儲存產品與技術開發，包括工業級SD／MicroSD記憶卡、SATA及PCIe／NVMe SSD等",
+      "business": "工業級儲存裝置與工業級動態隨機記憶體模組之研發、製造及銷售；產品包括工業級SD／Micro SD記憶卡、SATA及PCIe Gen3／Gen4 SSD與模組、DDR3／DDR4／DDR5工業級記憶體模組",
       "industry": "半導體業",
       "capital": 334400000.0,
       "auditor": "安永聯合會計師事務所",
@@ -416,11 +416,11 @@
         "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "business_source": "櫃買中心興櫃公司概況資料",
+      "business_source": "證券櫃檯買賣中心興櫃公司概況資料",
       "business_source_url": "https://www.tpex.org.tw/storage/emerging_register/2025/07/1751937478_14068_CH_7843.pdf",
       "business_source_type": "TPEx_emerging_company_profile",
       "business_retrieved_at": "2026-12-11",
-      "business_document_date": "2024-07",
+      "business_document_date": "2025-07",
       "website": "http://www.embestor.com",
       "profile_date": "1151210",
       "industry_code": "24"
@@ -837,7 +837,7 @@
       "quote_status": null,
       "spread": null,
       "premium": null,
-      "business": "電腦、電子及通訊產品銷售，包括電子連接器、線束及其他相關產品",
+      "business": "各式電腦、電子及通訊產品相關電子連接器與零組件之研發、設計、製造及銷售",
       "industry": "電子零組件業",
       "capital": 646000000.0,
       "auditor": "安侯建業聯合會計師事務所",
@@ -872,11 +872,11 @@
         "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
-      "business_source": "臺灣證券交易所公開說明書摘要",
-      "business_source_url": "https://wwwc.twse.com.tw/staticFiles/news/news/tsecnews/8a8216d69e5dd6ae019e63103b7e0032.pdf",
-      "business_source_type": "TWSE_prospectus_summary",
+      "business_source": "證券櫃檯買賣中心興櫃公司概況資料",
+      "business_source_url": "https://www.tpex.org.tw/storage/emerging_register/2025/11/1762150325_10988_CH_7861.pdf",
+      "business_source_type": "TPEx_emerging_company_profile",
       "business_retrieved_at": "2026-12-11",
-      "business_document_date": "2026-05-25",
+      "business_document_date": "2025-11",
       "website": "www.bellwether-corp.com",
       "profile_date": "1151210",
       "industry_code": "28"

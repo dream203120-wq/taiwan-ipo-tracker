@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 03:21:56 UTC+08:00",
+  "updated_at": "2026-12-11 03:23:32 UTC+08:00",
   "profiles": {
     "000104": {
       "name": "臺銀綜合證券股份有限公司",
@@ -30729,13 +30729,13 @@
       "shares_outstanding": 33440000.0,
       "auditor": "安永聯合會計師事務所",
       "website": "http://www.embestor.com",
-      "business": "工業級資料儲存產品與技術開發，包括工業級SD／MicroSD記憶卡、SATA及PCIe／NVMe SSD等",
+      "business": "工業級儲存裝置與工業級動態隨機記憶體模組之研發、製造及銷售；產品包括工業級SD／Micro SD記憶卡、SATA及PCIe Gen3／Gen4 SSD與模組、DDR3／DDR4／DDR5工業級記憶體模組",
       "profile_date": "1151210",
       "profile_source": "TPEx 興櫃公司基本資料",
-      "business_source": "櫃買中心興櫃公司概況資料",
+      "business_source": "證券櫃檯買賣中心興櫃公司概況資料",
       "business_source_url": "https://www.tpex.org.tw/storage/emerging_register/2025/07/1751937478_14068_CH_7843.pdf",
       "business_source_type": "TPEx_emerging_company_profile",
-      "business_document_date": "2024-07",
+      "business_document_date": "2025-07",
       "business_retrieved_at": "2026-12-11"
     },
     "7846": {
@@ -30878,13 +30878,13 @@
       "shares_outstanding": 64600000.0,
       "auditor": "安侯建業聯合會計師事務所",
       "website": "www.bellwether-corp.com",
-      "business": "電腦、電子及通訊產品銷售，包括電子連接器、線束及其他相關產品",
+      "business": "各式電腦、電子及通訊產品相關電子連接器與零組件之研發、設計、製造及銷售",
       "profile_date": "1151210",
       "profile_source": "TPEx 興櫃公司基本資料",
-      "business_source": "臺灣證券交易所公開說明書摘要",
-      "business_source_url": "https://wwwc.twse.com.tw/staticFiles/news/news/tsecnews/8a8216d69e5dd6ae019e63103b7e0032.pdf",
-      "business_source_type": "TWSE_prospectus_summary",
-      "business_document_date": "2026-05-25",
+      "business_source": "證券櫃檯買賣中心興櫃公司概況資料",
+      "business_source_url": "https://www.tpex.org.tw/storage/emerging_register/2025/11/1762150325_10988_CH_7861.pdf",
+      "business_source_type": "TPEx_emerging_company_profile",
+      "business_document_date": "2025-11",
       "business_retrieved_at": "2026-12-11"
     },
     "7862": {
