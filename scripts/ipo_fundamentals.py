@@ -299,13 +299,14 @@ def fetch_mops_business(session, items, cache, max_requests=220):
     obtained = 0
     empty = 0
     errors = 0
-    for code in codes:
+    consecutive_errors = 0
+    for index, code in enumerate(codes):
         key = f"mops_business:{code}"
         state = processed.get(key) or {}
         if state.get("status") == "ok" and profiles.get(code, {}).get("business"):
             continue
         # Recheck legacy empty results once after the MOPS parser/source update.
-        if state.get("parser_version") == 3 and state.get("status") in ("empty", "retry") and recent_attempt(processed, key, days=3):
+        if state.get("parser_version") == 4 and state.get("status") in ("empty", "retry") and recent_attempt(processed, key, days=7):
             continue
         if requests_used >= max_requests:
             cache_write(cache)
@@ -352,28 +353,46 @@ def fetch_mops_business(session, items, cache, max_requests=220):
                 profile["business_retrieved_at"] = now
                 processed[key] = {
                     "status": "ok",
-                    "parser_version": 3,
+                    "parser_version": 4,
                     "attempted_at": now,
                     "chars": len(business)
                 }
                 obtained += 1
+                consecutive_errors = 0
             else:
                 processed[key] = {
                     "status": "empty",
-                    "parser_version": 2,
+                    "parser_version": 4,
                     "attempted_at": now,
                     "reason": "公司基本資料頁未找到主要經營業務欄位"
                 }
                 empty += 1
+                consecutive_errors = 0
         except Exception as exc:
             errors += 1
+            consecutive_errors += 1
+            attempted_at = datetime.now(TZ).isoformat(timespec="seconds")
             processed[key] = {
                 "status": "retry",
-                "parser_version": 2,
-                "attempted_at": datetime.now(TZ).isoformat(timespec="seconds"),
+                "parser_version": 4,
+                "attempted_at": attempted_at,
                 "error": str(exc)[:240]
             }
             print(f"[fundamentals] MOPS business unavailable {code}: {exc}")
+            if consecutive_errors >= 3:
+                for pending_code in codes[index + 1:]:
+                    pending_key = f"mops_business:{pending_code}"
+                    pending_state = processed.get(pending_key) or {}
+                    if pending_state.get("status") == "ok" and profiles.get(pending_code, {}).get("business"):
+                        continue
+                    processed[pending_key] = {
+                        "status": "retry",
+                        "parser_version": 4,
+                        "attempted_at": attempted_at,
+                        "error": "MOPS 連續 3 次連線失敗，暫停本輪剩餘查詢；7 天後再試"
+                    }
+                print(f"[fundamentals] MOPS business circuit breaker: stopped after 3 consecutive errors; deferred {len(codes) - index - 1} symbols")
+                break
 
         requests_used += 1
         if requests_used % 10 == 0:
