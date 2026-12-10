@@ -17,12 +17,40 @@
     "document_date": "",
     "verified_at": "2026-12-11"
   },
+  "2313": {
+    "code": "2313",
+    "business": "印刷電路板（PCB）之研發、設計、製造與銷售，產品涵蓋單雙面、多層板及高精密印刷電路板，並提供軟板及相關電子組裝服務",
+    "source_name": "華通電腦官方網站－公司簡介",
+    "source_type": "issuer_official_website",
+    "source_url": "https://www.compeq.com.tw/about01_1.php",
+    "document_date": "",
+    "verified_at": "2026-12-11"
+  },
   "2414": {
     "code": "2414",
     "business": "資訊產品及服務之提供，包含資訊設備與軟硬體產品代理經銷，以及企業資訊應用相關產品與服務",
     "source_name": "精技電腦官方網站－公司沿革與業務介紹",
     "source_type": "issuer_official_website",
     "source_url": "https://www.unitech.com.tw/about.aspx",
+    "document_date": "",
+    "verified_at": "2026-12-11"
+  },
+  "3028": {
+    "code": "3028",
+    "business": "半導體零組件及電子產品代理經銷，產品涵蓋積體電路、電晶體、二極體、功率模組、記憶卡及3C商品，並提供技術支援、參考設計與整體解決方案",
+    "source_name": "增你強官方網站－公司簡介及2024永續報告書",
+    "source_type": "issuer_official_website",
+    "source_url": "https://www.zenitron.com.tw/public/index.php/tw/about/overview",
+    "supporting_source_url": "https://www.zenitron.com.tw/upload/2025_08_27/2_20250827171828swmonlBDu0.pdf",
+    "document_date": "2025-08",
+    "verified_at": "2026-12-11"
+  },
+  "3234": {
+    "code": "3234",
+    "business": "光通訊及光電元件之研發、製造與銷售，產品涵蓋雷射發射元件、光接收元件、光收發次模組及光纖通訊相關產品，並提供客製化 OEM／ODM 服務",
+    "source_name": "光環科技官方網站－產品與應用",
+    "source_type": "issuer_official_website",
+    "source_url": "https://www.truelight.com.tw/",
     "document_date": "",
     "verified_at": "2026-12-11"
   },
@@ -50,6 +78,15 @@
     "website": "http://www.genovate-bio.com",
     "profile_date": "2026-06-01",
     "profile_source": "經濟部商業發展署商工登記公示資料"
+  },
+  "4541": {
+    "code": "4541",
+    "business": "航太及精密機械零組件之精密製造，專精於高精度超合金加工與特殊製程，提供製程開發、精密加工及整合性製造服務",
+    "source_name": "晟田科技官方網站－公司介紹及核心能力",
+    "source_type": "issuer_official_website",
+    "source_url": "https://www.maicl.com/",
+    "document_date": "",
+    "verified_at": "2026-12-11"
   },
   "6129": {
     "code": "6129",
