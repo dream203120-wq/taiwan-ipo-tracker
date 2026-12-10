@@ -17,6 +17,15 @@
     "document_date": "2026-11-02",
     "verified_at": "2026-12-11"
   },
+  "1586": {
+    "code": "1586",
+    "business": "精密沖壓及精沖金屬零件之研發、製造與銷售，產品應用於電腦硬碟、汽車、手機電池殼及自行車等產業，並提供模具加工服務",
+    "source_name": "和勤精機官方網站－公司簡介及產品應用",
+    "source_type": "issuer_official_website",
+    "source_url": "https://www.cftc-hc.com.tw/",
+    "document_date": "",
+    "verified_at": "2026-12-11"
+  },
   "1711": {
     "code": "1711",
     "business": "高科技化學品之研發、生產與銷售，產品涵蓋色料化學品、特用化學品、碳粉產品、電子化學品及醫藥化學品",
@@ -33,6 +42,15 @@
     "source_type": "issuer_sustainability_report",
     "source_url": "https://www.eternal.com.tw/Docs/Upload/WC2025081100002/%E9%95%B7%E8%88%882024%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8%E4%B8%8A%E5%82%B3%E6%AA%94.pdf",
     "document_date": "2024",
+    "verified_at": "2026-12-11"
+  },
+  "2237": {
+    "code": "2237",
+    "business": "電動商用車之研發、整車整合設計與製造，產品以電動巴士及相關車輛為主，並提供動力管理、充電與維修服務",
+    "source_name": "華德動能官方網站－公司簡介",
+    "source_type": "issuer_official_website",
+    "source_url": "https://www.racev.com/zh-TW/about/info",
+    "document_date": "",
     "verified_at": "2026-12-11"
   },
   "2249": {
@@ -122,6 +140,16 @@
     "document_date": "2025-08",
     "verified_at": "2026-12-11"
   },
+  "3149": {
+    "code": "3149",
+    "business": "光電玻璃及高科技玻璃之精密加工，製程涵蓋切割、拋光、薄化、強化、精密鍍膜與3D成型，應用於消費電子、車用及建築領域",
+    "source_name": "正達國際光電官方網站－公司簡介及主要產品",
+    "source_type": "issuer_official_website",
+    "source_url": "https://www.gtoc.com.tw/webc/html/about/index.aspx?nav=1",
+    "supporting_source_url": "https://www.gtoc.com.tw/webc/html/investor/index.aspx?nav=6",
+    "document_date": "",
+    "verified_at": "2026-12-11"
+  },
   "3234": {
     "code": "3234",
     "business": "光通訊及光電元件之研發、製造與銷售，產品涵蓋雷射發射元件、光接收元件、光收發次模組及光纖通訊相關產品，並提供客製化 OEM／ODM 服務",
@@ -167,6 +195,15 @@
     "document_date": "",
     "verified_at": "2026-12-11"
   },
+  "3709": {
+    "code": "3709",
+    "business": "多元化投資控股及企業併購整合，透過子公司經營電子通路與相關產業，並尋求跨產業投資及企業轉型機會",
+    "source_name": "鑫聯大投資控股官方網站－公司介紹",
+    "source_type": "issuer_official_website",
+    "source_url": "https://www.trigoldholdings.com/infoProfile",
+    "document_date": "",
+    "verified_at": "2026-12-11"
+  },
   "4130": {
     "code": "4130",
     "business": "特色學名藥研發、藥品製造與代工，並提供新藥開發技術服務及臨床試驗服務",
@@ -202,6 +239,15 @@
     "document_date": "2016 (約)",
     "verified_at": "2026-12-11",
     "source_note": "此為公司歷史簡介型錄，業務現況仍應以最新公司年報或公開說明書為準。"
+  },
+  "4749": {
+    "code": "4749",
+    "business": "半導體及顯示器製程用特用化學材料之研發、合成、純化、配方設計與製造，涵蓋先進製程、先進封裝及光學材料",
+    "source_name": "新應材官方網站－公司簡介及產品應用",
+    "source_type": "issuer_official_website",
+    "source_url": "https://www.aemc.com.tw/about/14/",
+    "document_date": "",
+    "verified_at": "2026-12-11"
   },
   "4764": {
     "code": "4764",
@@ -453,6 +499,16 @@
     "document_date": "",
     "verified_at": "2026-12-11"
   },
+  "7855": {
+    "code": "7855",
+    "business": "汽車長期與短期租賃、企業車隊及用車管理、共享移動服務，並經營中古車流通、汽車保修與相關後市場服務",
+    "source_name": "和運租車官方網站－公司簡介及服務項目",
+    "source_type": "issuer_official_website",
+    "source_url": "https://www.hotaileasing.com.tw/company.htm",
+    "supporting_source_url": "https://www.hotaileasing.com.tw/news-detail19-119.htm",
+    "document_date": "2026-08-11",
+    "verified_at": "2026-12-11"
+  },
   "7856": {
     "code": "7856",
     "business": "半導體測試及檢測設備、探針卡與相關零組件之研發及製造，並提供設備銷售、安裝、製程開發、技術支援及客製化工程服務",
@@ -578,6 +634,15 @@
     "source_type": "issuer_official_website",
     "source_url": "https://www.chiphope.com/about",
     "document_date": "",
+    "verified_at": "2026-12-11"
+  },
+  "8112": {
+    "code": "8112",
+    "business": "電子零組件及半導體相關產品之代理經銷與供應鏈服務",
+    "source_name": "臺灣證券交易所個股資訊－至上電子公司基本資料",
+    "source_type": "TWSE_company_profile",
+    "source_url": "https://www.twse.com.tw/pdf/ch/8112_ch.pdf",
+    "document_date": "2026-11-02",
     "verified_at": "2026-12-11"
   },
   "8421": {
