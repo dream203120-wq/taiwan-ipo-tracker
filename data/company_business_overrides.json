@@ -25,12 +25,39 @@
     "document_date": "2026-05-25",
     "verified_at": "2026-12-11"
   },
+  "7869": {
+    "code": "7869",
+    "business": "配電盤設備研發、製造及銷售，並提供智能配電系統整合、電力監測與設計安裝服務",
+    "source_name": "櫃買中心興櫃公司概況資料",
+    "source_type": "TPEx_emerging_company_profile",
+    "source_url": "https://www.tpex.org.tw/storage/emerging_register/2025/12/1765338199_CH_7869.pdf",
+    "document_date": "2025-12",
+    "verified_at": "2026-12-11"
+  },
+  "7872": {
+    "code": "7872",
+    "business": "電源管理IC之設計、研發及銷售，產品包括線性穩壓器、PWM控制器、電池保護及驅動器IC等",
+    "source_name": "櫃買中心興櫃公司概況資料",
+    "source_type": "TPEx_emerging_company_profile",
+    "source_url": "https://www.tpex.org.tw/storage/emerging_register/2025/12/1765413976_CH_7872.pdf",
+    "document_date": "2025-12",
+    "verified_at": "2026-12-11"
+  },
   "7874": {
     "code": "7874",
     "business": "寵物潔牙骨及機能性點心",
     "source_type": "TWSE_prospectus_summary",
     "source_url": "https://wwwc.twse.com.tw/staticFiles/news/news/tsecnews/8a8216d69dbea9fd019dd893f3d400ba.pdf",
     "document_date": "2026-04-29",
+    "verified_at": "2026-12-11"
+  },
+  "7889": {
+    "code": "7889",
+    "business": "保健食品研發、銷售及品牌經營，並經營寵物食品、用品等相關產品",
+    "source_name": "櫃買中心興櫃公司概況資料",
+    "source_type": "TPEx_emerging_company_profile",
+    "source_url": "https://www.tpex.org.tw/storage/emerging_register/2025/12/1767058088_CH_7889.pdf",
+    "document_date": "2025-12",
     "verified_at": "2026-12-11"
   },
   "7901": {
