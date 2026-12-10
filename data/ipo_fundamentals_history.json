@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 03:36:12 UTC+08:00",
+  "updated_at": "2026-12-11 03:37:50 UTC+08:00",
   "profiles": {
     "000104": {
       "name": "臺銀綜合證券股份有限公司",
@@ -32275,7 +32275,13 @@
       "business_source_url": "https://www.ida.gov.tw/ctlr?PRO=filepath.DownloadFile&f=executive&id=20098&t=f",
       "business_source_type": "government_official_industry_profile",
       "business_document_date": "2025-06-12",
-      "business_retrieved_at": "2026-12-11"
+      "business_retrieved_at": "2026-12-11",
+      "industry": "生技醫療",
+      "industry_code": "22",
+      "capital": 1378875300,
+      "shares_outstanding": 137887530,
+      "website": "http://www.genovate-bio.com",
+      "profile_date": "2026-06-01"
     }
   },
   "eps": {

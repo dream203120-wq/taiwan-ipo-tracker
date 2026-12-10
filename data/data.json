@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 03:36:31 UTC+08:00",
+  "updated_at": "2026-12-11 03:38:16 UTC+08:00",
   "source": "公開申購承銷價：TWSE；上市收盤行情：TWSE OpenAPI；上櫃及興櫃行情：TPEx OpenAPI；主要經營業務及基本面：公開資訊觀測站／TWSE／TPEx",
   "items": [
     {
@@ -21179,8 +21179,8 @@
       "spread": null,
       "premium": null,
       "business": "特色學名藥研發、藥品製造與代工，並提供新藥開發技術服務及臨床試驗服務",
-      "industry": null,
-      "capital": null,
+      "industry": "生技醫療",
+      "capital": 1378875300,
       "auditor": null,
       "dividends": [
         {
@@ -21291,7 +21291,10 @@
       "business_source_url": "https://www.ida.gov.tw/ctlr?PRO=filepath.DownloadFile&f=executive&id=20098&t=f",
       "business_source_type": "government_official_industry_profile",
       "business_retrieved_at": "2026-12-11",
-      "business_document_date": "2025-06-12"
+      "business_document_date": "2025-06-12",
+      "website": "http://www.genovate-bio.com",
+      "profile_date": "2026-06-01",
+      "industry_code": "22"
     },
     {
       "draw_date": "2026-01-28",
