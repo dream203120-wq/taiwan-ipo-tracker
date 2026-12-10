@@ -117,6 +117,17 @@
     "document_date": "",
     "verified_at": "2026-12-11"
   },
+  "4565": {
+    "code": "4565",
+    "business": "客用及貨用電梯、電扶梯、汽車昇降梯、防爆電梯、無塵電梯、無機房電梯與自動輸送機等設備之設計、製造、買賣、安裝、修繕及保養，另涵蓋高低壓配電盤及自動門等設備",
+    "source_name": "宏偉電機公司簡介資料（公司產品與業務介紹；歷史公司型錄）",
+    "source_type": "issuer_company_brochure_archived",
+    "source_url": "https://archive.ncafroc.org.tw/upload/result/15841-B1001/15841-B1001_%E6%96%87%E5%AE%A3%E5%93%81_%E7%AF%80%E7%9B%AE%E5%96%AE.pdf",
+    "supporting_source_url": "https://findbiz.nat.gov.tw/fts/company/35945095",
+    "document_date": "2016 (約)",
+    "verified_at": "2026-12-11",
+    "source_note": "此為公司歷史簡介型錄，業務現況仍應以最新公司年報或公開說明書為準。"
+  },
   "6129": {
     "code": "6129",
     "business": "專業 IC 設計，產品涵蓋顯示器驅動 IC、LED 照明驅動 IC、馬達驅動 IC、多媒體語音 IC、射頻 IC、客製化 IC 及微控制器等",
