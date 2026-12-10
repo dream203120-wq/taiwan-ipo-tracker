@@ -349,6 +349,15 @@
     "document_date": "2025-08",
     "verified_at": "2026-12-11"
   },
+  "6023": {
+    "code": "6023",
+    "business": "期貨經紀、期貨自營、期貨顧問及槓桿交易商業務，提供國內外期貨與選擇權交易、研究分析及相關金融商品服務",
+    "source_name": "元大期貨官方網站－營業內容與服務優勢",
+    "source_type": "issuer_official_website",
+    "source_url": "https://www.yuantafutures.com.tw/companyprofile_02",
+    "document_date": "",
+    "verified_at": "2026-12-11"
+  },
   "6129": {
     "code": "6129",
     "business": "專業 IC 設計，產品涵蓋顯示器驅動 IC、LED 照明驅動 IC、馬達驅動 IC、多媒體語音 IC、射頻 IC、客製化 IC 及微控制器等",
@@ -356,6 +365,15 @@
     "source_type": "issuer_official_website",
     "source_url": "https://www.princeton.com.tw/%E9%97%9C%E6%96%BC%E6%99%AE%E8%AA%A0/%E7%B0%A1%E4%BB%8B%E8%88%87%E7%B6%93%E7%87%9F%E7%AD%96%E7%95%A5",
     "document_date": "",
+    "verified_at": "2026-12-11"
+  },
+  "6182": {
+    "code": "6182",
+    "business": "半導體級拋光矽晶圓及半導體級磊晶圓之研發、製造與銷售",
+    "source_name": "合晶科技官方網站－公司概況",
+    "source_type": "issuer_official_website",
+    "source_url": "https://www.waferworks.com/tw/financial-information/company-overview",
+    "document_date": "2025-12-23",
     "verified_at": "2026-12-11"
   },
   "6186": {
@@ -587,6 +605,15 @@
     "source_type": "issuer_official_website",
     "source_url": "https://www.biohorien.com/list/cate-125777.htm",
     "document_date": "",
+    "verified_at": "2026-12-11"
+  },
+  "7825": {
+    "code": "7825",
+    "business": "光學影像產品及服務之技術開發，涵蓋光學產品、車用電子、自動化設備、AI視覺檢測軟體、半導體檢測設備、系統整合及技術顧問服務",
+    "source_name": "和亞智慧官方網站及114年度股東會年報",
+    "source_type": "issuer_official_annual_report",
+    "source_url": "https://newsmart.com.tw/wp-content/uploads/2025/09/%E5%92%8C%E4%BA%9E-114%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf",
+    "document_date": "2025",
     "verified_at": "2026-12-11"
   },
   "7843": {
