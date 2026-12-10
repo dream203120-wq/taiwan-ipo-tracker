@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 03:45:49 UTC+08:00",
+  "updated_at": "2026-12-11 03:50:31 UTC+08:00",
   "source": "公開申購承銷價：TWSE；上市收盤行情：TWSE OpenAPI；上櫃及興櫃行情：TPEx OpenAPI；主要經營業務及基本面：公開資訊觀測站／TWSE／TPEx",
   "items": [
     {
@@ -5590,7 +5590,7 @@
       "quote_status": "收盤價",
       "spread": 33.5,
       "premium": 24.28,
-      "business": null,
+      "business": "自動化設備系統及其零組件、工業控制與自動化軟體之設計、開發、製造及銷售，並提供整廠自動化規劃、系統整合、安裝與技術服務",
       "industry": "其他電子業",
       "capital": 2292618860.0,
       "auditor": "勤業眾信聯合會計師事務所",
@@ -5818,6 +5818,10 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "盟立自動化官方網站及公司章程",
+      "business_source_url": "https://www.mirle.com.tw/",
+      "business_source_type": "issuer_official_website_and_corporate_charter",
+      "business_retrieved_at": "2026-12-11",
       "website": "http://www.mirle.com.tw",
       "profile_date": "1151209",
       "industry_code": "31"
@@ -6571,7 +6575,7 @@
       "quote_status": "收盤價",
       "spread": 2.9,
       "premium": 3.54,
-      "business": null,
+      "business": "矽磊晶及化合物半導體磊晶晶圓材料之研究、開發、生產製造與銷售",
       "industry": "半導體業",
       "capital": 2955418040.0,
       "auditor": "資誠聯合會計師事務所",
@@ -6764,6 +6768,11 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "臺灣證券交易所個股資訊－嘉晶電子公司基本資料",
+      "business_source_url": "https://www.twse.com.tw/pdf/ch/3016_ch.pdf",
+      "business_source_type": "TWSE_company_profile",
+      "business_retrieved_at": "2026-12-11",
+      "business_document_date": "2026-05-12",
       "website": "www.epi.episil.com",
       "profile_date": "1151209",
       "industry_code": "24"
@@ -7165,7 +7174,7 @@
       "quote_status": "收盤價",
       "spread": 1.9,
       "premium": 6.67,
-      "business": null,
+      "business": "住宅及商用不動產之開發、興建與銷售，並提供建築規劃及相關售後服務",
       "industry": "建材營造",
       "capital": 2269075980.0,
       "auditor": "資誠聯合會計師事務所",
@@ -7360,6 +7369,10 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "新潤興業官方網站－公司介紹及建築產品資訊",
+      "business_source_url": "https://www.shinruenn.com/about_us",
+      "business_source_type": "issuer_official_website",
+      "business_retrieved_at": "2026-12-11",
       "website": "http://www.shinruenn.com",
       "profile_date": "1151210",
       "industry_code": "14"
@@ -7385,7 +7398,7 @@
       "quote_status": "收盤價",
       "spread": -1.95,
       "premium": -6.77,
-      "business": null,
+      "business": "專業創業投資及股權投資業務，聚焦高科技、航太、新能源車、生技醫材、民生消費及傳統產業，並提供企業投資、策略合作與資源整合服務",
       "industry": "其他",
       "capital": 2026062500.0,
       "auditor": "資誠聯合會計師事務所",
@@ -7426,6 +7439,10 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "能率亞洲資本官方網站－公司簡介",
+      "business_source_url": "https://www.abicoasia.com.tw/about.php",
+      "business_source_type": "issuer_official_website",
+      "business_retrieved_at": "2026-12-11",
       "website": "https://www.abicoasia.com.tw/",
       "profile_date": "1151210",
       "industry_code": "20"
@@ -7632,7 +7649,7 @@
       "quote_status": "收盤價",
       "spread": -78.2,
       "premium": -46.27,
-      "business": null,
+      "business": "精密化學品及化學添加劑之研發、製造與銷售，並拓展生技醫學產品及高階LED封裝配方等應用",
       "industry": "化學工業",
       "capital": 915420620.0,
       "auditor": "勤業眾信聯合會計師事務所",
@@ -7771,6 +7788,10 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "雙鍵化工官方網站－公司簡介",
+      "business_source_url": "https://www.dbc.com.tw/tw/about.php",
+      "business_source_type": "issuer_official_website",
+      "business_retrieved_at": "2026-12-11",
       "website": "http://www.dbc.com.tw/",
       "profile_date": "1151209",
       "industry_code": "21"
@@ -7796,7 +7817,7 @@
       "quote_status": "收盤價",
       "spread": -3.25,
       "premium": -23.21,
-      "business": null,
+      "business": "高低壓配電盤、自動控制盤、馬達起動盤及試驗儀器之設計、製造、安裝與買賣，並從事電力、太陽能及水管系統工程之設計與承包",
       "industry": "電機機械",
       "capital": 2028498270.0,
       "auditor": "正風聯合會計師事務所",
@@ -7947,6 +7968,11 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "臺灣證券交易所個股資訊－樂事綠能公司基本資料",
+      "business_source_url": "https://www.twse.com.tw/pdf/ch/1529_ch.pdf",
+      "business_source_type": "TWSE_company_profile",
+      "business_retrieved_at": "2026-12-11",
+      "business_document_date": "2026-11-02",
       "website": "http://www.luxe.com.tw",
       "profile_date": "1151209",
       "industry_code": "05"
@@ -8757,7 +8783,7 @@
       "quote_status": "收盤價",
       "spread": 2.95,
       "premium": 26.82,
-      "business": null,
+      "business": "收縮套標貼標設備之研發與製造，並生產收縮膜、客製化收縮標籤、複合膜及軟性包裝產品，提供包裝設備與包裝材料整合方案",
       "industry": "其他",
       "capital": 638171400.0,
       "auditor": "資誠聯合會計師事務所",
@@ -8901,6 +8927,10 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "旭源包裝科技官方網站－公司介紹及產品服務",
+      "business_source_url": "https://www.xuyuanpack.com.tw/",
+      "business_source_type": "issuer_official_website",
+      "business_retrieved_at": "2026-12-11",
       "website": "www.xuyuanpack.com",
       "profile_date": "1151210",
       "industry_code": "20"
@@ -9181,7 +9211,7 @@
       "quote_status": "收盤價",
       "spread": -13.2,
       "premium": -17.14,
-      "business": null,
+      "business": "特殊應用積體電路（ASIC）、系統單晶片（SoC）及矽智財（IP）之設計服務，並提供相關軟硬體整合解決方案",
       "industry": "半導體業",
       "capital": 1087325660.0,
       "auditor": "安永聯合會計師事務所",
@@ -9396,6 +9426,10 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "安國國際官方網站－關於安國及公司簡介",
+      "business_source_url": "https://www.alcormicro.com/zh-tw/about/",
+      "business_source_type": "issuer_official_website",
+      "business_retrieved_at": "2026-12-11",
       "website": "www.alcormicro.com",
       "profile_date": "1151210",
       "industry_code": "24"
@@ -9619,7 +9653,7 @@
       "quote_status": "收盤價",
       "spread": -5.6,
       "premium": -16.47,
-      "business": null,
+      "business": "以專案開發及臨床研究為核心之新藥研發，聚焦小分子抗癌新藥之探索、臨床試驗及授權合作",
       "industry": "生技醫療",
       "capital": 1149036200.0,
       "auditor": "資誠聯合會計師事務所",
@@ -9706,6 +9740,11 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "生華生物官方網站－公司介紹；2025股東常會議事手冊",
+      "business_source_url": "https://www.senhwabio.com/tw/pages/about",
+      "business_source_type": "issuer_official_website_and_shareholders_meeting_handbook",
+      "business_retrieved_at": "2026-12-11",
+      "business_document_date": "2025-06-25",
       "website": "http://www.senhwabio.com",
       "profile_date": "1151210",
       "industry_code": "22"
@@ -9731,7 +9770,7 @@
       "quote_status": "收盤價",
       "spread": -5.65,
       "premium": -12.56,
-      "business": null,
+      "business": "乳酸菌菌粉、發酵劑及發酵液、益生菌飲品等微生物發酵相關產品之研發、生產與銷售",
       "industry": "食品工業",
       "capital": 375998000.0,
       "auditor": "安侯建業聯合會計師事務所",
@@ -9792,6 +9831,10 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "生合生物官方網站－投資人專區公司基本資料",
+      "business_source_url": "https://www.synbiotech.com/Invest/governance/CompanyInfo.htm",
+      "business_source_type": "issuer_official_website",
+      "business_retrieved_at": "2026-12-11",
       "website": "http://www.synbiotech.com",
       "profile_date": "1151210",
       "industry_code": "02"
@@ -10453,7 +10496,7 @@
       "quote_status": "收盤價",
       "spread": -6.45,
       "premium": -21.5,
-      "business": null,
+      "business": "揚聲器及音響組合之設計、研發、製造與買賣",
       "industry": "其他電子業",
       "capital": 423298620.0,
       "auditor": "資誠聯合會計師事務所",
@@ -10589,6 +10632,10 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "進泰電子官方網站－投資人專區公司概況",
+      "business_source_url": "https://naeaudio.com/投資人專區總覽/",
+      "business_source_type": "issuer_official_website",
+      "business_retrieved_at": "2026-12-11",
       "website": "https://www.naeaudio.com",
       "profile_date": "1151210",
       "industry_code": "31"
@@ -11427,7 +11474,7 @@
       "quote_status": "收盤價",
       "spread": 1.2,
       "premium": 2.4,
-      "business": null,
+      "business": "合成樹脂、特用材料及電子材料等化學材料之製造、加工與銷售",
       "industry": "化學工業",
       "capital": 11842454830.0,
       "auditor": "勤業眾信聯合會計師事務所",
@@ -11662,6 +11709,11 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "長興材料官方2024永續報告書",
+      "business_source_url": "https://www.eternal.com.tw/Docs/Upload/WC2025081100002/%E9%95%B7%E8%88%882024%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8%E4%B8%8A%E5%82%B3%E6%AA%94.pdf",
+      "business_source_type": "issuer_sustainability_report",
+      "business_retrieved_at": "2026-12-11",
+      "business_document_date": "2024",
       "website": "https://www.eternal-group.com/Home",
       "profile_date": "1151209",
       "industry_code": "21"
@@ -11687,7 +11739,7 @@
       "quote_status": "收盤價",
       "spread": -5.15,
       "premium": -30.65,
-      "business": null,
+      "business": "積體電路（IC）封裝及測試服務",
       "industry": "半導體業",
       "capital": 2353240000.0,
       "auditor": "資誠聯合會計師事務所",
@@ -11823,6 +11875,10 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "台灣典範半導體官方網站－公司基本資料",
+      "business_source_url": "https://www.ticp.com.tw/zh-tw/tw_company",
+      "business_source_type": "issuer_official_website",
+      "business_retrieved_at": "2026-12-11",
       "website": "http://www.ticp.com.tw",
       "profile_date": "1151210",
       "industry_code": "24"
@@ -12004,7 +12060,7 @@
       "quote_status": "收盤價",
       "spread": -2.8,
       "premium": -10.57,
-      "business": null,
+      "business": "磷酸系鋰電池正極材料之研發、製造與銷售",
       "industry": "電子零組件業",
       "capital": 960000000.0,
       "auditor": "資誠聯合會計師事務所",
@@ -12097,6 +12153,10 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "立凱電能官方網站－公司基本資料",
+      "business_source_url": "https://www.aleees.com/zh/investor-relation/company-profile/",
+      "business_source_type": "issuer_official_website",
+      "business_retrieved_at": "2026-12-11",
       "website": "www.aleees.com",
       "profile_date": "1151210",
       "industry_code": "28"

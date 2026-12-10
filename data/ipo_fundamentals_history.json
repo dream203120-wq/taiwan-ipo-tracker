@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 03:45:29 UTC+08:00",
+  "updated_at": "2026-12-11 03:50:00 UTC+08:00",
   "profiles": {
     "000104": {
       "name": "臺銀綜合證券股份有限公司",
@@ -4993,9 +4993,14 @@
       "shares_outstanding": 202849827.0,
       "auditor": "正風聯合會計師事務所",
       "website": "http://www.luxe.com.tw",
-      "business": null,
+      "business": "高低壓配電盤、自動控制盤、馬達起動盤及試驗儀器之設計、製造、安裝與買賣，並從事電力、太陽能及水管系統工程之設計與承包",
       "profile_date": "1151209",
-      "profile_source": "TWSE 上市公司基本資料"
+      "profile_source": "TWSE 上市公司基本資料",
+      "business_source": "臺灣證券交易所個股資訊－樂事綠能公司基本資料",
+      "business_source_url": "https://www.twse.com.tw/pdf/ch/1529_ch.pdf",
+      "business_source_type": "TWSE_company_profile",
+      "business_document_date": "2026-11-02",
+      "business_retrieved_at": "2026-12-11"
     },
     "1530": {
       "name": "亞崴機電股份有限公司",
@@ -5538,9 +5543,14 @@
       "shares_outstanding": 1184245483.0,
       "auditor": "勤業眾信聯合會計師事務所",
       "website": "https://www.eternal-group.com/Home",
-      "business": null,
+      "business": "合成樹脂、特用材料及電子材料等化學材料之製造、加工與銷售",
       "profile_date": "1151209",
-      "profile_source": "TWSE 上市公司基本資料"
+      "profile_source": "TWSE 上市公司基本資料",
+      "business_source": "長興材料官方2024永續報告書",
+      "business_source_url": "https://www.eternal.com.tw/Docs/Upload/WC2025081100002/%E9%95%B7%E8%88%882024%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8%E4%B8%8A%E5%82%B3%E6%AA%94.pdf",
+      "business_source_type": "issuer_sustainability_report",
+      "business_document_date": "2024",
+      "business_retrieved_at": "2026-12-11"
     },
     "1718": {
       "name": "中國人造纖維股份有限公司",
@@ -8056,9 +8066,14 @@
       "shares_outstanding": 229261886.0,
       "auditor": "勤業眾信聯合會計師事務所",
       "website": "http://www.mirle.com.tw",
-      "business": null,
+      "business": "自動化設備系統及其零組件、工業控制與自動化軟體之設計、開發、製造及銷售，並提供整廠自動化規劃、系統整合、安裝與技術服務",
       "profile_date": "1151209",
-      "profile_source": "TWSE 上市公司基本資料"
+      "profile_source": "TWSE 上市公司基本資料",
+      "business_source": "盟立自動化官方網站及公司章程",
+      "business_source_url": "https://www.mirle.com.tw/",
+      "business_source_type": "issuer_official_website_and_corporate_charter",
+      "business_document_date": "",
+      "business_retrieved_at": "2026-12-11"
     },
     "2465": {
       "name": "麗臺科技股份有限公司",
@@ -9830,9 +9845,14 @@
       "shares_outstanding": 295541804.0,
       "auditor": "資誠聯合會計師事務所",
       "website": "www.epi.episil.com",
-      "business": null,
+      "business": "矽磊晶及化合物半導體磊晶晶圓材料之研究、開發、生產製造與銷售",
       "profile_date": "1151209",
-      "profile_source": "TWSE 上市公司基本資料"
+      "profile_source": "TWSE 上市公司基本資料",
+      "business_source": "臺灣證券交易所個股資訊－嘉晶電子公司基本資料",
+      "business_source_url": "https://www.twse.com.tw/pdf/ch/3016_ch.pdf",
+      "business_source_type": "TWSE_company_profile",
+      "business_document_date": "2026-05-12",
+      "business_retrieved_at": "2026-12-11"
     },
     "3017": {
       "name": "奇鋐科技股份有限公司",
@@ -12019,9 +12039,14 @@
       "shares_outstanding": 91542062.0,
       "auditor": "勤業眾信聯合會計師事務所",
       "website": "http://www.dbc.com.tw/",
-      "business": null,
+      "business": "精密化學品及化學添加劑之研發、製造與銷售，並拓展生技醫學產品及高階LED封裝配方等應用",
       "profile_date": "1151209",
-      "profile_source": "TWSE 上市公司基本資料"
+      "profile_source": "TWSE 上市公司基本資料",
+      "business_source": "雙鍵化工官方網站－公司簡介",
+      "business_source_url": "https://www.dbc.com.tw/tw/about.php",
+      "business_source_type": "issuer_official_website",
+      "business_document_date": "",
+      "business_retrieved_at": "2026-12-11"
     },
     "4766": {
       "name": "南寶樹脂化學工廠股份有限公司",
@@ -16903,9 +16928,14 @@
       "shares_outstanding": 37599800.0,
       "auditor": "安侯建業聯合會計師事務所",
       "website": "http://www.synbiotech.com",
-      "business": null,
+      "business": "乳酸菌菌粉、發酵劑及發酵液、益生菌飲品等微生物發酵相關產品之研發、生產與銷售",
       "profile_date": "1151210",
-      "profile_source": "TPEx 上櫃公司基本資料"
+      "profile_source": "TPEx 上櫃公司基本資料",
+      "business_source": "生合生物官方網站－投資人專區公司基本資料",
+      "business_source_url": "https://www.synbiotech.com/Invest/governance/CompanyInfo.htm",
+      "business_source_type": "issuer_official_website",
+      "business_document_date": "",
+      "business_retrieved_at": "2026-12-11"
     },
     "1336": {
       "name": null,
@@ -18699,9 +18729,14 @@
       "shares_outstanding": 235324000.0,
       "auditor": "資誠聯合會計師事務所",
       "website": "http://www.ticp.com.tw",
-      "business": null,
+      "business": "積體電路（IC）封裝及測試服務",
       "profile_date": "1151210",
-      "profile_source": "TPEx 上櫃公司基本資料"
+      "profile_source": "TPEx 上櫃公司基本資料",
+      "business_source": "台灣典範半導體官方網站－公司基本資料",
+      "business_source_url": "https://www.ticp.com.tw/zh-tw/tw_company",
+      "business_source_type": "issuer_official_website",
+      "business_document_date": "",
+      "business_retrieved_at": "2026-12-11"
     },
     "3373": {
       "name": null,
@@ -18855,9 +18890,14 @@
       "shares_outstanding": 42329862.0,
       "auditor": "資誠聯合會計師事務所",
       "website": "https://www.naeaudio.com",
-      "business": null,
+      "business": "揚聲器及音響組合之設計、研發、製造與買賣",
       "profile_date": "1151210",
-      "profile_source": "TPEx 上櫃公司基本資料"
+      "profile_source": "TPEx 上櫃公司基本資料",
+      "business_source": "進泰電子官方網站－投資人專區公司概況",
+      "business_source_url": "https://naeaudio.com/投資人專區總覽/",
+      "business_source_type": "issuer_official_website",
+      "business_document_date": "",
+      "business_retrieved_at": "2026-12-11"
     },
     "3466": {
       "name": null,
@@ -21510,9 +21550,14 @@
       "shares_outstanding": 96000000.0,
       "auditor": "資誠聯合會計師事務所",
       "website": "www.aleees.com",
-      "business": null,
+      "business": "磷酸系鋰電池正極材料之研發、製造與銷售",
       "profile_date": "1151210",
-      "profile_source": "TPEx 上櫃公司基本資料"
+      "profile_source": "TPEx 上櫃公司基本資料",
+      "business_source": "立凱電能官方網站－公司基本資料",
+      "business_source_url": "https://www.aleees.com/zh/investor-relation/company-profile/",
+      "business_source_type": "issuer_official_website",
+      "business_document_date": "",
+      "business_retrieved_at": "2026-12-11"
     },
     "5228": {
       "name": null,
@@ -23219,9 +23264,14 @@
       "shares_outstanding": 226907598.0,
       "auditor": "資誠聯合會計師事務所",
       "website": "http://www.shinruenn.com",
-      "business": null,
+      "business": "住宅及商用不動產之開發、興建與銷售，並提供建築規劃及相關售後服務",
       "profile_date": "1151210",
-      "profile_source": "TPEx 上櫃公司基本資料"
+      "profile_source": "TPEx 上櫃公司基本資料",
+      "business_source": "新潤興業官方網站－公司介紹及建築產品資訊",
+      "business_source_url": "https://www.shinruenn.com/about_us",
+      "business_source_type": "issuer_official_website",
+      "business_document_date": "",
+      "business_retrieved_at": "2026-12-11"
     },
     "6187": {
       "name": null,
@@ -24071,9 +24121,14 @@
       "shares_outstanding": 114903620.0,
       "auditor": "資誠聯合會計師事務所",
       "website": "http://www.senhwabio.com",
-      "business": null,
+      "business": "以專案開發及臨床研究為核心之新藥研發，聚焦小分子抗癌新藥之探索、臨床試驗及授權合作",
       "profile_date": "1151210",
-      "profile_source": "TPEx 上櫃公司基本資料"
+      "profile_source": "TPEx 上櫃公司基本資料",
+      "business_source": "生華生物官方網站－公司介紹；2025股東常會議事手冊",
+      "business_source_url": "https://www.senhwabio.com/tw/pages/about",
+      "business_source_type": "issuer_official_website_and_shareholders_meeting_handbook",
+      "business_document_date": "2025-06-25",
+      "business_retrieved_at": "2026-12-11"
     },
     "6494": {
       "name": null,
@@ -26117,9 +26172,14 @@
       "shares_outstanding": 202606250.0,
       "auditor": "資誠聯合會計師事務所",
       "website": "https://www.abicoasia.com.tw/",
-      "business": null,
+      "business": "專業創業投資及股權投資業務，聚焦高科技、航太、新能源車、生技醫材、民生消費及傳統產業，並提供企業投資、策略合作與資源整合服務",
       "profile_date": "1151210",
-      "profile_source": "TPEx 上櫃公司基本資料"
+      "profile_source": "TPEx 上櫃公司基本資料",
+      "business_source": "能率亞洲資本官方網站－公司簡介",
+      "business_source_url": "https://www.abicoasia.com.tw/about.php",
+      "business_source_type": "issuer_official_website",
+      "business_document_date": "",
+      "business_retrieved_at": "2026-12-11"
     },
     "7782": {
       "name": null,
@@ -26531,9 +26591,14 @@
       "shares_outstanding": 108732566.0,
       "auditor": "安永聯合會計師事務所",
       "website": "www.alcormicro.com",
-      "business": null,
+      "business": "特殊應用積體電路（ASIC）、系統單晶片（SoC）及矽智財（IP）之設計服務，並提供相關軟硬體整合解決方案",
       "profile_date": "1151210",
-      "profile_source": "TPEx 上櫃公司基本資料"
+      "profile_source": "TPEx 上櫃公司基本資料",
+      "business_source": "安國國際官方網站－關於安國及公司簡介",
+      "business_source_url": "https://www.alcormicro.com/zh-tw/about/",
+      "business_source_type": "issuer_official_website",
+      "business_document_date": "",
+      "business_retrieved_at": "2026-12-11"
     },
     "8059": {
       "name": null,
@@ -27232,9 +27297,14 @@
       "shares_outstanding": 63817140.0,
       "auditor": "資誠聯合會計師事務所",
       "website": "www.xuyuanpack.com",
-      "business": null,
+      "business": "收縮套標貼標設備之研發與製造，並生產收縮膜、客製化收縮標籤、複合膜及軟性包裝產品，提供包裝設備與包裝材料整合方案",
       "profile_date": "1151210",
-      "profile_source": "TPEx 上櫃公司基本資料"
+      "profile_source": "TPEx 上櫃公司基本資料",
+      "business_source": "旭源包裝科技官方網站－公司介紹及產品服務",
+      "business_source_url": "https://www.xuyuanpack.com.tw/",
+      "business_source_type": "issuer_official_website",
+      "business_document_date": "",
+      "business_retrieved_at": "2026-12-11"
     },
     "8423": {
       "name": null,
