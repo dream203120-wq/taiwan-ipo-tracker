@@ -1171,6 +1171,13 @@ def load_company_business_overrides():
             "business_document_date": normalize_text(record.get("document_date")),
             "business_retrieved_at": normalize_text(record.get("verified_at")) or datetime.now(TZ).isoformat(timespec="seconds")
         }
+        # Some delisted / acquired IPO candidates no longer appear in the active
+        # TWSE/TPEx profile feeds. Preserve verified official profile fields
+        # supplied alongside their business override (e.g. capital and industry).
+        for field in ("industry", "industry_code", "capital", "shares_outstanding", "auditor", "website", "profile_date"):
+            value = record.get(field)
+            if value not in (None, ""):
+                valid[code][field] = value
     return valid
 
 
