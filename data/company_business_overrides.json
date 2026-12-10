@@ -54,6 +54,15 @@
     "document_date": "",
     "verified_at": "2026-12-11"
   },
+  "3260": {
+    "code": "3260",
+    "business": "記憶體模組及快閃記憶體應用產品之研發、製造與銷售，產品涵蓋DRAM模組、SSD固態硬碟、記憶卡、USB隨身碟、外接式儲存裝置及工業級儲存方案",
+    "source_name": "威剛科技官方網站－投資人專區公司簡介",
+    "source_type": "issuer_official_website",
+    "source_url": "https://www.adata.com/tw/investor/",
+    "document_date": "",
+    "verified_at": "2026-12-11"
+  },
   "3691": {
     "code": "3691",
     "business": "太陽能電池導電漿料及鋰電池材料之研發、製造與銷售",
@@ -94,6 +103,16 @@
     "source_name": "普誠科技官方網站－簡介與經營策略",
     "source_type": "issuer_official_website",
     "source_url": "https://www.princeton.com.tw/%E9%97%9C%E6%96%BC%E6%99%AE%E8%AA%A0/%E7%B0%A1%E4%BB%8B%E8%88%87%E7%B6%93%E7%87%9F%E7%AD%96%E7%95%A5",
+    "document_date": "",
+    "verified_at": "2026-12-11"
+  },
+  "6225": {
+    "code": "6225",
+    "business": "自有品牌 AIPTEK 數位影像及多媒體產品之研發、設計與銷售，產品涵蓋數位攝影機、數位相框、手寫數位板、行車紀錄器及相關影像產品，並承接 ODM 業務",
+    "source_name": "天瀚科技官方網站－關於天瀚及產品資訊",
+    "source_type": "issuer_official_website",
+    "source_url": "https://www.aiptek.com.tw/home.jsp?lang=tw",
+    "supporting_source_url": "https://www.i-comtec.com/about/",
     "document_date": "",
     "verified_at": "2026-12-11"
   },
@@ -161,6 +180,16 @@
     "source_name": "和暢科技官方網站－About Qbic",
     "source_type": "issuer_official_website",
     "source_url": "https://www.qbictechnology.com/about-qbic/",
+    "document_date": "",
+    "verified_at": "2026-12-11"
+  },
+  "6830": {
+    "code": "6830",
+    "business": "半導體及高科技製程之材料分析、故障分析、表面分析、電路修補、可靠度與ESD驗證服務，並提供矽光子量測與相關分析設備及技術服務",
+    "source_name": "汎銓科技官方網站－公司簡介及服務項目",
+    "source_type": "issuer_official_website",
+    "source_url": "https://www.msscorps.com/ec99/rwd1520/category.asp?category_id=2",
+    "supporting_source_url": "https://www.msscorps.com/",
     "document_date": "",
     "verified_at": "2026-12-11"
   },
