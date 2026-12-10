@@ -258,6 +258,15 @@
     "document_date": "",
     "verified_at": "2026-12-11"
   },
+  "4977": {
+    "code": "4977",
+    "business": "光電傳輸元件及光收發模組之設計、研發、生產與銷售，產品包括光收發模組、光纖通道模組、光接收器及光學次模組零件等通訊產品",
+    "source_name": "臺灣證券交易所－112年第1季第一上市公司財務業務說明會公司簡介（眾達-KY）",
+    "source_type": "TWSE_official_publication",
+    "source_url": "https://www.twse.com.tw/rwd/staticFiles/product/publication/0001069519.pdf",
+    "document_date": "2023-03-31",
+    "verified_at": "2026-12-11"
+  },
   "5206": {
     "code": "5206",
     "business": "房地產開發及維護服務，涵蓋住宅與大樓開發、興建及相關不動產服務",
@@ -275,6 +284,15 @@
     "source_type": "issuer_official_website",
     "source_url": "https://www.aleees.com/zh/investor-relation/company-profile/",
     "document_date": "",
+    "verified_at": "2026-12-11"
+  },
+  "5284": {
+    "code": "5284",
+    "business": "精密金屬機構件與數位鈑金加工，提供產品設計至成品製造的一站式服務，產品應用於航太、通訊、電子、醫療、汽車及食品加工等領域",
+    "source_name": "臺灣證券交易所－112年第1季第一上市公司財務業務說明會公司簡介（jpp-KY）",
+    "source_type": "TWSE_official_publication",
+    "source_url": "https://www.twse.com.tw/rwd/staticFiles/product/publication/0001069519.pdf",
+    "document_date": "2023-03-31",
     "verified_at": "2026-12-11"
   },
   "6129": {
