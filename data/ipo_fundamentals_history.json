@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 14:06:08 UTC+08:00",
+  "updated_at": "2026-12-10 14:22:38 UTC+08:00",
   "profiles": {
     "000104": {
       "name": "臺銀綜合證券股份有限公司",
@@ -86696,943 +86696,943 @@
     "mops_business:7874": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:01:56+08:00",
+      "attempted_at": "2026-12-10T14:19:37+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7843": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:01:57+08:00",
+      "attempted_at": "2026-12-10T14:19:38+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:4565": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:01:58+08:00",
+      "attempted_at": "2026-12-10T14:19:39+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7872": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:01:59+08:00",
+      "attempted_at": "2026-12-10T14:19:40+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7901": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:02:00+08:00",
+      "attempted_at": "2026-12-10T14:19:42+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7801": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:02:01+08:00",
+      "attempted_at": "2026-12-10T14:19:43+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7861": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:02:02+08:00",
+      "attempted_at": "2026-12-10T14:19:44+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:8058": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:02:04+08:00",
+      "attempted_at": "2026-12-10T14:19:45+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:2414": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:02:05+08:00",
+      "attempted_at": "2026-12-10T14:19:46+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:1711": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:02:06+08:00",
+      "attempted_at": "2026-12-10T14:19:47+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7889": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:02:07+08:00",
+      "attempted_at": "2026-12-10T14:19:48+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7869": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:02:08+08:00",
+      "attempted_at": "2026-12-10T14:19:50+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:3691": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:02:09+08:00",
+      "attempted_at": "2026-12-10T14:19:50+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6834": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:02:10+08:00",
+      "attempted_at": "2026-12-10T14:19:51+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:2890": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:02:11+08:00",
+      "attempted_at": "2026-12-10T14:19:53+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:8042": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:02:12+08:00",
+      "attempted_at": "2026-12-10T14:19:54+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7848": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:02:13+08:00",
+      "attempted_at": "2026-12-10T14:19:55+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:2614": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:02:14+08:00",
+      "attempted_at": "2026-12-10T14:19:56+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6129": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:02:15+08:00",
+      "attempted_at": "2026-12-10T14:19:57+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:8021": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:02:16+08:00",
+      "attempted_at": "2026-12-10T14:19:58+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6825": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:02:17+08:00",
+      "attempted_at": "2026-12-10T14:19:59+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7867": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:02:18+08:00",
+      "attempted_at": "2026-12-10T14:20:00+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6533": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:02:19+08:00",
+      "attempted_at": "2026-12-10T14:20:01+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7710": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:02:20+08:00",
+      "attempted_at": "2026-12-10T14:20:03+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6898": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:02:21+08:00",
+      "attempted_at": "2026-12-10T14:20:04+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6938": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:02:22+08:00",
+      "attempted_at": "2026-12-10T14:20:05+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:2249": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:02:23+08:00",
+      "attempted_at": "2026-12-10T14:20:06+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:9955": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:02:25+08:00",
+      "attempted_at": "2026-12-10T14:20:07+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6467": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:02:26+08:00",
+      "attempted_at": "2026-12-10T14:20:08+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:3260": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:02:27+08:00",
+      "attempted_at": "2026-12-10T14:20:09+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7806": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:02:28+08:00",
+      "attempted_at": "2026-12-10T14:20:10+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6830": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:02:29+08:00",
+      "attempted_at": "2026-12-10T14:20:11+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:3028": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:02:30+08:00",
+      "attempted_at": "2026-12-10T14:20:13+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6698": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:02:31+08:00",
+      "attempted_at": "2026-12-10T14:20:14+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:4541": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:02:32+08:00",
+      "attempted_at": "2026-12-10T14:20:15+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6604": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:02:33+08:00",
+      "attempted_at": "2026-12-10T14:20:16+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:2464": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:02:34+08:00",
+      "attempted_at": "2026-12-10T14:20:17+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:4977": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:02:35+08:00",
+      "attempted_at": "2026-12-10T14:20:18+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:3234": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:02:36+08:00",
+      "attempted_at": "2026-12-10T14:20:19+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7856": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:02:37+08:00",
+      "attempted_at": "2026-12-10T14:20:20+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6225": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:02:38+08:00",
+      "attempted_at": "2026-12-10T14:20:21+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:8084": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:02:39+08:00",
+      "attempted_at": "2026-12-10T14:20:22+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:3016": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:02:40+08:00",
+      "attempted_at": "2026-12-10T14:20:23+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:5284": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:02:41+08:00",
+      "attempted_at": "2026-12-10T14:20:24+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6667": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:02:42+08:00",
+      "attempted_at": "2026-12-10T14:20:25+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6186": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:02:43+08:00",
+      "attempted_at": "2026-12-10T14:20:26+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7777": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:02:44+08:00",
+      "attempted_at": "2026-12-10T14:20:27+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:2938": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:02:45+08:00",
+      "attempted_at": "2026-12-10T14:20:28+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:4764": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:02:46+08:00",
+      "attempted_at": "2026-12-10T14:20:29+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:1529": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:02:47+08:00",
+      "attempted_at": "2026-12-10T14:20:30+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6715": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:02:48+08:00",
+      "attempted_at": "2026-12-10T14:20:31+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:9958": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:02:49+08:00",
+      "attempted_at": "2026-12-10T14:20:33+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:5206": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:02:50+08:00",
+      "attempted_at": "2026-12-10T14:20:34+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7825": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:02:51+08:00",
+      "attempted_at": "2026-12-10T14:20:35+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6967": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:02:52+08:00",
+      "attempted_at": "2026-12-10T14:20:36+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:8421": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:02:54+08:00",
+      "attempted_at": "2026-12-10T14:20:37+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6023": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:02:55+08:00",
+      "attempted_at": "2026-12-10T14:20:38+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:8054": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:02:57+08:00",
+      "attempted_at": "2026-12-10T14:20:40+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:5263": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:02:58+08:00",
+      "attempted_at": "2026-12-10T14:20:41+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6492": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:03:00+08:00",
+      "attempted_at": "2026-12-10T14:20:42+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:1295": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:03:01+08:00",
+      "attempted_at": "2026-12-10T14:20:43+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6569": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:03:02+08:00",
+      "attempted_at": "2026-12-10T14:20:44+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7855": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:03:03+08:00",
+      "attempted_at": "2026-12-10T14:20:45+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:2237": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:03:04+08:00",
+      "attempted_at": "2026-12-10T14:20:46+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:3149": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:03:05+08:00",
+      "attempted_at": "2026-12-10T14:20:47+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:4749": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:03:07+08:00",
+      "attempted_at": "2026-12-10T14:20:48+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:3465": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:03:08+08:00",
+      "attempted_at": "2026-12-10T14:20:49+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:8112": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:03:09+08:00",
+      "attempted_at": "2026-12-10T14:20:50+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:4989": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:03:10+08:00",
+      "attempted_at": "2026-12-10T14:20:51+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7689": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:03:11+08:00",
+      "attempted_at": "2026-12-10T14:20:52+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:2313": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:03:12+08:00",
+      "attempted_at": "2026-12-10T14:20:53+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6947": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:03:14+08:00",
+      "attempted_at": "2026-12-10T14:20:54+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:1717": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:03:15+08:00",
+      "attempted_at": "2026-12-10T14:20:55+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:3372": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:03:16+08:00",
-      "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+      "attempted_at": "2026-12-10T14:20:56+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6465": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:03:17+08:00",
+      "attempted_at": "2026-12-10T14:20:57+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:5227": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:03:18+08:00",
+      "attempted_at": "2026-12-10T14:20:58+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:3709": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:03:19+08:00",
+      "attempted_at": "2026-12-10T14:20:59+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:1586": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:03:20+08:00",
+      "attempted_at": "2026-12-10T14:21:00+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7814": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:03:21+08:00",
+      "attempted_at": "2026-12-10T14:21:01+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:5291": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:03:22+08:00",
+      "attempted_at": "2026-12-10T14:21:02+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6721": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:03:23+08:00",
+      "attempted_at": "2026-12-10T14:21:03+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:4714": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:03:24+08:00",
+      "attempted_at": "2026-12-10T14:21:04+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:3540": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:03:25+08:00",
+      "attempted_at": "2026-12-10T14:21:05+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:1312": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:03:26+08:00",
-      "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+      "attempted_at": "2026-12-10T14:21:06+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6986": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:03:28+08:00",
+      "attempted_at": "2026-12-10T14:21:07+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:8074": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:03:52+08:00",
-      "error": "HTTPSConnectionPool(host='mops.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t05st03 (Caused by NewConnectionError(\"HTTPSConnection(host='mops.twse.com.tw', port=443): Failed to establish a new connection: [Errno 11"
+      "attempted_at": "2026-12-10T14:21:08+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:1780": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:04:13+08:00",
+      "attempted_at": "2026-12-10T14:21:09+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:3717": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:04:14+08:00",
-      "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+      "attempted_at": "2026-12-10T14:21:10+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7839": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:04:34+08:00",
+      "attempted_at": "2026-12-10T14:21:11+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:8033": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:04:35+08:00",
+      "attempted_at": "2026-12-10T14:21:12+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6182": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:04:42+08:00",
+      "attempted_at": "2026-12-10T14:21:13+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6945": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:04:44+08:00",
+      "attempted_at": "2026-12-10T14:21:14+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:3362": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:04:45+08:00",
-      "error": "HTTPSConnectionPool(host='mops.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t05st03 (Caused by NameResolutionError(\"HTTPSConnection(host='mops.twse.com.tw', port=443): Failed to resolve 'mops.twse.com.tw' ([Errno -"
+      "attempted_at": "2026-12-10T14:21:15+08:00",
+      "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7819": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:04:46+08:00",
+      "attempted_at": "2026-12-10T14:21:16+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6983": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:04:47+08:00",
+      "attempted_at": "2026-12-10T14:21:17+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:8926": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:04:48+08:00",
+      "attempted_at": "2026-12-10T14:21:18+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:3605": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:04:49+08:00",
+      "attempted_at": "2026-12-10T14:21:19+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7818": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:04:50+08:00",
+      "attempted_at": "2026-12-10T14:21:20+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:4195": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:04:51+08:00",
+      "attempted_at": "2026-12-10T14:21:22+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7842": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:04:52+08:00",
+      "attempted_at": "2026-12-10T14:21:23+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7772": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:04:53+08:00",
+      "attempted_at": "2026-12-10T14:21:24+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7768": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:04:54+08:00",
+      "attempted_at": "2026-12-10T14:21:26+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:3485": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:04:55+08:00",
+      "attempted_at": "2026-12-10T14:21:27+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:4178": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:04:56+08:00",
+      "attempted_at": "2026-12-10T14:21:28+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7760": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:04:57+08:00",
+      "attempted_at": "2026-12-10T14:21:30+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7820": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:04:58+08:00",
+      "attempted_at": "2026-12-10T14:21:31+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7828": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:04:59+08:00",
+      "attempted_at": "2026-12-10T14:21:32+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7821": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:05:00+08:00",
+      "attempted_at": "2026-12-10T14:21:33+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7794": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:05:01+08:00",
+      "attempted_at": "2026-12-10T14:21:35+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6109": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:05:02+08:00",
+      "attempted_at": "2026-12-10T14:21:36+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:3587": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:05:03+08:00",
+      "attempted_at": "2026-12-10T14:21:37+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:4169": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:05:05+08:00",
+      "attempted_at": "2026-12-10T14:21:38+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:3322": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:05:06+08:00",
+      "attempted_at": "2026-12-10T14:21:39+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6028": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:05:07+08:00",
+      "attempted_at": "2026-12-10T14:21:41+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7822": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:05:08+08:00",
+      "attempted_at": "2026-12-10T14:21:42+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:4807": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:05:09+08:00",
+      "attempted_at": "2026-12-10T14:21:43+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:2072": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:05:10+08:00",
+      "attempted_at": "2026-12-10T14:21:44+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6908": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:05:11+08:00",
+      "attempted_at": "2026-12-10T14:21:46+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7811": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:05:12+08:00",
+      "attempted_at": "2026-12-10T14:21:47+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:5534": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:05:13+08:00",
+      "attempted_at": "2026-12-10T14:21:48+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6733": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:05:14+08:00",
+      "attempted_at": "2026-12-10T14:21:49+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:2374": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:05:15+08:00",
+      "attempted_at": "2026-12-10T14:21:50+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:2421": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:05:16+08:00",
+      "attempted_at": "2026-12-10T14:21:51+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:3162": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:05:17+08:00",
+      "attempted_at": "2026-12-10T14:21:52+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:2338": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:05:18+08:00",
+      "attempted_at": "2026-12-10T14:21:53+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:3189": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:05:19+08:00",
+      "attempted_at": "2026-12-10T14:21:54+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6179": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:05:20+08:00",
+      "attempted_at": "2026-12-10T14:21:55+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:2070": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:05:21+08:00",
+      "attempted_at": "2026-12-10T14:21:57+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:5457": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:05:22+08:00",
+      "attempted_at": "2026-12-10T14:21:57+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6969": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:05:23+08:00",
+      "attempted_at": "2026-12-10T14:21:58+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:8066": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:05:24+08:00",
+      "attempted_at": "2026-12-10T14:21:59+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:3363": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:05:25+08:00",
+      "attempted_at": "2026-12-10T14:22:00+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6804": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:05:26+08:00",
+      "attempted_at": "2026-12-10T14:22:01+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:4737": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:05:27+08:00",
+      "attempted_at": "2026-12-10T14:22:03+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:4130": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:05:27+08:00",
+      "attempted_at": "2026-12-10T14:22:04+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:5547": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:05:28+08:00",
+      "attempted_at": "2026-12-10T14:22:05+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:3522": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:05:29+08:00",
+      "attempted_at": "2026-12-10T14:22:06+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6934": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:05:31+08:00",
+      "attempted_at": "2026-12-10T14:22:07+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:4104": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:05:32+08:00",
+      "attempted_at": "2026-12-10T14:22:08+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6907": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:05:33+08:00",
+      "attempted_at": "2026-12-10T14:22:09+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:2442": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:05:34+08:00",
+      "attempted_at": "2026-12-10T14:22:10+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7792": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:05:34+08:00",
+      "attempted_at": "2026-12-10T14:22:11+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:5704": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:05:35+08:00",
+      "attempted_at": "2026-12-10T14:22:12+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6796": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:05:36+08:00",
+      "attempted_at": "2026-12-10T14:22:13+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6961": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:05:38+08:00",
+      "attempted_at": "2026-12-10T14:22:14+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6423": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:05:38+08:00",
+      "attempted_at": "2026-12-10T14:22:15+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:1623": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:05:39+08:00",
+      "attempted_at": "2026-12-10T14:22:16+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:4991": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:05:41+08:00",
+      "attempted_at": "2026-12-10T14:22:18+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:4739": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:05:42+08:00",
+      "attempted_at": "2026-12-10T14:22:19+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:3325": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:05:43+08:00",
+      "attempted_at": "2026-12-10T14:22:20+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6722": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:05:44+08:00",
+      "attempted_at": "2026-12-10T14:22:21+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7795": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:05:45+08:00",
+      "attempted_at": "2026-12-10T14:22:22+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:3037": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:05:46+08:00",
+      "attempted_at": "2026-12-10T14:22:23+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:3543": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:05:47+08:00",
+      "attempted_at": "2026-12-10T14:22:24+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:6949": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:05:48+08:00",
+      "attempted_at": "2026-12-10T14:22:25+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7762": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:01:52+08:00",
+      "attempted_at": "2026-12-10T14:19:34+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "mops_business:7881": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:01:55+08:00",
+      "attempted_at": "2026-12-10T14:19:36+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "finmind:dividends_v2:7762": {
@@ -87656,7 +87656,7 @@
     "mops_business:6599": {
       "status": "retry",
       "parser_version": 2,
-      "attempted_at": "2026-12-10T14:01:54+08:00",
+      "attempted_at": "2026-12-10T14:19:35+08:00",
       "error": "MOPS 公司基本資料回應為安全檢查頁或空白頁"
     },
     "finmind:dividends_v2:6599": {
