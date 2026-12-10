@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 02:56:46 UTC+08:00",
+  "updated_at": "2026-12-11 03:00:09 UTC+08:00",
   "source": "TWSE/TPEx 公開申購與行情資料；主要經營業務：MOPS 公司基本資料；年度 EPS：MOPS 年度財報；歷年股利：TWSE/TPEx OpenAPI 與 FinMind",
   "items": [
     {
@@ -17,7 +17,7 @@
       "quote_time": null,
       "spread": null,
       "premium": null,
-      "business": null,
+      "business": "PIC/S GMP無菌製劑及分子影像藥物（放射性藥物）製造銷售暨新藥研發",
       "industry": "生技醫療",
       "capital": 580913340.0,
       "auditor": "安侯建業聯合會計師事務所",
@@ -72,6 +72,11 @@
         "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "臺灣證券交易所公開說明書摘要",
+      "business_source_url": "https://wwwc.twse.com.tw/staticFiles/news/news/tsecnews/8a8216d6993bf15101997b4764680116.pdf",
+      "business_source_type": "TWSE_prospectus_summary",
+      "business_retrieved_at": "2026-12-11",
+      "business_document_date": "2025-09-23",
       "website": "https://www.petpharmbio.com",
       "profile_date": "1151210",
       "industry_code": "22"
@@ -303,7 +308,7 @@
       "quote_time": null,
       "spread": null,
       "premium": null,
-      "business": null,
+      "business": "寵物潔牙骨及機能性點心",
       "industry": "其他",
       "capital": 270000000.0,
       "auditor": "資誠聯合會計師事務所",
@@ -317,6 +322,11 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "臺灣證券交易所公開說明書摘要",
+      "business_source_url": "https://wwwc.twse.com.tw/staticFiles/news/news/tsecnews/8a8216d69dbea9fd019dd893f3d400ba.pdf",
+      "business_source_type": "TWSE_prospectus_summary",
+      "business_retrieved_at": "2026-12-11",
+      "business_document_date": "2026-04-29",
       "website": "https://npic-group.com/",
       "profile_date": "1151209",
       "industry_code": "20"
