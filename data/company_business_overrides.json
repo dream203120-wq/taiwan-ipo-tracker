@@ -8,6 +8,15 @@
     "document_date": "",
     "verified_at": "2026-12-11"
   },
+  "2249": {
+    "code": "2249",
+    "business": "汽車空調壓縮機、熱交換器及相關零部件之製造與銷售",
+    "source_name": "湧盛電機官方網站－產品資訊",
+    "source_type": "issuer_official_website",
+    "source_url": "https://www.young-shine.com.tw/",
+    "document_date": "",
+    "verified_at": "2026-12-11"
+  },
   "2414": {
     "code": "2414",
     "business": "資訊產品及服務之提供，包含資訊設備與軟硬體產品代理經銷，以及企業資訊應用相關產品與服務",
@@ -25,6 +34,22 @@
     "source_url": "https://www.gigasolar.com.tw/about-us",
     "document_date": "",
     "verified_at": "2026-12-11"
+  },
+  "4130": {
+    "code": "4130",
+    "business": "特色學名藥研發、藥品製造與代工，並提供新藥開發技術服務及臨床試驗服務",
+    "source_name": "經濟部產業發展署廠商基本簡介（健亞生物科技）",
+    "source_type": "government_official_industry_profile",
+    "source_url": "https://www.ida.gov.tw/ctlr?PRO=filepath.DownloadFile&f=executive&id=20098&t=f",
+    "document_date": "2025-06-12",
+    "verified_at": "2026-12-11",
+    "industry": "生技醫療",
+    "industry_code": "22",
+    "capital": 1378875300,
+    "shares_outstanding": 137887530,
+    "website": "http://www.genovate-bio.com",
+    "profile_date": "2026-06-01",
+    "profile_source": "經濟部商業發展署商工登記公示資料"
   },
   "6129": {
     "code": "6129",
@@ -61,6 +86,15 @@
     "source_url": "https://www.trusval.com.tw/big5/about",
     "supporting_source_url": "https://esg.trusval.com.tw/wp-content/uploads/2025/08/%E4%BF%A1%E7%B4%98%E7%A7%91%E6%8A%80%E4%B8%AD%E6%96%87%E5%A0%B1%E5%91%8A%E6%9B%B8-%E9%9B%BB%E5%AD%90%E6%9B%B8-16MB%E4%BB%A5%E4%B8%8B0811.pdf",
     "document_date": "2025-08",
+    "verified_at": "2026-12-11"
+  },
+  "6825": {
+    "code": "6825",
+    "business": "ARM 架構工業電腦與智慧終端設備之研發、設計及製造，產品涵蓋智慧面板電腦、工業電腦、設施管理設備、家庭自動化、嵌入式系統、數位看板及 AIoT，並提供客製化設計製造服務",
+    "source_name": "和暢科技官方網站－About Qbic",
+    "source_type": "issuer_official_website",
+    "source_url": "https://www.qbictechnology.com/about-qbic/",
+    "document_date": "",
     "verified_at": "2026-12-11"
   },
   "6834": {
@@ -221,6 +255,15 @@
     "source_type": "TPEx_emerging_company_profile",
     "source_url": "https://www.tpex.org.tw/storage/emerging_register/2025/07/1751416489_13764_CH_8058.pdf",
     "document_date": "2025-07",
+    "verified_at": "2026-12-11"
+  },
+  "8084": {
+    "code": "8084",
+    "business": "通訊、消費性及個人電腦周邊 IC 產品之研發與銷售，產品及業務涵蓋無線通訊 IC／模組、記憶卡及手機安全防護相關電子產品",
+    "source_name": "巨虹電子官方網站－公司簡介",
+    "source_type": "issuer_official_website",
+    "source_url": "https://www.chiphope.com/about",
+    "document_date": "",
     "verified_at": "2026-12-11"
   },
   "9955": {
