@@ -1137,6 +1137,43 @@ def foreign_holdings(session):
         print(f"[fundamentals] TPEx foreign holdings unavailable: {exc}")
     return out
 
+def load_company_business_overrides():
+    """Load manually verified business descriptions from official TWSE documents."""
+    path = os.path.join("data", "company_business_overrides.json")
+    if not os.path.exists(path):
+        return {}
+    try:
+        with open(path, "r", encoding="utf-8") as handle:
+            raw = json.load(handle)
+    except (OSError, json.JSONDecodeError) as exc:
+        print(f"[fundamentals] business overrides unavailable: {exc}")
+        return {}
+    if not isinstance(raw, dict):
+        print("[fundamentals] business overrides ignored: root must be an object")
+        return {}
+
+    valid = {}
+    for key, record in raw.items():
+        if not isinstance(record, dict):
+            continue
+        code = code_text(record.get("code") or key)
+        business = normalize_text(record.get("business"))
+        source_url = normalize_text(record.get("source_url"))
+        source_type = normalize_text(record.get("source_type"))
+        if not code or not business or not source_url.startswith("https://") or not source_type:
+            print(f"[fundamentals] business override skipped for {key}: missing code/business/official HTTPS source")
+            continue
+        valid[code] = {
+            "business": business,
+            "business_source": "臺灣證券交易所公開說明書摘要",
+            "business_source_url": source_url,
+            "business_source_type": source_type,
+            "business_document_date": normalize_text(record.get("document_date")),
+            "business_retrieved_at": normalize_text(record.get("verified_at")) or datetime.now(TZ).isoformat(timespec="seconds")
+        }
+    return valid
+
+
 def enrich_items(items):
     session = requests.Session()
     session.headers.update({"User-Agent": USER_AGENT, "Accept": "application/json,text/html,*/*"})
@@ -1162,6 +1199,15 @@ def enrich_items(items):
     # Retrieve each IPO candidate's self-reported primary business from official MOPS company basic data.
     fetch_mops_business(session, items, cache, max_requests=160)
 
+    # Supplement MOPS with manually verified TWSE prospectus summaries.
+    # Existing MOPS business text remains preferred when it is already available.
+    twse_overrides = load_company_business_overrides()
+    for code, record in twse_overrides.items():
+        profile = profile_cache.setdefault(code, {})
+        if not profile.get("business"):
+            profile.update(record)
+    print(f"[fundamentals] verified TWSE business overrides loaded: {len(twse_overrides)}")
+
     # One official MOPS Q4 summary request per market/year supplies annual EPS for all companies.
     fetch_annual_eps(session, cache)
     # FinMind is retained for non-commercial historical dividend summaries only.
@@ -1183,7 +1229,7 @@ def enrich_items(items):
         if not code:
             continue
         profile = cache.get("profiles", {}).get(code, {})
-        for field in ("business", "business_source", "business_source_url", "business_source_type", "business_retrieved_at", "industry", "capital", "auditor", "website", "profile_date", "industry_code"):
+        for field in ("business", "business_source", "business_source_url", "business_source_type", "business_retrieved_at", "business_document_date", "industry", "capital", "auditor", "website", "profile_date", "industry_code"):
             if profile.get(field) not in (None, ""):
                 item[field] = profile[field]
         issued = profile.get("shares_outstanding")
