@@ -1165,7 +1165,7 @@ def load_company_business_overrides():
             continue
         valid[code] = {
             "business": business,
-            "business_source": "臺灣證券交易所公開說明書摘要",
+            "business_source": normalize_text(record.get("source_name")) or "臺灣證券交易所公開說明書摘要",
             "business_source_url": source_url,
             "business_source_type": source_type,
             "business_document_date": normalize_text(record.get("document_date")),
