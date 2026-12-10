@@ -8,6 +8,24 @@
     "document_date": "",
     "verified_at": "2026-12-11"
   },
+  "6898": {
+    "code": "6898",
+    "business": "企業客服委外營運、講習訓練服務、客服系統建置與租賃及數位行銷服務",
+    "source_name": "證券櫃檯買賣中心上櫃申請案意見徵詢公告",
+    "source_type": "TPEx_listing_application_notice",
+    "source_url": "https://www.tpex.org.tw/storage/eb_data/11504/11501007701.html",
+    "document_date": "2026-04-30",
+    "verified_at": "2026-12-11"
+  },
+  "6938": {
+    "code": "6938",
+    "business": "資訊系統整合服務，依客戶需求規劃系統解決方案與技術支援，涵蓋企業核心系統、雲端運算、大數據、人工智慧基礎建設、資訊安全及相關軟硬體整合",
+    "source_name": "證券櫃檯買賣中心興櫃公司概況資料（藍新資訊）",
+    "source_type": "TPEx_emerging_company_profile",
+    "source_url": "https://www.tpex.org.tw/storage/emerging_register/2024/01/1704961744_13992_CH_6938.pdf",
+    "document_date": "2024-01",
+    "verified_at": "2026-12-11"
+  },
   "7762": {
     "code": "7762",
     "business": "PIC/S GMP無菌製劑及分子影像藥物（放射性藥物）製造銷售暨新藥研發",
