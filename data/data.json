@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 14:50:12 UTC+08:00",
+  "updated_at": "2026-12-10 15:03:07 UTC+08:00",
   "source": "TWSE/TPEx 公開申購與行情資料；主要經營業務：MOPS 公司基本資料；年度 EPS：MOPS 年度財報；歷年股利：TWSE/TPEx OpenAPI 與 FinMind",
   "items": [
     {
@@ -72,6 +72,7 @@
         "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "https://www.petpharmbio.com",
       "profile_date": "1151209",
       "industry_code": "22"
     },
@@ -229,6 +230,7 @@
         "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "http://www.poindus.com",
       "profile_date": "1151209",
       "industry_code": "25"
     },
@@ -282,6 +284,7 @@
         "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "https://www.eyecaretech.com.tw",
       "profile_date": "1151209",
       "industry_code": "22"
     },
@@ -314,6 +317,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "https://npic-group.com/",
       "profile_date": "1151209",
       "industry_code": "20"
     },
@@ -367,6 +371,7 @@
         "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "http://www.embestor.com",
       "profile_date": "1151209",
       "industry_code": "24"
     },
@@ -537,6 +542,7 @@
         "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "http://www.volbin.com",
       "profile_date": "1151209",
       "industry_code": "05"
     },
@@ -596,6 +602,7 @@
         "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "http://www.gstekic.com",
       "profile_date": "1151209",
       "industry_code": "24"
     },
@@ -649,6 +656,7 @@
         "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "https://www.dadabroadband.com/",
       "profile_date": "1151209",
       "industry_code": "27"
     },
@@ -715,6 +723,7 @@
         "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "https://www.asustor.com/",
       "profile_date": "1151209",
       "industry_code": "30"
     },
@@ -768,6 +777,7 @@
         "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "www.bellwether-corp.com",
       "profile_date": "1151209",
       "industry_code": "28"
     },
@@ -827,6 +837,7 @@
         "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "https://www.nytex.com.tw",
       "profile_date": "1151209",
       "industry_code": "31"
     },
@@ -1080,6 +1091,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "https://www.unitech.com.tw/",
       "profile_date": "1151209",
       "industry_code": "29"
     },
@@ -1325,6 +1337,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "https://www.ecic.com/",
       "profile_date": "1151209",
       "industry_code": "21"
     },
@@ -1378,6 +1391,7 @@
         "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "https://tsagroup.com.tw/",
       "profile_date": "1151209",
       "industry_code": "02"
     },
@@ -1431,6 +1445,7 @@
         "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "https://www.horngyu.com",
       "profile_date": "1151209",
       "industry_code": "05"
     },
@@ -1608,6 +1623,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "www.gigasolar.com.tw",
       "profile_date": "1151209",
       "industry_code": "26"
     },
@@ -1707,6 +1723,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "http://www.everohms.com",
       "profile_date": "1151209",
       "industry_code": "28"
     },
@@ -1877,6 +1894,7 @@
         "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "http://www.volbin.com",
       "profile_date": "1151209",
       "industry_code": "05"
     },
@@ -1936,6 +1954,7 @@
         "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "https://www.nytex.com.tw",
       "profile_date": "1151209",
       "industry_code": "31"
     },
@@ -2189,6 +2208,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "https://www.sinopac.com/index.html",
       "profile_date": "1151209",
       "industry_code": "17"
     },
@@ -2444,6 +2464,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "www.chinsan.com",
       "profile_date": "1151209",
       "industry_code": "28"
     },
@@ -2504,6 +2525,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "https://www.chiyihsin.com/",
       "profile_date": "1151209",
       "industry_code": "31"
     },
@@ -2694,6 +2716,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "http://www.emic.com.tw",
       "profile_date": "1151209",
       "industry_code": "20"
     },
@@ -2869,6 +2892,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "http://www.princeton.com.tw",
       "profile_date": "1151209",
       "industry_code": "24"
     },
@@ -3122,6 +3146,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "http://www.topoint.tw/",
       "profile_date": "1151209",
       "industry_code": "31"
     },
@@ -3226,6 +3251,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "https://www.qbictechnology.com",
       "profile_date": "1151209",
       "industry_code": "25"
     },
@@ -3280,6 +3306,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "www.trplus.com.tw",
       "profile_date": "1151209",
       "industry_code": "38"
     },
@@ -3429,6 +3456,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "http://www.andestech.com",
       "profile_date": "1151209",
       "industry_code": "24"
     },
@@ -3489,6 +3517,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "https://www.asrockind.com/zh-tw/",
       "profile_date": "1151209",
       "industry_code": "25"
     },
@@ -3581,6 +3610,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "https://www.chainsea.com.tw/",
       "profile_date": "1151209",
       "industry_code": "30"
     },
@@ -3660,6 +3690,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "http://www.newebinfo.com.tw",
       "profile_date": "1151209",
       "industry_code": "30"
     },
@@ -3791,6 +3822,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "https://www.young-shine.com.tw/",
       "profile_date": "1151209",
       "industry_code": "05"
     },
@@ -3952,6 +3984,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "www.sdti.com.tw",
       "profile_date": "1151209",
       "industry_code": "35"
     },
@@ -4033,6 +4066,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "www.tahopharma.com",
       "profile_date": "1151209",
       "industry_code": "22"
     },
@@ -4295,6 +4329,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "www.adata.com",
       "profile_date": "1151209",
       "industry_code": "24"
     },
@@ -4361,6 +4396,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "https://www.gin-hwa.com/",
       "profile_date": "1151209",
       "industry_code": "02"
     },
@@ -4474,6 +4510,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "www.msscorps.com",
       "profile_date": "1151209",
       "industry_code": "31"
     },
@@ -4727,6 +4764,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "www.zenitron.com.tw",
       "profile_date": "1151209",
       "industry_code": "29"
     },
@@ -4844,6 +4882,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "www.fine-mat.com",
       "profile_date": "1151209",
       "industry_code": "31"
     },
@@ -5036,6 +5075,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "www.maicl.com",
       "profile_date": "1151209",
       "industry_code": "20"
     },
@@ -5089,6 +5129,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "www.juoku.com.tw",
       "profile_date": "1151209",
       "industry_code": "05"
     },
@@ -5335,6 +5376,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "http://www.mirle.com.tw",
       "profile_date": "1151209",
       "industry_code": "31"
     },
@@ -5546,6 +5588,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "www.pcltech.com",
       "profile_date": "1151209",
       "industry_code": "27"
     },
@@ -5714,6 +5757,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "http://www.truelight.com.tw",
       "profile_date": "1151209",
       "industry_code": "27"
     },
@@ -5767,6 +5811,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "https://www.hermes-testing.com.tw/",
       "profile_date": "1151209",
       "industry_code": "24"
     },
@@ -5886,6 +5931,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "www.aiptek.com.tw",
       "profile_date": "1151209",
       "industry_code": "26"
     },
@@ -6012,6 +6058,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "www.chiphope.com",
       "profile_date": "1151209",
       "industry_code": "29"
     },
@@ -6223,6 +6270,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "www.epi.episil.com",
       "profile_date": "1151209",
       "industry_code": "24"
     },
@@ -6420,6 +6468,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "https://www.jppholding.com",
       "profile_date": "1151209",
       "industry_code": "20"
     },
@@ -6580,6 +6629,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "http://www.trusval.com.tw",
       "profile_date": "1151209",
       "industry_code": "31"
     },
@@ -6793,6 +6843,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "http://www.shinruenn.com",
       "profile_date": "1151209",
       "industry_code": "14"
     },
@@ -6852,6 +6903,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "https://www.abicoasia.com.tw/",
       "profile_date": "1151209",
       "industry_code": "20"
     },
@@ -7022,6 +7074,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "www.beddingworld.com.tw",
       "profile_date": "1151209",
       "industry_code": "38"
     },
@@ -7179,6 +7232,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "http://www.dbc.com.tw/",
       "profile_date": "1151209",
       "industry_code": "21"
     },
@@ -7348,6 +7402,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "http://www.luxe.com.tw",
       "profile_date": "1151209",
       "industry_code": "05"
     },
@@ -7499,6 +7554,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "www.lintestech.com",
       "profile_date": "1151209",
       "industry_code": "28"
     },
@@ -7745,6 +7801,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "www.century.com.tw",
       "profile_date": "1151209",
       "industry_code": "10"
     },
@@ -7937,6 +7994,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "www.kunyue.com.tw",
       "profile_date": "1151209",
       "industry_code": "14"
     },
@@ -7997,6 +8055,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "https://www.newsmart.com.tw/",
       "profile_date": "1151209",
       "industry_code": "31"
     },
@@ -8082,6 +8141,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "https://www.trans-sun.com.tw/",
       "profile_date": "1151209",
       "industry_code": "28"
     },
@@ -8244,6 +8304,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "www.xuyuanpack.com",
       "profile_date": "1151209",
       "industry_code": "20"
     },
@@ -8492,6 +8553,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "http://www.yuantafutures.com.tw/",
       "profile_date": "1151209",
       "industry_code": "17"
     },
@@ -8725,6 +8787,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "www.alcormicro.com",
       "profile_date": "1151209",
       "industry_code": "24"
     },
@@ -8916,6 +8979,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "https://www.brogent.com/",
       "profile_date": "1151209",
       "industry_code": "32"
     },
@@ -9021,6 +9085,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "http://www.senhwabio.com",
       "profile_date": "1151209",
       "industry_code": "22"
     },
@@ -9100,6 +9165,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "http://www.synbiotech.com",
       "profile_date": "1151209",
       "industry_code": "02"
     },
@@ -9280,6 +9346,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "http://www.onyx-healthcare.com/",
       "profile_date": "1151209",
       "industry_code": "22"
     },
@@ -9334,6 +9401,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "https://www.hotaileasing.com.tw",
       "profile_date": "1151209",
       "industry_code": "20"
     },
@@ -9439,6 +9507,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "www.racev.com",
       "profile_date": "1151209",
       "industry_code": "12"
     },
@@ -9572,6 +9641,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "www.gtoc.com.tw",
       "profile_date": "1151209",
       "industry_code": "26"
     },
@@ -9701,6 +9771,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "http://www.aemc.com.tw",
       "profile_date": "1151209",
       "industry_code": "24"
     },
@@ -9855,6 +9926,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "https://www.naeaudio.com",
       "profile_date": "1151209",
       "industry_code": "31"
     },
@@ -10108,6 +10180,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "https://www.supreme.com.tw/",
       "profile_date": "1151209",
       "industry_code": "29"
     },
@@ -10256,6 +10329,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "https://lcyt.lcycic.com/",
       "profile_date": "1151209",
       "industry_code": "28"
     },
@@ -10310,6 +10384,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "https://www.climax.com.tw/",
       "profile_date": "1151209",
       "industry_code": "27"
     },
@@ -10542,6 +10617,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "www.compeq.com.tw",
       "profile_date": "1151209",
       "industry_code": "28"
     },
@@ -10629,6 +10705,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "www.tech-zone.com.tw",
       "profile_date": "1151209",
       "industry_code": "35"
     },
@@ -10882,6 +10959,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "https://www.eternal-group.com/Home",
       "profile_date": "1151209",
       "industry_code": "21"
     },
@@ -11036,6 +11114,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "http://www.ticp.com.tw",
       "profile_date": "1151209",
       "industry_code": "24"
     },
@@ -11185,6 +11264,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "http://www.atrack.com.tw",
       "profile_date": "1151209",
       "industry_code": "27"
     },
@@ -11296,6 +11376,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "www.aleees.com",
       "profile_date": "1151209",
       "industry_code": "28"
     },
@@ -11450,6 +11531,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "www.TrigoldHoldings.com",
       "profile_date": "1151209",
       "industry_code": "25"
     },
@@ -11663,6 +11745,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "http://www.cftc.tw",
       "profile_date": "1151209",
       "industry_code": "05"
     },
@@ -11714,6 +11797,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "https://www.biohorien.com",
       "profile_date": "1151209",
       "industry_code": "22"
     },
@@ -11884,6 +11968,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "http://www.eiso.com.tw",
       "profile_date": "1151209",
       "industry_code": "28"
     },
@@ -12034,6 +12119,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "http://www.sincere-group.com.tw",
       "profile_date": "1151209",
       "industry_code": "20"
     },
@@ -12231,6 +12317,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "http://www.u-best-inno.com/",
       "profile_date": "1151209",
       "industry_code": "21"
     },
@@ -12465,6 +12552,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "www.thermaltake.com",
       "profile_date": "1151209",
       "industry_code": "25"
     },
@@ -12654,6 +12742,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "http://www.gppc.com.tw",
       "profile_date": "1151209",
       "industry_code": "03"
     },
@@ -12705,6 +12794,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "https://www.biohorien.com",
       "profile_date": "1151209",
       "industry_code": "22"
     },
@@ -12770,6 +12860,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "https://www.hexunbio.com/",
       "profile_date": "1151209",
       "industry_code": "22"
     },
@@ -13018,6 +13109,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "https://www.aurona.com.tw/",
       "profile_date": "1151209",
       "industry_code": "28"
     },
@@ -13207,6 +13299,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "www.altratene.com/tw",
       "profile_date": "1151209",
       "industry_code": "02"
     },
@@ -13255,6 +13348,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "www.eoi.com.tw",
       "profile_date": "1151209",
       "industry_code": "12"
     },
@@ -13315,6 +13409,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "https://www.pro360.com.tw/",
       "profile_date": "1151209",
       "industry_code": "36"
     },
@@ -13455,6 +13550,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "www.thundertiger.com",
       "profile_date": "1151209",
       "industry_code": "20"
     },
@@ -13654,6 +13750,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "Http://www.waferworks.com",
       "profile_date": "1151209",
       "industry_code": "24"
     },
@@ -13711,6 +13808,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "www.apbioinc.com",
       "profile_date": "1151209",
       "industry_code": "22"
     },
@@ -13887,6 +13985,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "www.aoet.com.tw",
       "profile_date": "1151209",
       "industry_code": "26"
     },
@@ -13959,6 +14058,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "https://www.systexfintech.com/",
       "profile_date": "1151209",
       "industry_code": "30"
     },
@@ -14038,6 +14138,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "https://www.hua-yang.com.tw",
       "profile_date": "1151209",
       "industry_code": "31"
     },
@@ -14291,6 +14392,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "www.cogen.com.tw",
       "profile_date": "1151209",
       "industry_code": "23"
     },
@@ -14516,6 +14618,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "www.acesconn.com",
       "profile_date": "1151209",
       "industry_code": "28"
     },
@@ -14583,6 +14686,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "https://www.kemflogroup.com",
       "profile_date": "1151209",
       "industry_code": "35"
     },
@@ -14716,6 +14820,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "www.genomics.com.tw",
       "profile_date": "1151209",
       "industry_code": "22"
     },
@@ -14776,6 +14881,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "https://greenet.com.tw/",
       "profile_date": "1151209",
       "industry_code": "35"
     },
@@ -14836,6 +14942,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "http://www.moe.com.tw",
       "profile_date": "1151209",
       "industry_code": "24"
     },
@@ -14909,6 +15016,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "https://www.pvichem.com.tw/",
       "profile_date": "1151209",
       "industry_code": "24"
     },
@@ -15112,6 +15220,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "https://www.efm.com.tw/",
       "profile_date": "1151209",
       "industry_code": "28"
     },
@@ -15163,6 +15272,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "https://stemcytebio.com/",
       "profile_date": "1151209",
       "industry_code": "22"
     },
@@ -15230,6 +15340,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "https://www.sws.com.tw/",
       "profile_date": "1151209",
       "industry_code": "16"
     },
@@ -15302,6 +15413,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "https://www.lept.com.tw",
       "profile_date": "1151209",
       "industry_code": "35"
     },
@@ -15362,6 +15474,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "https://www.inno-stars.com/",
       "profile_date": "1151209",
       "industry_code": "24"
     },
@@ -15422,6 +15535,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "https://www.mitacmdt.com",
       "profile_date": "1151209",
       "industry_code": "12"
     },
@@ -15488,6 +15602,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "https://www.acerpure.com/tw",
       "profile_date": "1151209",
       "industry_code": "38"
     },
@@ -15657,6 +15772,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "www.atechoem.com",
       "profile_date": "1151209",
       "industry_code": "27"
     },
@@ -15884,6 +16000,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "http://www.ma-tek.com",
       "profile_date": "1151209",
       "industry_code": "31"
     },
@@ -16088,6 +16205,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "http://www.tcmbio.com/",
       "profile_date": "1151209",
       "industry_code": "22"
     },
@@ -16271,6 +16389,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "http://www.jem.com.tw",
       "profile_date": "1151209",
       "industry_code": "28"
     },
@@ -16415,6 +16534,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "http://www.goldennet.com.tw/",
       "profile_date": "1151209",
       "industry_code": "17"
     },
@@ -16475,6 +16595,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "https://www.v5.com.tw/",
       "profile_date": "1151209",
       "industry_code": "24"
     },
@@ -16623,6 +16744,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "http://www.regaljewelrygroup.com",
       "profile_date": "1151209",
       "industry_code": "18"
     },
@@ -16749,6 +16871,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "www.cwptw.com",
       "profile_date": "1151209",
       "industry_code": "35"
     },
@@ -16842,6 +16965,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "https:// www.acergaming.com",
       "profile_date": "1151209",
       "industry_code": "29"
     },
@@ -16914,6 +17038,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "www.minson.com.tw",
       "profile_date": "1151209",
       "industry_code": "37"
     },
@@ -17167,6 +17292,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "http://www.chonghong.com.tw",
       "profile_date": "1151209",
       "industry_code": "14"
     },
@@ -17248,6 +17374,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "https://www.biogend.com.tw/",
       "profile_date": "1151209",
       "industry_code": "22"
     },
@@ -17494,6 +17621,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "www.abilitycorp.com.tw",
       "profile_date": "1151209",
       "industry_code": "26"
     },
@@ -17747,6 +17875,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "www.sunon.com",
       "profile_date": "1151209",
       "industry_code": "28"
     },
@@ -17922,6 +18051,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "www.al-alloy.com.tw",
       "profile_date": "1151209",
       "industry_code": "05"
     },
@@ -18139,6 +18269,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "http://www.tmcnet.com.tw",
       "profile_date": "1151209",
       "industry_code": "24"
     },
@@ -18392,6 +18523,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "www.kinsus.com.tw",
       "profile_date": "1151209",
       "industry_code": "24"
     },
@@ -18619,6 +18751,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "www.ateenergy.com.tw",
       "profile_date": "1151209",
       "industry_code": "20"
     },
@@ -18798,6 +18931,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "http://www.ccm3s.com/",
       "profile_date": "1151209",
       "industry_code": "05"
     },
@@ -18975,6 +19109,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "www.speedtech.com.tw",
       "profile_date": "1151209",
       "industry_code": "28"
     },
@@ -19032,6 +19167,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "https://www.transcene.com.tw",
       "profile_date": "1151209",
       "industry_code": "35"
     },
@@ -19217,6 +19353,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "www.lifestyle-global.com",
       "profile_date": "1151209",
       "industry_code": "38"
     },
@@ -19430,6 +19567,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "www.foci.com.tw",
       "profile_date": "1151209",
       "industry_code": "27"
     },
@@ -19683,6 +19821,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "http://www.topoint.tw/",
       "profile_date": "1151209",
       "industry_code": "31"
     },
@@ -19807,6 +19946,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "www.axman.com.tw",
       "profile_date": "1151209",
       "industry_code": "37"
     },
@@ -20024,6 +20164,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "www.bionime.com",
       "profile_date": "1151209",
       "industry_code": "22"
     },
@@ -20280,6 +20421,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "http://www.jioushun.com.tw",
       "profile_date": "1151209",
       "industry_code": "14"
     },
@@ -20441,6 +20583,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "www.toplusglobal.com",
       "profile_date": "1151209",
       "industry_code": "16"
     },
@@ -20498,6 +20641,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "www.hcmed-inno.com",
       "profile_date": "1151209",
       "industry_code": "22"
     },
@@ -20751,6 +20895,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "www.excelsiormedical.com.tw",
       "profile_date": "1151209",
       "industry_code": "22"
     },
@@ -20804,6 +20949,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "https://www.arterychip.com/tw/",
       "profile_date": "1151209",
       "industry_code": "24"
     },
@@ -21001,6 +21147,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "http://www.jean.com.tw",
       "profile_date": "1151209",
       "industry_code": "14"
     },
@@ -21067,6 +21214,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "https://www.ampower.com.tw/",
       "profile_date": "1151209",
       "industry_code": "31"
     },
@@ -21294,6 +21442,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "http://www.hotelroyal.com.tw/chihpen/",
       "profile_date": "1151209",
       "industry_code": "16"
     },
@@ -21407,6 +21556,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "https://www.miis.com.tw",
       "profile_date": "1151209",
       "industry_code": "22"
     },
@@ -21492,6 +21642,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "https://www.gounitravel.com",
       "profile_date": "1151209",
       "industry_code": "16"
     },
@@ -21639,6 +21790,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "www.ymc.com.tw",
       "profile_date": "1151209",
       "industry_code": "24"
     },
@@ -21706,6 +21858,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "http://tewc.com.tw/",
       "profile_date": "1151209",
       "industry_code": "06"
     },
@@ -21876,6 +22029,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "http://gcsincorp.com",
       "profile_date": "1151209",
       "industry_code": "24"
     },
@@ -22094,6 +22248,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "http://www.coremaxcorp.com",
       "profile_date": "1151209",
       "industry_code": "21"
     },
@@ -22278,6 +22433,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "https://www.casing.com.tw",
       "profile_date": "1151209",
       "industry_code": "25"
     },
@@ -22382,6 +22538,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "www.whetron.com",
       "profile_date": "1151209",
       "industry_code": "31"
     },
@@ -22455,6 +22612,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "https://www.eternal-epm.com",
       "profile_date": "1151209",
       "industry_code": "28"
     },
@@ -22701,6 +22859,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "www.unimicron.com",
       "profile_date": "1151209",
       "industry_code": "28"
     },
@@ -22940,6 +23099,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "http://www.jochu.com/",
       "profile_date": "1151209",
       "industry_code": "26"
     },
@@ -22997,6 +23157,7 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "website": "https://www.pellbmt.com",
       "profile_date": "1151209",
       "industry_code": "22"
     }
