@@ -222,6 +222,15 @@
     "document_date": "",
     "verified_at": "2026-12-11"
   },
+  "3717": {
+    "code": "3717",
+    "business": "LED 車燈模組及元件、LED 號誌燈與路燈、節能照明產品及模組、LED 背光源元件及模組",
+    "source_name": "臺灣證券交易所個股資訊－聯嘉光電投資控股公司基本資料",
+    "source_type": "TWSE_company_profile",
+    "source_url": "https://www.twse.com.tw/pdf/ch/3717_ch.pdf",
+    "document_date": "2026-11-01",
+    "verified_at": "2026-12-11"
+  },
   "4130": {
     "code": "4130",
     "business": "特色學名藥研發、藥品製造與代工，並提供新藥開發技術服務及臨床試驗服務",
@@ -527,6 +536,15 @@
     "document_date": "2024-01",
     "verified_at": "2026-12-11"
   },
+  "6945": {
+    "code": "6945",
+    "business": "新藥研發",
+    "source_name": "圓祥生技官方網站－公司基本資料",
+    "source_type": "issuer_official_website",
+    "source_url": "https://www.apbioinc.com/investor-detail2-0-0.htm",
+    "document_date": "",
+    "verified_at": "2026-12-11"
+  },
   "6947": {
     "code": "6947",
     "business": "事業廢棄物焚化處理、廢熱回收及蒸餾回收，提供廢棄物處理與資源循環相關服務",
@@ -543,6 +561,16 @@
     "source_type": "issuer_official_website",
     "source_url": "https://www.trans-sun.com.tw/page/about/index.aspx?kind=3&lang=TW",
     "document_date": "",
+    "verified_at": "2026-12-11"
+  },
+  "6986": {
+    "code": "6986",
+    "business": "細胞新藥研發及授權、細胞治療相關委託開發暨製造（CMO/CDMO）服務、細胞製劑與外泌體等檢測服務",
+    "source_name": "和迅生命科學官方網站－公司股東會資料及委託製造、儀器設備介紹",
+    "source_type": "issuer_official_website",
+    "source_url": "https://www.hexunbio.com/commissioned_manufacturing/",
+    "supporting_source_url": "https://hexunbio.com/wp-content/uploads/2025/12/20250603%E8%82%A1%E6%9D%B1%E6%9C%83%E8%AD%B0%E4%BA%8B%E9%8C%84.pdf",
+    "document_date": "2025-06-03",
     "verified_at": "2026-12-11"
   },
   "7689": {
@@ -607,6 +635,16 @@
     "document_date": "",
     "verified_at": "2026-12-11"
   },
+  "7819": {
+    "code": "7819",
+    "business": "刷卡機端末設備銷售、租賃及維護、信用卡相關系統建置與維運、第三方支付、線上線下金流服務及電子發票加值服務",
+    "source_name": "精誠金融科技官方網站及公司營業報告書",
+    "source_type": "issuer_official_website_and_annual_report",
+    "source_url": "https://www.systexfintech.com/",
+    "supporting_source_url": "https://www.systexfintech.com/webapi/93e0fe38-f2f9-44d1-8010-d953bc7dc2dc",
+    "document_date": "2025",
+    "verified_at": "2026-12-11"
+  },
   "7825": {
     "code": "7825",
     "business": "光學影像產品及服務之技術開發，涵蓋光學產品、車用電子、自動化設備、AI視覺檢測軟體、半導體檢測設備、系統整合及技術顧問服務",
@@ -614,6 +652,16 @@
     "source_type": "issuer_official_annual_report",
     "source_url": "https://newsmart.com.tw/wp-content/uploads/2025/09/%E5%92%8C%E4%BA%9E-114%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf",
     "document_date": "2025",
+    "verified_at": "2026-12-11"
+  },
+  "7839": {
+    "code": "7839",
+    "business": "經營 PRO360 專業服務媒合平台，透過網站及 App 連結服務需求者與專業人士，提供報價、推薦、溝通及客源媒合服務",
+    "source_name": "櫃檯買賣中心興櫃公司公開說明資料－達人網公司簡介及公司官方投資人關係網站",
+    "source_type": "TPEx_company_profile_and_issuer_IR",
+    "source_url": "https://www.tpex.org.tw/storage/emerging_register/2025/05/1746782383_5572_CH_7839.pdf",
+    "supporting_source_url": "https://ir.pro360.com.tw/",
+    "document_date": "2025-05",
     "verified_at": "2026-12-11"
   },
   "7843": {
@@ -734,6 +782,15 @@
     "document_date": "",
     "verified_at": "2026-12-11"
   },
+  "8033": {
+    "code": "8033",
+    "business": "精密醫療器材製造與買賣；中大型無人載具、無線電遙控模型及其零配件製造與買賣；無菌包材產品製造與買賣",
+    "source_name": "臺灣證券交易所個股資訊－雷虎科技公司基本資料",
+    "source_type": "TWSE_company_profile",
+    "source_url": "https://www.twse.com.tw/pdf/ch/8033_ch.pdf",
+    "document_date": "2026-11-02",
+    "verified_at": "2026-12-11"
+  },
   "8042": {
     "code": "8042",
     "business": "鋁質電解電容器、高分子固態鋁質電容器及高分子固液混合鋁質電容器之研發、製造與銷售",
@@ -760,6 +817,15 @@
     "source_type": "TPEx_emerging_company_profile",
     "source_url": "https://www.tpex.org.tw/storage/emerging_register/2025/07/1751416489_13764_CH_8058.pdf",
     "document_date": "2025-07",
+    "verified_at": "2026-12-11"
+  },
+  "8074": {
+    "code": "8074",
+    "business": "印刷電路板（PCB）製程用材料及絕緣材料之產品開發與供應，產品包括 PCB 蓋板、墊板、輔助材料及絕緣材料",
+    "source_name": "鉅橡企業官方網站－產品介紹",
+    "source_type": "issuer_official_website",
+    "source_url": "https://www.aurona.com.tw/product",
+    "document_date": "",
     "verified_at": "2026-12-11"
   },
   "8084": {
