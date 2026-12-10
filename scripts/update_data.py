@@ -136,10 +136,10 @@ def get_daily_quote_maps():
     esb_rows = fetch_rows("https://www.tpex.org.tw/openapi/v1/tpex_esb_latest_statistics", "TPEx emerging daily quote")
     for row in esb_rows:
         code = clean(row_value(row, "SecuritiesCompanyCode", "Code", "代號", "證券代號"))
-        price = number(row_value(row, "TradePrice", "LastPrice", "成交", "成交價", "LastTradedPrice", "Close"))
+        price = number(row_value(row, "TradePrice", "LastPrice", "LatestPrice", "成交", "成交價", "LastTradedPrice", "Close"))
         basis = "興櫃最後成交價"
         if not price or price <= 0:
-            price = number(row_value(row, "AveragePrice", "日均價", "均價"))
+            price = number(row_value(row, "AveragePrice", "Average", "日均價", "均價"))
             basis = "興櫃當日均價（無最後成交價）"
         if code and price and price > 0:
             date_value = row_value(row, "Date", "資料日期", "進度日期")
