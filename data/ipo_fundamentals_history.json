@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 03:44:09 UTC+08:00",
+  "updated_at": "2026-12-11 03:45:29 UTC+08:00",
   "profiles": {
     "000104": {
       "name": "臺銀綜合證券股份有限公司",
@@ -14307,9 +14307,14 @@
       "shares_outstanding": 74274026.0,
       "auditor": "勤業眾信聯合會計師事務所",
       "website": "www.lintestech.com",
-      "business": null,
+      "business": "高速電／光傳輸線及連接器相關產品之研發、生產與銷售",
       "profile_date": "1151209",
-      "profile_source": "TWSE 上市公司基本資料"
+      "profile_source": "TWSE 上市公司基本資料",
+      "business_source": "嘉基科技官方網站－投資人專區公司基本資料",
+      "business_source_url": "https://www.lintestech.com/investors/company-info/",
+      "business_source_type": "issuer_official_website",
+      "business_document_date": "",
+      "business_retrieved_at": "2026-12-11"
     },
     "6719": {
       "name": "力智電子股份有限公司",
@@ -16821,9 +16826,14 @@
       "shares_outstanding": 266896665.0,
       "auditor": "安永聯合會計師事務所",
       "website": "www.century.com.tw",
-      "business": null,
+      "business": "鋼骨結構工程及大型鋼構製造，產品與服務涵蓋大樓建築鋼骨、工業廠房及物流倉庫鋼構，以及離岸風電水上與水下基礎鋼結構",
       "profile_date": "1151209",
-      "profile_source": "TWSE 上市公司基本資料"
+      "profile_source": "TWSE 上市公司基本資料",
+      "business_source": "世紀鋼鐵官方網站－公司基本資料及公司簡介",
+      "business_source_url": "https://www.century.com.tw/tw/investor/54/",
+      "business_source_type": "issuer_official_website",
+      "business_document_date": "",
+      "business_retrieved_at": "2026-12-11"
     },
     "1240": {
       "name": null,
@@ -17618,9 +17628,14 @@
       "shares_outstanding": 22840000.0,
       "auditor": "勤業眾信聯合會計師事務所",
       "website": "www.beddingworld.com.tw",
-      "business": null,
+      "business": "床墊及寢具之製造、銷售與通路經營，提供自有品牌及多品牌床墊寢具商品，並發展智能床墊及健康睡眠相關產品",
       "profile_date": "1151210",
-      "profile_source": "TPEx 上櫃公司基本資料"
+      "profile_source": "TPEx 上櫃公司基本資料",
+      "business_source": "床的世界官方網站－公司簡介及營業概況",
+      "business_source_url": "https://www.beddingworld.com.tw/aboutcom.php",
+      "business_source_type": "issuer_official_website",
+      "business_document_date": "",
+      "business_retrieved_at": "2026-12-11"
     },
     "2941": {
       "name": null,
@@ -21394,9 +21409,14 @@
       "shares_outstanding": 201093375.0,
       "auditor": "建智聯合會計師事務所",
       "website": "www.kunyue.com.tw",
-      "business": null,
+      "business": "房地產開發及維護服務，涵蓋住宅與大樓開發、興建及相關不動產服務",
       "profile_date": "1151210",
-      "profile_source": "TPEx 上櫃公司基本資料"
+      "profile_source": "TPEx 上櫃公司基本資料",
+      "business_source": "坤悅開發官方網站－投資人專區公司基本資料",
+      "business_source_url": "https://www.kunyue.com.tw/investors",
+      "business_source_type": "issuer_official_website",
+      "business_document_date": "",
+      "business_retrieved_at": "2026-12-11"
     },
     "5209": {
       "name": null,
@@ -25648,9 +25668,14 @@
       "shares_outstanding": 30404477.0,
       "auditor": "勤業眾信聯合會計師事務所",
       "website": "https://www.trans-sun.com.tw/",
-      "business": null,
+      "business": "電子功能性材料之設計、製造與供應，產品涵蓋導電、散熱、電磁屏蔽、絕緣、網紗、透氣膜、連接、緩衝及保護膜等材料，並提供客製化材料整合方案",
       "profile_date": "1151210",
-      "profile_source": "TPEx 上櫃公司基本資料"
+      "profile_source": "TPEx 上櫃公司基本資料",
+      "business_source": "汎瑋材料官方網站－公司簡介",
+      "business_source_url": "https://www.trans-sun.com.tw/page/about/index.aspx?kind=3&lang=TW",
+      "business_source_type": "issuer_official_website",
+      "business_document_date": "",
+      "business_retrieved_at": "2026-12-11"
     },
     "6968": {
       "name": null,

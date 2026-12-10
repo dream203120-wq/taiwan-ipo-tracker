@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 03:44:31 UTC+08:00",
+  "updated_at": "2026-12-11 03:45:49 UTC+08:00",
   "source": "公開申購承銷價：TWSE；上市收盤行情：TWSE OpenAPI；上櫃及興櫃行情：TPEx OpenAPI；主要經營業務及基本面：公開資訊觀測站／TWSE／TPEx",
   "items": [
     {
@@ -7451,7 +7451,7 @@
       "quote_status": "收盤價",
       "spread": -2.7,
       "premium": -15.0,
-      "business": null,
+      "business": "床墊及寢具之製造、銷售與通路經營，提供自有品牌及多品牌床墊寢具商品，並發展智能床墊及健康睡眠相關產品",
       "industry": "居家生活",
       "capital": 228400000.0,
       "auditor": "勤業眾信聯合會計師事務所",
@@ -7603,6 +7603,10 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "床的世界官方網站－公司簡介及營業概況",
+      "business_source_url": "https://www.beddingworld.com.tw/aboutcom.php",
+      "business_source_type": "issuer_official_website",
+      "business_retrieved_at": "2026-12-11",
       "website": "www.beddingworld.com.tw",
       "profile_date": "1151210",
       "industry_code": "38"
@@ -7968,7 +7972,7 @@
       "quote_status": "收盤價",
       "spread": -50.5,
       "premium": -16.29,
-      "business": null,
+      "business": "高速電／光傳輸線及連接器相關產品之研發、生產與銷售",
       "industry": "電子零組件業",
       "capital": 742740260.0,
       "auditor": "勤業眾信聯合會計師事務所",
@@ -8101,6 +8105,10 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "嘉基科技官方網站－投資人專區公司基本資料",
+      "business_source_url": "https://www.lintestech.com/investors/company-info/",
+      "business_source_type": "issuer_official_website",
+      "business_retrieved_at": "2026-12-11",
       "website": "www.lintestech.com",
       "profile_date": "1151209",
       "industry_code": "28"
@@ -8126,7 +8134,7 @@
       "quote_status": "收盤價",
       "spread": -23.7,
       "premium": -28.55,
-      "business": null,
+      "business": "鋼骨結構工程及大型鋼構製造，產品與服務涵蓋大樓建築鋼骨、工業廠房及物流倉庫鋼構，以及離岸風電水上與水下基礎鋼結構",
       "industry": "鋼鐵工業",
       "capital": 2668966650.0,
       "auditor": "安永聯合會計師事務所",
@@ -8354,6 +8362,10 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "世紀鋼鐵官方網站－公司基本資料及公司簡介",
+      "business_source_url": "https://www.century.com.tw/tw/investor/54/",
+      "business_source_type": "issuer_official_website",
+      "business_retrieved_at": "2026-12-11",
       "website": "www.century.com.tw",
       "profile_date": "1151209",
       "industry_code": "10"
@@ -8379,7 +8391,7 @@
       "quote_status": "收盤價",
       "spread": 3.05,
       "premium": 15.25,
-      "business": null,
+      "business": "房地產開發及維護服務，涵蓋住宅與大樓開發、興建及相關不動產服務",
       "industry": "建材營造",
       "capital": 2010933750.0,
       "auditor": "建智聯合會計師事務所",
@@ -8553,6 +8565,10 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "坤悅開發官方網站－投資人專區公司基本資料",
+      "business_source_url": "https://www.kunyue.com.tw/investors",
+      "business_source_type": "issuer_official_website",
+      "business_retrieved_at": "2026-12-11",
       "website": "www.kunyue.com.tw",
       "profile_date": "1151210",
       "industry_code": "14"
@@ -8645,7 +8661,7 @@
       "quote_status": "收盤價",
       "spread": 6.9,
       "premium": 12.55,
-      "business": null,
+      "business": "電子功能性材料之設計、製造與供應，產品涵蓋導電、散熱、電磁屏蔽、絕緣、網紗、透氣膜、連接、緩衝及保護膜等材料，並提供客製化材料整合方案",
       "industry": "電子零組件業",
       "capital": 304044770.0,
       "auditor": "勤業眾信聯合會計師事務所",
@@ -8712,6 +8728,10 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "汎瑋材料官方網站－公司簡介",
+      "business_source_url": "https://www.trans-sun.com.tw/page/about/index.aspx?kind=3&lang=TW",
+      "business_source_type": "issuer_official_website",
+      "business_retrieved_at": "2026-12-11",
       "website": "https://www.trans-sun.com.tw/",
       "profile_date": "1151210",
       "industry_code": "28"
