@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 03:42:44 UTC+08:00",
+  "updated_at": "2026-12-11 03:44:09 UTC+08:00",
   "profiles": {
     "000104": {
       "name": "臺銀綜合證券股份有限公司",
@@ -6810,9 +6810,14 @@
       "shares_outstanding": 1233820589.0,
       "auditor": "正風聯合會計師事務所",
       "website": "www.compeq.com.tw",
-      "business": null,
+      "business": "印刷電路板（PCB）之研發、設計、製造與銷售，產品涵蓋單雙面、多層板及高精密印刷電路板，並提供軟板及相關電子組裝服務",
       "profile_date": "1151209",
-      "profile_source": "TWSE 上市公司基本資料"
+      "profile_source": "TWSE 上市公司基本資料",
+      "business_source": "華通電腦官方網站－公司簡介",
+      "business_source_url": "https://www.compeq.com.tw/about01_1.php",
+      "business_source_type": "issuer_official_website",
+      "business_document_date": "",
+      "business_retrieved_at": "2026-12-11"
     },
     "2314": {
       "name": "台揚科技股份有限公司",
@@ -8843,9 +8848,14 @@
       "shares_outstanding": 478446142.0,
       "auditor": "安侯建業聯合會計師事務所",
       "website": "http://www.emic.com.tw",
-      "business": null,
+      "business": "以倉儲事業為基礎，經營穀倉及港埠倉儲服務，並拓展新零售、新媒體、寵物服務及租賃等多元事業與轉投資業務",
       "profile_date": "1151209",
-      "profile_source": "TWSE 上市公司基本資料"
+      "profile_source": "TWSE 上市公司基本資料",
+      "business_source": "東森國際官方企業社會責任網站－產品服務創新及2025營運說明",
+      "business_source_url": "https://csr.emic.com.tw/innovation.php",
+      "business_source_type": "issuer_official_website",
+      "business_document_date": "2025-12-26",
+      "business_retrieved_at": "2026-12-11"
     },
     "2615": {
       "name": "萬海航運股份有限公司",
@@ -9455,9 +9465,14 @@
       "shares_outstanding": 15422168721.0,
       "auditor": "勤業眾信聯合會計師事務所",
       "website": "https://www.sinopac.com/index.html",
-      "business": null,
+      "business": "金融控股及轉投資事業管理，旗下業務涵蓋銀行、證券、投信、租賃及創業投資等金融服務",
       "profile_date": "1151209",
-      "profile_source": "TWSE 上市公司基本資料"
+      "profile_source": "TWSE 上市公司基本資料",
+      "business_source": "永豐金控官方網站－投資人常見問答及公司簡介",
+      "business_source_url": "https://www.sinopac.com/investors/20211210153501700321.html",
+      "business_source_type": "issuer_official_website",
+      "business_document_date": "2026-04",
+      "business_retrieved_at": "2026-12-11"
     },
     "2891": {
       "name": "中國信託金融控股股份有限公司",
@@ -9947,9 +9962,14 @@
       "shares_outstanding": 260965193.0,
       "auditor": "資誠聯合會計師事務所",
       "website": "www.zenitron.com.tw",
-      "business": null,
+      "business": "半導體零組件及電子產品代理經銷，產品涵蓋積體電路、電晶體、二極體、功率模組、記憶卡及3C商品，並提供技術支援、參考設計與整體解決方案",
       "profile_date": "1151209",
-      "profile_source": "TWSE 上市公司基本資料"
+      "profile_source": "TWSE 上市公司基本資料",
+      "business_source": "增你強官方網站－公司簡介及2024永續報告書",
+      "business_source_url": "https://www.zenitron.com.tw/public/index.php/tw/about/overview",
+      "business_source_type": "issuer_official_website",
+      "business_document_date": "2025-08",
+      "business_retrieved_at": "2026-12-11"
     },
     "3029": {
       "name": "零壹科技股份有限公司",
@@ -13331,9 +13351,14 @@
       "shares_outstanding": 60000000.0,
       "auditor": "德昌聯合會計師事務所",
       "website": "www.aiptek.com.tw",
-      "business": null,
+      "business": "自有品牌 AIPTEK 數位影像及多媒體產品之研發、設計與銷售，產品涵蓋數位攝影機、數位相框、手寫數位板、行車紀錄器及相關影像產品，並承接 ODM 業務",
       "profile_date": "1151209",
-      "profile_source": "TWSE 上市公司基本資料"
+      "profile_source": "TWSE 上市公司基本資料",
+      "business_source": "天瀚科技官方網站－關於天瀚及產品資訊",
+      "business_source_url": "https://www.aiptek.com.tw/home.jsp?lang=tw",
+      "business_source_type": "issuer_official_website",
+      "business_document_date": "",
+      "business_retrieved_at": "2026-12-11"
     },
     "6226": {
       "name": "光鼎電子股份有限公司",
@@ -14558,9 +14583,14 @@
       "shares_outstanding": 54413615.0,
       "auditor": "勤業眾信聯合會計師事務所",
       "website": "www.msscorps.com",
-      "business": null,
+      "business": "半導體及高科技製程之材料分析、故障分析、表面分析、電路修補、可靠度與ESD驗證服務，並提供矽光子量測與相關分析設備及技術服務",
       "profile_date": "1151209",
-      "profile_source": "TWSE 上市公司基本資料"
+      "profile_source": "TWSE 上市公司基本資料",
+      "business_source": "汎銓科技官方網站－公司簡介及服務項目",
+      "business_source_url": "https://www.msscorps.com/ec99/rwd1520/category.asp?category_id=2",
+      "business_source_type": "issuer_official_website",
+      "business_document_date": "",
+      "business_retrieved_at": "2026-12-11"
     },
     "6831": {
       "name": "邁&#33834;科技股份有限公司",
@@ -18212,9 +18242,14 @@
       "shares_outstanding": 127259692.0,
       "auditor": "資誠聯合會計師事務所",
       "website": "http://www.truelight.com.tw",
-      "business": null,
+      "business": "光通訊及光電元件之研發、製造與銷售，產品涵蓋雷射發射元件、光接收元件、光收發次模組及光纖通訊相關產品，並提供客製化 OEM／ODM 服務",
       "profile_date": "1151210",
-      "profile_source": "TPEx 上櫃公司基本資料"
+      "profile_source": "TPEx 上櫃公司基本資料",
+      "business_source": "光環科技官方網站－產品與應用",
+      "business_source_url": "https://www.truelight.com.tw/",
+      "business_source_type": "issuer_official_website",
+      "business_document_date": "",
+      "business_retrieved_at": "2026-12-11"
     },
     "3236": {
       "name": null,
@@ -18260,9 +18295,14 @@
       "shares_outstanding": 356463418.0,
       "auditor": "資誠聯合會計師事務所",
       "website": "www.adata.com",
-      "business": null,
+      "business": "記憶體模組及快閃記憶體應用產品之研發、製造與銷售，產品涵蓋DRAM模組、SSD固態硬碟、記憶卡、USB隨身碟、外接式儲存裝置及工業級儲存方案",
       "profile_date": "1151210",
-      "profile_source": "TPEx 上櫃公司基本資料"
+      "profile_source": "TPEx 上櫃公司基本資料",
+      "business_source": "威剛科技官方網站－投資人專區公司簡介",
+      "business_source_url": "https://www.adata.com/tw/investor/",
+      "business_source_type": "issuer_official_website",
+      "business_document_date": "",
+      "business_retrieved_at": "2026-12-11"
     },
     "3264": {
       "name": null,
@@ -20497,9 +20537,14 @@
       "shares_outstanding": 72647068.0,
       "auditor": "資誠聯合會計師事務所",
       "website": "www.maicl.com",
-      "business": null,
+      "business": "航太及精密機械零組件之精密製造，專精於高精度超合金加工與特殊製程，提供製程開發、精密加工及整合性製造服務",
       "profile_date": "1151210",
-      "profile_source": "TPEx 上櫃公司基本資料"
+      "profile_source": "TPEx 上櫃公司基本資料",
+      "business_source": "晟田科技官方網站－公司介紹及核心能力",
+      "business_source_url": "https://www.maicl.com/",
+      "business_source_type": "issuer_official_website",
+      "business_document_date": "",
+      "business_retrieved_at": "2026-12-11"
     },
     "4542": {
       "name": null,
@@ -28182,9 +28227,14 @@
       "shares_outstanding": 61740000.0,
       "auditor": "勤業眾信聯合會計師事務所",
       "website": "http://www.volbin.com",
-      "business": null,
+      "business": "客用及貨用電梯、電扶梯、汽車昇降梯、防爆電梯、無塵電梯、無機房電梯與自動輸送機等設備之設計、製造、買賣、安裝、修繕及保養，另涵蓋高低壓配電盤及自動門等設備",
       "profile_date": "1151210",
-      "profile_source": "TPEx 興櫃公司基本資料"
+      "profile_source": "TPEx 興櫃公司基本資料",
+      "business_source": "宏偉電機公司簡介資料（公司產品與業務介紹；歷史公司型錄）",
+      "business_source_url": "https://archive.ncafroc.org.tw/upload/result/15841-B1001/15841-B1001_%E6%96%87%E5%AE%A3%E5%93%81_%E7%AF%80%E7%9B%AE%E5%96%AE.pdf",
+      "business_source_type": "issuer_company_brochure_archived",
+      "business_document_date": "2016 (約)",
+      "business_retrieved_at": "2026-12-11"
     },
     "4570": {
       "name": null,
