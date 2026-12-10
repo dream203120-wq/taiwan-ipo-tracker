@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 03:20:36 UTC+08:00",
+  "updated_at": "2026-12-11 03:21:56 UTC+08:00",
   "profiles": {
     "000104": {
       "name": "臺銀綜合證券股份有限公司",
@@ -30544,9 +30544,14 @@
       "shares_outstanding": 18300000.0,
       "auditor": "安永聯合會計師事務所",
       "website": "https://www.asustor.com/",
-      "business": null,
+      "business": "網路儲存裝置（NAS）設計，以及相關網路軟體、韌體、硬體與應用程式之研發及整合，提供私有雲儲存解決方案",
       "profile_date": "1151210",
-      "profile_source": "TPEx 興櫃公司基本資料"
+      "profile_source": "TPEx 興櫃公司基本資料",
+      "business_source": "證券櫃檯買賣中心興櫃公司概況資料",
+      "business_source_url": "https://www.tpex.org.tw/storage/emerging_register/2024/11/1731491929_18992_CH_7801.pdf",
+      "business_source_type": "TPEx_emerging_company_profile",
+      "business_document_date": "2024-11",
+      "business_retrieved_at": "2026-12-11"
     },
     "7808": {
       "name": null,
@@ -31075,9 +31080,14 @@
       "shares_outstanding": 27000000.0,
       "auditor": "資誠聯合會計師事務所",
       "website": "https://www.eyecaretech.com.tw",
-      "business": null,
+      "business": "眼科醫療設備及耗材代理經銷、銷售與租賃，主要包括人工水晶體、飛秒雷射白內障手術設備、眼科診斷及手術設備、屈光雷射設備，並提供屈光中心規劃與營運服務",
       "profile_date": "1151210",
-      "profile_source": "TPEx 興櫃公司基本資料"
+      "profile_source": "TPEx 興櫃公司基本資料",
+      "business_source": "證券櫃檯買賣中心興櫃公司概況資料",
+      "business_source_url": "https://www.tpex.org.tw/storage/emerging_register/2025/11/1763464236_CH_7881.pdf",
+      "business_source_type": "TPEx_emerging_company_profile",
+      "business_document_date": "2025-11",
+      "business_retrieved_at": "2026-12-11"
     },
     "7882": {
       "name": null,
