@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 03:57:12 UTC+08:00",
+  "updated_at": "2026-12-11 04:19:03 UTC+08:00",
   "profiles": {
     "000104": {
       "name": "臺銀綜合證券股份有限公司",
@@ -12378,9 +12378,14 @@
       "shares_outstanding": 90989841.0,
       "auditor": "安永聯合會計師事務所",
       "website": "www.pcltech.com",
-      "business": null,
+      "business": "光電傳輸元件及光收發模組之設計、研發、生產與銷售，產品包括光收發模組、光纖通道模組、光接收器及光學次模組零件等通訊產品",
       "profile_date": "1151209",
-      "profile_source": "TWSE 上市公司基本資料"
+      "profile_source": "TWSE 上市公司基本資料",
+      "business_source": "臺灣證券交易所－112年第1季第一上市公司財務業務說明會公司簡介（眾達-KY）",
+      "business_source_url": "https://www.twse.com.tw/rwd/staticFiles/product/publication/0001069519.pdf",
+      "business_source_type": "TWSE_official_publication",
+      "business_document_date": "2023-03-31",
+      "business_retrieved_at": "2026-12-11"
     },
     "4989": {
       "name": "李長榮科技股份有限公司",
@@ -12390,9 +12395,14 @@
       "shares_outstanding": 172776500.0,
       "auditor": "勤業眾信聯合會計師事務所",
       "website": "https://lcyt.lcycic.com/",
-      "business": null,
+      "business": "電解銅箔之設計、製造及銷售，產品涵蓋標準銅箔及高頻高速應用銅箔",
       "profile_date": "1151209",
-      "profile_source": "TWSE 上市公司基本資料"
+      "profile_source": "TWSE 上市公司基本資料",
+      "business_source": "李長榮科技官方網站－公司簡介及產品資訊",
+      "business_source_url": "https://lcyt.lcycic.com/zh/uploads/20250930_4989_CN_12cbc1ffec.pdf",
+      "business_source_type": "issuer_official_website",
+      "business_document_date": "2025-09-30",
+      "business_retrieved_at": "2026-12-11"
     },
     "4994": {
       "name": "傳奇網路遊戲股份有限公司",
@@ -12570,9 +12580,14 @@
       "shares_outstanding": 55142683.0,
       "auditor": "勤業眾信聯合會計師事務所",
       "website": "https://www.jppholding.com",
-      "business": null,
+      "business": "精密金屬機構件與數位鈑金加工，提供產品設計至成品製造的一站式服務，產品應用於航太、通訊、電子、醫療、汽車及食品加工等領域",
       "profile_date": "1151209",
-      "profile_source": "TWSE 上市公司基本資料"
+      "profile_source": "TWSE 上市公司基本資料",
+      "business_source": "臺灣證券交易所－112年第1季第一上市公司財務業務說明會公司簡介（jpp-KY）",
+      "business_source_url": "https://www.twse.com.tw/rwd/staticFiles/product/publication/0001069519.pdf",
+      "business_source_type": "TWSE_official_publication",
+      "business_document_date": "2023-03-31",
+      "business_retrieved_at": "2026-12-11"
     },
     "5285": {
       "name": "界霖科技股份有限公司",
@@ -15029,9 +15044,14 @@
       "shares_outstanding": 106126334.0,
       "auditor": "安永聯合會計師事務所",
       "website": "www.tech-zone.com.tw",
-      "business": null,
+      "business": "事業廢棄物焚化處理、廢熱回收及蒸餾回收，提供廢棄物處理與資源循環相關服務",
       "profile_date": "1151209",
-      "profile_source": "TWSE 上市公司基本資料"
+      "profile_source": "TWSE 上市公司基本資料",
+      "business_source": "台鎔科技材料官方網站－企業概要",
+      "business_source_url": "https://www.tech-zone.com.tw/big5/about_01",
+      "business_source_type": "issuer_official_website",
+      "business_document_date": "",
+      "business_retrieved_at": "2026-12-11"
     },
     "6949": {
       "name": "沛爾生技醫藥股份有限公司",
@@ -15197,9 +15217,14 @@
       "shares_outstanding": 58969450.0,
       "auditor": "安永聯合會計師事務所",
       "website": "https://www.climax.com.tw/",
-      "business": null,
+      "business": "無線通訊安防警報系統及長照警報系統之研發、製造與銷售，並整合雲端平台提供智慧安防及照護解決方案",
       "profile_date": "1151209",
-      "profile_source": "TWSE 上市公司基本資料"
+      "profile_source": "TWSE 上市公司基本資料",
+      "business_source": "大鵬科技官方網站－公司簡介及營業概況",
+      "business_source_url": "https://www.climax.com.tw/tw/business_overview.php",
+      "business_source_type": "issuer_official_website",
+      "business_document_date": "",
+      "business_retrieved_at": "2026-12-11"
     },
     "7705": {
       "name": "三商餐飲股份有限公司",
@@ -21650,9 +21675,14 @@
       "shares_outstanding": 78936891.0,
       "auditor": "勤業眾信聯合會計師事務所",
       "website": "https://www.brogent.com/",
-      "business": null,
+      "business": "體感模擬遊樂設備及其關鍵組件之研發、設計、生產與銷售，並提供軟硬體系統整合、體感劇院設計建置及數位內容製作",
       "profile_date": "1151210",
-      "profile_source": "TPEx 上櫃公司基本資料"
+      "profile_source": "TPEx 上櫃公司基本資料",
+      "business_source": "智崴資訊官方網站－公司概況及公司介紹",
+      "business_source_url": "https://www.brogent.com/zh-tw/overview.html",
+      "business_source_type": "issuer_official_website",
+      "business_document_date": "",
+      "business_retrieved_at": "2026-12-11"
     },
     "5272": {
       "name": null,
@@ -24060,9 +24090,14 @@
       "shares_outstanding": 59073685.0,
       "auditor": "資誠聯合會計師事務所",
       "website": "http://www.atrack.com.tw",
-      "business": null,
+      "business": "衛星定位監控器之研發、製造及銷售，提供車載資通訊與車隊、資產管理相關產品及服務",
       "profile_date": "1151210",
-      "profile_source": "TPEx 上櫃公司基本資料"
+      "profile_source": "TPEx 上櫃公司基本資料",
+      "business_source": "威潤科技官方網站－投資人專區公司基本資料",
+      "business_source_url": "https://www.atrack.com.tw/tw/investor/41",
+      "business_source_type": "issuer_official_website",
+      "business_document_date": "",
+      "business_retrieved_at": "2026-12-11"
     },
     "6469": {
       "name": null,
@@ -26313,9 +26348,14 @@
       "shares_outstanding": 45000000.0,
       "auditor": "安侯建業聯合會計師事務所",
       "website": "https://www.biohorien.com",
-      "business": null,
+      "business": "膠原蛋白醫療器材之研發與製造，產品包括外科及牙科用膠原蛋白基質、人工骨替代物、牙科基質、再生薄膜及骨填料",
       "profile_date": "1151210",
-      "profile_source": "TPEx 上櫃公司基本資料"
+      "profile_source": "TPEx 上櫃公司基本資料",
+      "business_source": "海昌生技官方網站－公司簡介及產品介紹",
+      "business_source_url": "https://www.biohorien.com/list/cate-125777.htm",
+      "business_source_type": "issuer_official_website",
+      "business_document_date": "",
+      "business_retrieved_at": "2026-12-11"
     },
     "7819": {
       "name": null,

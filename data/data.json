@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 03:57:40 UTC+08:00",
+  "updated_at": "2026-12-11 04:19:20 UTC+08:00",
   "source": "公開申購承銷價：TWSE；上市收盤行情：TWSE OpenAPI；上櫃及興櫃行情：TPEx OpenAPI；主要經營業務及基本面：公開資訊觀測站／TWSE／TPEx",
   "items": [
     {
@@ -5847,7 +5847,7 @@
       "quote_status": "收盤價",
       "spread": 21.5,
       "premium": 20.48,
-      "business": null,
+      "business": "光電傳輸元件及光收發模組之設計、研發、生產與銷售，產品包括光收發模組、光纖通道模組、光接收器及光學次模組零件等通訊產品",
       "industry": "通信網路業",
       "capital": 909898410.0,
       "auditor": "安永聯合會計師事務所",
@@ -6040,6 +6040,11 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "臺灣證券交易所－112年第1季第一上市公司財務業務說明會公司簡介（眾達-KY）",
+      "business_source_url": "https://www.twse.com.tw/rwd/staticFiles/product/publication/0001069519.pdf",
+      "business_source_type": "TWSE_official_publication",
+      "business_retrieved_at": "2026-12-11",
+      "business_document_date": "2023-03-31",
       "website": "www.pcltech.com",
       "profile_date": "1151209",
       "industry_code": "27"
@@ -6798,7 +6803,7 @@
       "quote_status": "收盤價",
       "spread": -82.5,
       "premium": -33.0,
-      "business": null,
+      "business": "精密金屬機構件與數位鈑金加工，提供產品設計至成品製造的一站式服務，產品應用於航太、通訊、電子、醫療、汽車及食品加工等領域",
       "industry": "其他",
       "capital": 551426830.0,
       "auditor": "勤業眾信聯合會計師事務所",
@@ -6977,6 +6982,11 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "臺灣證券交易所－112年第1季第一上市公司財務業務說明會公司簡介（jpp-KY）",
+      "business_source_url": "https://www.twse.com.tw/rwd/staticFiles/product/publication/0001069519.pdf",
+      "business_source_type": "TWSE_official_publication",
+      "business_retrieved_at": "2026-12-11",
+      "business_document_date": "2023-03-31",
       "website": "https://www.jppholding.com",
       "profile_date": "1151209",
       "industry_code": "20"
@@ -9455,7 +9465,7 @@
       "quote_status": "收盤價",
       "spread": 1.7,
       "premium": 1.98,
-      "business": null,
+      "business": "體感模擬遊樂設備及其關鍵組件之研發、設計、生產與銷售，並提供軟硬體系統整合、體感劇院設計建置及數位內容製作",
       "industry": "文化創意業",
       "capital": 789368910.0,
       "auditor": "勤業眾信聯合會計師事務所",
@@ -9628,6 +9638,10 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "智崴資訊官方網站－公司概況及公司介紹",
+      "business_source_url": "https://www.brogent.com/zh-tw/overview.html",
+      "business_source_type": "issuer_official_website",
+      "business_retrieved_at": "2026-12-11",
       "website": "https://www.brogent.com/",
       "profile_date": "1151210",
       "industry_code": "32"
@@ -10943,7 +10957,7 @@
       "quote_status": "收盤價",
       "spread": -15.4,
       "premium": -25.67,
-      "business": null,
+      "business": "電解銅箔之設計、製造及銷售，產品涵蓋標準銅箔及高頻高速應用銅箔",
       "industry": "電子零組件業",
       "capital": 1727765000.0,
       "auditor": "勤業眾信聯合會計師事務所",
@@ -11073,6 +11087,11 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "李長榮科技官方網站－公司簡介及產品資訊",
+      "business_source_url": "https://lcyt.lcycic.com/zh/uploads/20250930_4989_CN_12cbc1ffec.pdf",
+      "business_source_type": "issuer_official_website",
+      "business_retrieved_at": "2026-12-11",
+      "business_document_date": "2025-09-30",
       "website": "https://lcyt.lcycic.com/",
       "profile_date": "1151209",
       "industry_code": "28"
@@ -11098,7 +11117,7 @@
       "quote_status": "收盤價",
       "spread": -41.53,
       "premium": -23.0,
-      "business": null,
+      "business": "無線通訊安防警報系統及長照警報系統之研發、製造與銷售，並整合雲端平台提供智慧安防及照護解決方案",
       "industry": "通信網路業",
       "capital": 589694500.0,
       "auditor": "安永聯合會計師事務所",
@@ -11134,6 +11153,10 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "大鵬科技官方網站－公司簡介及營業概況",
+      "business_source_url": "https://www.climax.com.tw/tw/business_overview.php",
+      "business_source_type": "issuer_official_website",
+      "business_retrieved_at": "2026-12-11",
       "website": "https://www.climax.com.tw/",
       "profile_date": "1151209",
       "industry_code": "27"
@@ -11402,7 +11425,7 @@
       "quote_status": "收盤價",
       "spread": -15.2,
       "premium": -23.03,
-      "business": null,
+      "business": "事業廢棄物焚化處理、廢熱回收及蒸餾回收，提供廢棄物處理與資源循環相關服務",
       "industry": "綠能環保",
       "capital": 1061263340.0,
       "auditor": "安永聯合會計師事務所",
@@ -11471,6 +11494,10 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "台鎔科技材料官方網站－企業概要",
+      "business_source_url": "https://www.tech-zone.com.tw/big5/about_01",
+      "business_source_type": "issuer_official_website",
+      "business_retrieved_at": "2026-12-11",
       "website": "www.tech-zone.com.tw",
       "profile_date": "1151209",
       "industry_code": "35"
@@ -11926,7 +11953,7 @@
       "quote_status": "收盤價",
       "spread": -6.0,
       "premium": -12.85,
-      "business": null,
+      "business": "衛星定位監控器之研發、製造及銷售，提供車載資通訊與車隊、資產管理相關產品及服務",
       "industry": "通信網路業",
       "capital": 590736850.0,
       "auditor": "資誠聯合會計師事務所",
@@ -12057,6 +12084,10 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "威潤科技官方網站－投資人專區公司基本資料",
+      "business_source_url": "https://www.atrack.com.tw/tw/investor/41",
+      "business_source_type": "issuer_official_website",
+      "business_retrieved_at": "2026-12-11",
       "website": "http://www.atrack.com.tw",
       "profile_date": "1151210",
       "industry_code": "27"
@@ -12593,7 +12624,7 @@
       "quote_status": "收盤價",
       "spread": -2.82,
       "premium": -9.91,
-      "business": null,
+      "business": "膠原蛋白醫療器材之研發與製造，產品包括外科及牙科用膠原蛋白基質、人工骨替代物、牙科基質、再生薄膜及骨填料",
       "industry": "生技醫療",
       "capital": 450000000.0,
       "auditor": "安侯建業聯合會計師事務所",
@@ -12626,6 +12657,10 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "海昌生技官方網站－公司簡介及產品介紹",
+      "business_source_url": "https://www.biohorien.com/list/cate-125777.htm",
+      "business_source_type": "issuer_official_website",
+      "business_retrieved_at": "2026-12-11",
       "website": "https://www.biohorien.com",
       "profile_date": "1151210",
       "industry_code": "22"
@@ -13626,7 +13661,7 @@
       "quote_status": "收盤價",
       "spread": -6.35,
       "premium": -19.84,
-      "business": null,
+      "business": "膠原蛋白醫療器材之研發與製造，產品包括外科及牙科用膠原蛋白基質、人工骨替代物、牙科基質、再生薄膜及骨填料",
       "industry": "生技醫療",
       "capital": 450000000.0,
       "auditor": "安侯建業聯合會計師事務所",
@@ -13659,6 +13694,10 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "海昌生技官方網站－公司簡介及產品介紹",
+      "business_source_url": "https://www.biohorien.com/list/cate-125777.htm",
+      "business_source_type": "issuer_official_website",
+      "business_retrieved_at": "2026-12-11",
       "website": "https://www.biohorien.com",
       "profile_date": "1151210",
       "industry_code": "22"
