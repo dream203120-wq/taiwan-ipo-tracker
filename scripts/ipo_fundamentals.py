@@ -195,6 +195,7 @@ def profile_records(session):
                 "capital": capital,
                 "shares_outstanding": shares,
                 "auditor": first_value(row, ["簽證會計師事務所", "會計師事務所", "AccountingFirm"]),
+                "website": first_value(row, ["網址", "公司網址", "WebAddress", "Website"]),
                 "business": business,
                 "profile_date": first_value(row, ["出表日期", "資料日期", "資料年月", "Date"]),
                 "profile_source": source
@@ -1173,7 +1174,7 @@ def enrich_items(items):
         if not code:
             continue
         profile = cache.get("profiles", {}).get(code, {})
-        for field in ("business", "business_source", "business_retrieved_at", "industry", "capital", "auditor", "profile_date", "industry_code"):
+        for field in ("business", "business_source", "business_retrieved_at", "industry", "capital", "auditor", "website", "profile_date", "industry_code"):
             if profile.get(field) not in (None, ""):
                 item[field] = profile[field]
         issued = profile.get("shares_outstanding")
