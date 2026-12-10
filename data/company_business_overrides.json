@@ -55,6 +55,16 @@
     "document_date": "2026-04",
     "verified_at": "2026-12-11"
   },
+  "2938": {
+    "code": "2938",
+    "business": "床墊及寢具之製造、銷售與通路經營，提供自有品牌及多品牌床墊寢具商品，並發展智能床墊及健康睡眠相關產品",
+    "source_name": "床的世界官方網站－公司簡介及營業概況",
+    "source_type": "issuer_official_website",
+    "source_url": "https://www.beddingworld.com.tw/aboutcom.php",
+    "supporting_source_url": "https://www.beddingworld.com.tw/about.php",
+    "document_date": "",
+    "verified_at": "2026-12-11"
+  },
   "3028": {
     "code": "3028",
     "business": "半導體零組件及電子產品代理經銷，產品涵蓋積體電路、電晶體、二極體、功率模組、記憶卡及3C商品，並提供技術支援、參考設計與整體解決方案",
@@ -127,6 +137,16 @@
     "document_date": "2016 (約)",
     "verified_at": "2026-12-11",
     "source_note": "此為公司歷史簡介型錄，業務現況仍應以最新公司年報或公開說明書為準。"
+  },
+  "5206": {
+    "code": "5206",
+    "business": "房地產開發及維護服務，涵蓋住宅與大樓開發、興建及相關不動產服務",
+    "source_name": "坤悅開發官方網站－投資人專區公司基本資料",
+    "source_type": "issuer_official_website",
+    "source_url": "https://www.kunyue.com.tw/investors",
+    "supporting_source_url": "https://www.kunyue.com.tw/about",
+    "document_date": "",
+    "verified_at": "2026-12-11"
   },
   "6129": {
     "code": "6129",
@@ -205,6 +225,15 @@
     "document_date": "2019-11",
     "verified_at": "2026-12-11"
   },
+  "6715": {
+    "code": "6715",
+    "business": "高速電／光傳輸線及連接器相關產品之研發、生產與銷售",
+    "source_name": "嘉基科技官方網站－投資人專區公司基本資料",
+    "source_type": "issuer_official_website",
+    "source_url": "https://www.lintestech.com/investors/company-info/",
+    "document_date": "",
+    "verified_at": "2026-12-11"
+  },
   "6825": {
     "code": "6825",
     "business": "ARM 架構工業電腦與智慧終端設備之研發、設計及製造，產品涵蓋智慧面板電腦、工業電腦、設施管理設備、家庭自動化、嵌入式系統、數位看板及 AIoT，並提供客製化設計製造服務",
@@ -249,6 +278,15 @@
     "source_type": "TPEx_emerging_company_profile",
     "source_url": "https://www.tpex.org.tw/storage/emerging_register/2024/01/1704961744_13992_CH_6938.pdf",
     "document_date": "2024-01",
+    "verified_at": "2026-12-11"
+  },
+  "6967": {
+    "code": "6967",
+    "business": "電子功能性材料之設計、製造與供應，產品涵蓋導電、散熱、電磁屏蔽、絕緣、網紗、透氣膜、連接、緩衝及保護膜等材料，並提供客製化材料整合方案",
+    "source_name": "汎瑋材料官方網站－公司簡介",
+    "source_type": "issuer_official_website",
+    "source_url": "https://www.trans-sun.com.tw/page/about/index.aspx?kind=3&lang=TW",
+    "document_date": "",
     "verified_at": "2026-12-11"
   },
   "7710": {
@@ -430,6 +468,16 @@
     "source_url": "https://www.sdti.com.tw/about_introduction.html",
     "supporting_source_url": "https://www.sdti.com.tw/995520251124M001.pdf",
     "document_date": "2025-11-21",
+    "verified_at": "2026-12-11"
+  },
+  "9958": {
+    "code": "9958",
+    "business": "鋼骨結構工程及大型鋼構製造，產品與服務涵蓋大樓建築鋼骨、工業廠房及物流倉庫鋼構，以及離岸風電水上與水下基礎鋼結構",
+    "source_name": "世紀鋼鐵官方網站－公司基本資料及公司簡介",
+    "source_type": "issuer_official_website",
+    "source_url": "https://www.century.com.tw/tw/investor/54/",
+    "supporting_source_url": "https://www.century.com.tw/tw/about/1/",
+    "document_date": "",
     "verified_at": "2026-12-11"
   }
 }
