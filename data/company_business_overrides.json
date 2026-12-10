@@ -1,4 +1,31 @@
 {
+  "1711": {
+    "code": "1711",
+    "business": "高科技化學品之研發、生產與銷售，產品涵蓋色料化學品、特用化學品、碳粉產品、電子化學品及醫藥化學品",
+    "source_name": "永光化學官方網站－營業概況及產品項目",
+    "source_type": "issuer_official_website",
+    "source_url": "https://www.ecic.com/about/",
+    "document_date": "",
+    "verified_at": "2026-12-11"
+  },
+  "2414": {
+    "code": "2414",
+    "business": "資訊產品及服務之提供，包含資訊設備與軟硬體產品代理經銷，以及企業資訊應用相關產品與服務",
+    "source_name": "精技電腦官方網站－公司沿革與業務介紹",
+    "source_type": "issuer_official_website",
+    "source_url": "https://www.unitech.com.tw/about.aspx",
+    "document_date": "",
+    "verified_at": "2026-12-11"
+  },
+  "3691": {
+    "code": "3691",
+    "business": "太陽能電池導電漿料及鋰電池材料之研發、製造與銷售",
+    "source_name": "碩禾電子材料官方網站－公司簡介",
+    "source_type": "issuer_official_website",
+    "source_url": "https://www.gigasolar.com.tw/about-us",
+    "document_date": "",
+    "verified_at": "2026-12-11"
+  },
   "6467": {
     "code": "6467",
     "business": "新劑型藥物開發，運用透皮及透黏膜藥物傳輸平台技術，開發貼片、口溶膜與口頰溶膜等創新藥品",
@@ -14,6 +41,15 @@
     "source_name": "普達系統官方網站",
     "source_type": "issuer_official_website",
     "source_url": "https://www.poindus.com/zh/about/%E6%99%AE%E9%81%94%E7%B3%BB%E7%B5%B1/",
+    "document_date": "",
+    "verified_at": "2026-12-11"
+  },
+  "6834": {
+    "code": "6834",
+    "business": "晶片電阻及排阻之研發與製造，持續開發高品質電阻產品及相關製造技術",
+    "source_name": "天二科技官方網站－公司簡介",
+    "source_type": "issuer_official_website",
+    "source_url": "https://www.everohms.com/zh-tw/about",
     "document_date": "",
     "verified_at": "2026-12-11"
   },
@@ -68,6 +104,15 @@
     "source_type": "TPEx_emerging_company_profile",
     "source_url": "https://www.tpex.org.tw/storage/emerging_register/2025/07/1751937478_14068_CH_7843.pdf",
     "document_date": "2025-07",
+    "verified_at": "2026-12-11"
+  },
+  "7848": {
+    "code": "7848",
+    "business": "高科技廠房廠務系統工程與整合，包含主系統機電工程、Hook-Up系統管路工程，並提供相關材料、型鋼、機具租賃及零組件開發",
+    "source_name": "騏億鑫科技官方網站－公司概況及營業項目",
+    "source_type": "issuer_official_website",
+    "source_url": "https://www.chiyihsin.com/about/profile",
+    "document_date": "",
     "verified_at": "2026-12-11"
   },
   "7861": {
