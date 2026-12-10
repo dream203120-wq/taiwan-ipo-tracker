@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 03:25:03 UTC+08:00",
+  "updated_at": "2026-12-11 03:33:11 UTC+08:00",
   "source": "公開申購承銷價：TWSE；上市收盤行情：TWSE OpenAPI；上櫃及興櫃行情：TPEx OpenAPI；主要經營業務及基本面：公開資訊觀測站／TWSE／TPEx",
   "items": [
     {
@@ -906,7 +906,7 @@
       "quote_status": "興櫃最後成交價",
       "spread": 12.7,
       "premium": 21.24,
-      "business": null,
+      "business": "高階工程塑膠材料及複合材料之研發、製造及銷售，應用於半導體晶圓載具、汽機車零件、電子電機、連接器、機械設備、醫療器材及新能源儲能等領域",
       "industry": "其他電子業",
       "capital": 688000000.0,
       "auditor": "勤業眾信聯合會計師事務所",
@@ -947,6 +947,11 @@
         "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "證券櫃檯買賣中心興櫃公司概況資料（耐特科技材料）",
+      "business_source_url": "https://www.tpex.org.tw/storage/emerging_register/2025/07/1751416489_13764_CH_8058.pdf",
+      "business_source_type": "TPEx_emerging_company_profile",
+      "business_retrieved_at": "2026-12-11",
+      "business_document_date": "2025-07",
       "website": "https://www.nytex.com.tw",
       "profile_date": "1151210",
       "industry_code": "31"
@@ -972,7 +977,7 @@
       "quote_status": "收盤價",
       "spread": -1.1,
       "premium": -2.39,
-      "business": null,
+      "business": "資訊產品及服務之提供，包含資訊設備與軟硬體產品代理經銷，以及企業資訊應用相關產品與服務",
       "industry": "電子通路業",
       "capital": 1617358460.0,
       "auditor": "安永聯合會計師事務所",
@@ -1207,6 +1212,10 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "精技電腦官方網站－公司沿革與業務介紹",
+      "business_source_url": "https://www.unitech.com.tw/about.aspx",
+      "business_source_type": "issuer_official_website",
+      "business_retrieved_at": "2026-12-11",
       "website": "https://www.unitech.com.tw/",
       "profile_date": "1151209",
       "industry_code": "29"
@@ -1232,7 +1241,7 @@
       "quote_status": "收盤價",
       "spread": -1.5,
       "premium": -4.41,
-      "business": null,
+      "business": "高科技化學品之研發、生產與銷售，產品涵蓋色料化學品、特用化學品、碳粉產品、電子化學品及醫藥化學品",
       "industry": "化學工業",
       "capital": 5477522260.0,
       "auditor": "安侯建業聯合會計師事務所",
@@ -1459,6 +1468,10 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "永光化學官方網站－營業概況及產品項目",
+      "business_source_url": "https://www.ecic.com/about/",
+      "business_source_type": "issuer_official_website",
+      "business_retrieved_at": "2026-12-11",
       "website": "https://www.ecic.com/",
       "profile_date": "1151209",
       "industry_code": "21"
@@ -1614,7 +1627,7 @@
       "quote_status": "收盤價",
       "spread": 39.0,
       "premium": 48.75,
-      "business": null,
+      "business": "太陽能電池導電漿料及鋰電池材料之研發、製造與銷售",
       "industry": "光電業",
       "capital": 1018834200.0,
       "auditor": "勤業眾信聯合會計師事務所",
@@ -1773,6 +1786,10 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "碩禾電子材料官方網站－公司簡介",
+      "business_source_url": "https://www.gigasolar.com.tw/about-us",
+      "business_source_type": "issuer_official_website",
+      "business_retrieved_at": "2026-12-11",
       "website": "www.gigasolar.com.tw",
       "profile_date": "1151210",
       "industry_code": "26"
@@ -1798,7 +1815,7 @@
       "quote_status": "收盤價",
       "spread": 18.3,
       "premium": 22.87,
-      "business": null,
+      "business": "晶片電阻及排阻之研發與製造，持續開發高品質電阻產品及相關製造技術",
       "industry": "電子零組件業",
       "capital": 984710820.0,
       "auditor": "勤業眾信聯合會計師事務所",
@@ -1879,6 +1896,10 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "天二科技官方網站－公司簡介",
+      "business_source_url": "https://www.everohms.com/zh-tw/about",
+      "business_source_type": "issuer_official_website",
+      "business_retrieved_at": "2026-12-11",
       "website": "http://www.everohms.com",
       "profile_date": "1151209",
       "industry_code": "28"
@@ -2081,7 +2102,7 @@
       "quote_status": "興櫃最後成交價",
       "spread": -7.5,
       "premium": -9.38,
-      "business": null,
+      "business": "高階工程塑膠材料及複合材料之研發、製造及銷售，應用於半導體晶圓載具、汽機車零件、電子電機、連接器、機械設備、醫療器材及新能源儲能等領域",
       "industry": "其他電子業",
       "capital": 688000000.0,
       "auditor": "勤業眾信聯合會計師事務所",
@@ -2122,6 +2143,11 @@
         "date": null
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "證券櫃檯買賣中心興櫃公司概況資料（耐特科技材料）",
+      "business_source_url": "https://www.tpex.org.tw/storage/emerging_register/2025/07/1751416489_13764_CH_8058.pdf",
+      "business_source_type": "TPEx_emerging_company_profile",
+      "business_retrieved_at": "2026-12-11",
+      "business_document_date": "2025-07",
       "website": "https://www.nytex.com.tw",
       "profile_date": "1151210",
       "industry_code": "31"
@@ -2669,7 +2695,7 @@
       "quote_status": "收盤價",
       "spread": -39.65,
       "premium": -15.88,
-      "business": null,
+      "business": "高科技廠房廠務系統工程與整合，包含主系統機電工程、Hook-Up系統管路工程，並提供相關材料、型鋼、機具租賃及零組件開發",
       "industry": "其他電子業",
       "capital": 378760000.0,
       "auditor": "資誠聯合會計師事務所",
@@ -2711,6 +2737,10 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "騏億鑫科技官方網站－公司概況及營業項目",
+      "business_source_url": "https://www.chiyihsin.com/about/profile",
+      "business_source_type": "issuer_official_website",
+      "business_retrieved_at": "2026-12-11",
       "website": "https://www.chiyihsin.com/",
       "profile_date": "1151210",
       "industry_code": "31"
@@ -3486,7 +3516,7 @@
       "quote_status": "收盤價",
       "spread": -0.81,
       "premium": -1.84,
-      "business": null,
+      "business": "居家裝修及修繕相關商品與服務之銷售，涵蓋建材、五金、燈具、衛浴、廚具、家具及生活用品，並提供裝修設計、估價、安裝與施工服務",
       "industry": "居家生活",
       "capital": 1062000000.0,
       "auditor": "勤業眾信聯合會計師事務所",
@@ -3522,6 +3552,11 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "證券櫃檯買賣中心興櫃公司概況資料（特力屋）",
+      "business_source_url": "https://www.tpex.org.tw/storage/emerging_register/2025/10/1759482699_5264_CH_7867.pdf",
+      "business_source_type": "TPEx_emerging_company_profile",
+      "business_retrieved_at": "2026-12-11",
+      "business_document_date": "2025-10",
       "website": "www.trplus.com.tw",
       "profile_date": "1151209",
       "industry_code": "38"
@@ -3703,7 +3738,7 @@
       "quote_status": "收盤價",
       "spread": -30.5,
       "premium": -22.1,
-      "business": null,
+      "business": "工業電腦主機板、嵌入式工業電腦系統及工業級強固邊緣 AIoT 系統平台之研發、設計與銷售，應用於智慧零售、工業自動化、機器人、博弈娛樂及影像監控",
       "industry": "電腦及週邊設備",
       "capital": 700195800.0,
       "auditor": "安永聯合會計師事務所",
@@ -3745,6 +3780,11 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "證券櫃檯買賣中心興櫃公司概況資料（東擎科技）",
+      "business_source_url": "https://www.tpex.org.tw/storage/emerging_register/2025/10/1760518319_9192_CH_7710.pdf",
+      "business_source_type": "TPEx_emerging_company_profile",
+      "business_retrieved_at": "2026-12-11",
+      "business_document_date": "2025-10",
       "website": "https://www.asrockind.com/zh-tw/",
       "profile_date": "1151209",
       "industry_code": "25"
@@ -3770,7 +3810,7 @@
       "quote_status": "收盤價",
       "spread": 6.9,
       "premium": 11.5,
-      "business": null,
+      "business": "企業客服委外營運、講習訓練服務、客服系統建置與租賃及數位行銷服務",
       "industry": "資訊服務業",
       "capital": 328851130.0,
       "auditor": "勤業眾信聯合會計師事務所",
@@ -3844,6 +3884,11 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "證券櫃檯買賣中心上櫃申請案意見徵詢公告",
+      "business_source_url": "https://www.tpex.org.tw/storage/eb_data/11504/11501007701.html",
+      "business_source_type": "TPEx_listing_application_notice",
+      "business_retrieved_at": "2026-12-11",
+      "business_document_date": "2026-04-30",
       "website": "https://www.chainsea.com.tw/",
       "profile_date": "1151210",
       "industry_code": "30"
@@ -3869,7 +3914,7 @@
       "quote_status": "收盤價",
       "spread": 21.3,
       "premium": 31.32,
-      "business": null,
+      "business": "資訊系統整合服務，依客戶需求規劃系統解決方案與技術支援，涵蓋企業核心系統、雲端運算、大數據、人工智慧基礎建設、資訊安全及相關軟硬體整合",
       "industry": "資訊服務業",
       "capital": 146400000.0,
       "auditor": "勤業眾信聯合會計師事務所",
@@ -3930,6 +3975,11 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "證券櫃檯買賣中心興櫃公司概況資料（藍新資訊）",
+      "business_source_url": "https://www.tpex.org.tw/storage/emerging_register/2024/01/1704961744_13992_CH_6938.pdf",
+      "business_source_type": "TPEx_emerging_company_profile",
+      "business_retrieved_at": "2026-12-11",
+      "business_document_date": "2024-01",
       "website": "http://www.newebinfo.com.tw",
       "profile_date": "1151210",
       "industry_code": "30"
@@ -4261,7 +4311,7 @@
       "quote_status": "收盤價",
       "spread": 110.4,
       "premium": 104.55,
-      "business": null,
+      "business": "新劑型藥物開發，運用透皮及透黏膜藥物傳輸平台技術，開發貼片、口溶膜與口頰溶膜等創新藥品",
       "industry": "生技醫療",
       "capital": 599886150.0,
       "auditor": "資誠聯合會計師事務所",
@@ -4324,6 +4374,11 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "證券櫃檯買賣中心興櫃公司概況資料（泰合生技藥品）",
+      "business_source_url": "https://www.tpex.org.tw/storage/emerging_register/2024/12/1734573859_20768_CH_6467.pdf",
+      "business_source_type": "TPEx_emerging_company_profile",
+      "business_retrieved_at": "2026-12-11",
+      "business_document_date": "2024-12",
       "website": "www.tahopharma.com",
       "profile_date": "1151209",
       "industry_code": "22"
