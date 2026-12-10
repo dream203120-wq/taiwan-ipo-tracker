@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 03:33:11 UTC+08:00",
+  "updated_at": "2026-12-11 03:34:59 UTC+08:00",
   "source": "公開申購承銷價：TWSE；上市收盤行情：TWSE OpenAPI；上櫃及興櫃行情：TPEx OpenAPI；主要經營業務及基本面：公開資訊觀測站／TWSE／TPEx",
   "items": [
     {
@@ -2963,7 +2963,7 @@
       "quote_status": "收盤價",
       "spread": -0.7,
       "premium": -5.96,
-      "business": null,
+      "business": "專業 IC 設計，產品涵蓋顯示器驅動 IC、LED 照明驅動 IC、馬達驅動 IC、多媒體語音 IC、射頻 IC、客製化 IC 及微控制器等",
       "industry": "半導體業",
       "capital": 1805741200.0,
       "auditor": "國富浩華聯合會計師事務所",
@@ -3120,6 +3120,10 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "普誠科技官方網站－簡介與經營策略",
+      "business_source_url": "https://www.princeton.com.tw/%E9%97%9C%E6%96%BC%E6%99%AE%E8%AA%A0/%E7%B0%A1%E4%BB%8B%E8%88%87%E7%B6%93%E7%87%9F%E7%AD%96%E7%95%A5",
+      "business_source_type": "issuer_official_website",
+      "business_retrieved_at": "2026-12-11",
       "website": "http://www.princeton.com.tw",
       "profile_date": "1151210",
       "industry_code": "24"
@@ -3145,7 +3149,7 @@
       "quote_status": "收盤價",
       "spread": -124.5,
       "premium": -32.09,
-      "business": null,
+      "business": "印刷電路板（PCB）精密微型鑽針及銑刀之研發、製造與銷售，並提供 PCB 機械鑽孔及雷射鑽孔加工服務",
       "industry": "其他電子業",
       "capital": 1513295900.0,
       "auditor": "勤業眾信聯合會計師事務所",
@@ -3380,6 +3384,10 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "尖點科技官方網站－公司簡介及產品服務",
+      "business_source_url": "https://www.topoint.tw/tw/company",
+      "business_source_type": "issuer_official_website",
+      "business_retrieved_at": "2026-12-11",
       "website": "http://www.topoint.tw/",
       "profile_date": "1151209",
       "industry_code": "31"
@@ -4143,7 +4151,7 @@
       "quote_status": "收盤價",
       "spread": -1.65,
       "premium": -8.25,
-      "business": null,
+      "business": "電子及半導體產業廢料回收處理與資源再生，並提供半導體零件清洗、廢資訊品處理、貴金屬回收精鍊、半導體應用材料及廢液處理等服務",
       "industry": "綠能環保",
       "capital": 1194218290.0,
       "auditor": "安永聯合會計師事務所",
@@ -4286,6 +4294,11 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "佳龍科技官方網站及法人說明會資料",
+      "business_source_url": "https://www.sdti.com.tw/about_introduction.html",
+      "business_source_type": "issuer_official_website",
+      "business_retrieved_at": "2026-12-11",
+      "business_document_date": "2025-11-21",
       "website": "www.sdti.com.tw",
       "profile_date": "1151209",
       "industry_code": "35"
@@ -6896,7 +6909,7 @@
       "quote_status": "收盤價",
       "spread": 101.0,
       "premium": 61.21,
-      "business": null,
+      "business": "高科技及半導體廠務系統整合，提供廠務主系統、製程支援系統、特氣與特化、純水及排水系統之設計、設備製造、工程規劃施工、安裝測試與維運服務",
       "industry": "其他電子業",
       "capital": 534788780.0,
       "auditor": "勤業眾信聯合會計師事務所",
@@ -7038,6 +7051,11 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "信紘科技官方網站－公司簡介",
+      "business_source_url": "https://www.trusval.com.tw/big5/about",
+      "business_source_type": "issuer_official_website",
+      "business_retrieved_at": "2026-12-11",
+      "business_document_date": "2025-08",
       "website": "http://www.trusval.com.tw",
       "profile_date": "1151210",
       "industry_code": "31"
@@ -20529,7 +20547,7 @@
       "quote_status": "收盤價",
       "spread": 136.5,
       "premium": 107.48,
-      "business": null,
+      "business": "印刷電路板（PCB）精密微型鑽針及銑刀之研發、製造與銷售，並提供 PCB 機械鑽孔及雷射鑽孔加工服務",
       "industry": "其他電子業",
       "capital": 1513295900.0,
       "auditor": "勤業眾信聯合會計師事務所",
@@ -20764,6 +20782,10 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "尖點科技官方網站－公司簡介及產品服務",
+      "business_source_url": "https://www.topoint.tw/tw/company",
+      "business_source_type": "issuer_official_website",
+      "business_retrieved_at": "2026-12-11",
       "website": "http://www.topoint.tw/",
       "profile_date": "1151209",
       "industry_code": "31"

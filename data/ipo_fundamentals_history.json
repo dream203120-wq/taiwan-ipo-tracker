@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 03:32:51 UTC+08:00",
+  "updated_at": "2026-12-11 03:34:41 UTC+08:00",
   "profiles": {
     "000104": {
       "name": "臺銀綜合證券股份有限公司",
@@ -15535,9 +15535,14 @@
       "shares_outstanding": 151329590.0,
       "auditor": "勤業眾信聯合會計師事務所",
       "website": "http://www.topoint.tw/",
-      "business": null,
+      "business": "印刷電路板（PCB）精密微型鑽針及銑刀之研發、製造與銷售，並提供 PCB 機械鑽孔及雷射鑽孔加工服務",
       "profile_date": "1151209",
-      "profile_source": "TWSE 上市公司基本資料"
+      "profile_source": "TWSE 上市公司基本資料",
+      "business_source": "尖點科技官方網站－公司簡介及產品服務",
+      "business_source_url": "https://www.topoint.tw/tw/company",
+      "business_source_type": "issuer_official_website",
+      "business_document_date": "",
+      "business_retrieved_at": "2026-12-11"
     },
     "8028": {
       "name": "昇陽國際半導體股份有限公司",
@@ -16759,9 +16764,14 @@
       "shares_outstanding": 119421829.0,
       "auditor": "安永聯合會計師事務所",
       "website": "www.sdti.com.tw",
-      "business": null,
+      "business": "電子及半導體產業廢料回收處理與資源再生，並提供半導體零件清洗、廢資訊品處理、貴金屬回收精鍊、半導體應用材料及廢液處理等服務",
       "profile_date": "1151209",
-      "profile_source": "TWSE 上市公司基本資料"
+      "profile_source": "TWSE 上市公司基本資料",
+      "business_source": "佳龍科技官方網站及法人說明會資料",
+      "business_source_url": "https://www.sdti.com.tw/about_introduction.html",
+      "business_source_type": "issuer_official_website",
+      "business_document_date": "2025-11-21",
+      "business_retrieved_at": "2026-12-11"
     },
     "9958": {
       "name": "世紀鋼鐵結構股份有限公司",
@@ -22776,9 +22786,14 @@
       "shares_outstanding": 180574120.0,
       "auditor": "國富浩華聯合會計師事務所",
       "website": "http://www.princeton.com.tw",
-      "business": null,
+      "business": "專業 IC 設計，產品涵蓋顯示器驅動 IC、LED 照明驅動 IC、馬達驅動 IC、多媒體語音 IC、射頻 IC、客製化 IC 及微控制器等",
       "profile_date": "1151210",
-      "profile_source": "TPEx 上櫃公司基本資料"
+      "profile_source": "TPEx 上櫃公司基本資料",
+      "business_source": "普誠科技官方網站－簡介與經營策略",
+      "business_source_url": "https://www.princeton.com.tw/%E9%97%9C%E6%96%BC%E6%99%AE%E8%AA%A0/%E7%B0%A1%E4%BB%8B%E8%88%87%E7%B6%93%E7%87%9F%E7%AD%96%E7%95%A5",
+      "business_source_type": "issuer_official_website",
+      "business_document_date": "",
+      "business_retrieved_at": "2026-12-11"
     },
     "6130": {
       "name": null,
@@ -24684,9 +24699,14 @@
       "shares_outstanding": 53478878.0,
       "auditor": "勤業眾信聯合會計師事務所",
       "website": "http://www.trusval.com.tw",
-      "business": null,
+      "business": "高科技及半導體廠務系統整合，提供廠務主系統、製程支援系統、特氣與特化、純水及排水系統之設計、設備製造、工程規劃施工、安裝測試與維運服務",
       "profile_date": "1151210",
-      "profile_source": "TPEx 上櫃公司基本資料"
+      "profile_source": "TPEx 上櫃公司基本資料",
+      "business_source": "信紘科技官方網站－公司簡介",
+      "business_source_url": "https://www.trusval.com.tw/big5/about",
+      "business_source_type": "issuer_official_website",
+      "business_document_date": "2025-08",
+      "business_retrieved_at": "2026-12-11"
     },
     "6679": {
       "name": null,
