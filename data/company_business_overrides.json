@@ -7,12 +7,39 @@
     "document_date": "2025-09-23",
     "verified_at": "2026-12-11"
   },
+  "7843": {
+    "code": "7843",
+    "business": "工業級資料儲存產品與技術開發，包括工業級SD／MicroSD記憶卡、SATA及PCIe／NVMe SSD等",
+    "source_name": "櫃買中心興櫃公司概況資料",
+    "source_type": "TPEx_emerging_company_profile",
+    "source_url": "https://www.tpex.org.tw/storage/emerging_register/2025/07/1751937478_14068_CH_7843.pdf",
+    "document_date": "2024-07",
+    "verified_at": "2026-12-11"
+  },
+  "7861": {
+    "code": "7861",
+    "business": "電腦、電子及通訊產品銷售，包括電子連接器、線束及其他相關產品",
+    "source_name": "臺灣證券交易所公開說明書摘要",
+    "source_type": "TWSE_prospectus_summary",
+    "source_url": "https://wwwc.twse.com.tw/staticFiles/news/news/tsecnews/8a8216d69e5dd6ae019e63103b7e0032.pdf",
+    "document_date": "2026-05-25",
+    "verified_at": "2026-12-11"
+  },
   "7874": {
     "code": "7874",
     "business": "寵物潔牙骨及機能性點心",
     "source_type": "TWSE_prospectus_summary",
     "source_url": "https://wwwc.twse.com.tw/staticFiles/news/news/tsecnews/8a8216d69dbea9fd019dd893f3d400ba.pdf",
     "document_date": "2026-04-29",
+    "verified_at": "2026-12-11"
+  },
+  "7901": {
+    "code": "7901",
+    "business": "固定寬頻上網服務，以光纖到府（FTTH）為主，並提供家庭及企業寬頻相關加值服務",
+    "source_name": "櫃買中心興櫃公司概況資料",
+    "source_type": "TPEx_emerging_company_profile",
+    "source_url": "https://www.tpex.org.tw/storage/emerging_register/2026/01/1768184572_CH_7901.pdf",
+    "document_date": "2025-12",
     "verified_at": "2026-12-11"
   }
 }
