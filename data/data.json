@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 04:22:23 UTC+08:00",
+  "updated_at": "2026-12-11 04:40:36 UTC+08:00",
   "source": "公開申購承銷價：TWSE；上市收盤行情：TWSE OpenAPI；上櫃及興櫃行情：TPEx OpenAPI；主要經營業務及基本面：公開資訊觀測站／TWSE／TPEx",
   "items": [
     {
@@ -13750,7 +13750,7 @@
       "quote_status": "收盤價",
       "spread": -12.91,
       "premium": -29.4,
-      "business": null,
+      "business": "細胞新藥研發及授權、細胞治療相關委託開發暨製造（CMO/CDMO）服務、細胞製劑與外泌體等檢測服務",
       "industry": "生技醫療",
       "capital": 521340000.0,
       "auditor": "安侯建業聯合會計師事務所",
@@ -13797,6 +13797,11 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "和迅生命科學官方網站－公司股東會資料及委託製造、儀器設備介紹",
+      "business_source_url": "https://www.hexunbio.com/commissioned_manufacturing/",
+      "business_source_type": "issuer_official_website",
+      "business_retrieved_at": "2026-12-11",
+      "business_document_date": "2025-06-03",
       "website": "https://www.hexunbio.com/",
       "profile_date": "1151210",
       "industry_code": "22"
@@ -13822,7 +13827,7 @@
       "quote_status": "收盤價",
       "spread": -8.7,
       "premium": -17.4,
-      "business": null,
+      "business": "印刷電路板（PCB）製程用材料及絕緣材料之產品開發與供應，產品包括 PCB 蓋板、墊板、輔助材料及絕緣材料",
       "industry": "電子零組件業",
       "capital": 869744660.0,
       "auditor": "勤業眾信聯合會計師事務所",
@@ -14052,6 +14057,10 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "鉅橡企業官方網站－產品介紹",
+      "business_source_url": "https://www.aurona.com.tw/product",
+      "business_source_type": "issuer_official_website",
+      "business_retrieved_at": "2026-12-11",
       "website": "https://www.aurona.com.tw/",
       "profile_date": "1151210",
       "industry_code": "28"
@@ -14273,7 +14282,7 @@
       "quote_status": "收盤價",
       "spread": -1.0,
       "premium": -5.0,
-      "business": null,
+      "business": "LED 車燈模組及元件、LED 號誌燈與路燈、節能照明產品及模組、LED 背光源元件及模組",
       "industry": "汽車工業",
       "capital": 2203008650.0,
       "auditor": "勤業眾信聯合會計師事務所",
@@ -14303,6 +14312,11 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "臺灣證券交易所個股資訊－聯嘉光電投資控股公司基本資料",
+      "business_source_url": "https://www.twse.com.tw/pdf/ch/3717_ch.pdf",
+      "business_source_type": "TWSE_company_profile",
+      "business_retrieved_at": "2026-12-11",
+      "business_document_date": "2026-11-01",
       "website": "www.eoi.com.tw",
       "profile_date": "1151209",
       "industry_code": "12"
@@ -14328,7 +14342,7 @@
       "quote_status": "收盤價",
       "spread": 3.95,
       "premium": 10.97,
-      "business": null,
+      "business": "經營 PRO360 專業服務媒合平台，透過網站及 App 連結服務需求者與專業人士，提供報價、推薦、溝通及客源媒合服務",
       "industry": "數位雲端",
       "capital": 150960250.0,
       "auditor": "安侯建業聯合會計師事務所",
@@ -14370,6 +14384,11 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "櫃檯買賣中心興櫃公司公開說明資料－達人網公司簡介及公司官方投資人關係網站",
+      "business_source_url": "https://www.tpex.org.tw/storage/emerging_register/2025/05/1746782383_5572_CH_7839.pdf",
+      "business_source_type": "TPEx_company_profile_and_issuer_IR",
+      "business_retrieved_at": "2026-12-11",
+      "business_document_date": "2025-05",
       "website": "https://www.pro360.com.tw/",
       "profile_date": "1151210",
       "industry_code": "36"
@@ -14395,7 +14414,7 @@
       "quote_status": "收盤價",
       "spread": 4.5,
       "premium": 4.17,
-      "business": null,
+      "business": "精密醫療器材製造與買賣；中大型無人載具、無線電遙控模型及其零配件製造與買賣；無菌包材產品製造與買賣",
       "industry": "其他",
       "capital": 1646297750.0,
       "auditor": "國富浩華聯合會計師事務所",
@@ -14517,6 +14536,11 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "臺灣證券交易所個股資訊－雷虎科技公司基本資料",
+      "business_source_url": "https://www.twse.com.tw/pdf/ch/8033_ch.pdf",
+      "business_source_type": "TWSE_company_profile",
+      "business_retrieved_at": "2026-12-11",
+      "business_document_date": "2026-11-02",
       "website": "www.thundertiger.com",
       "profile_date": "1151209",
       "industry_code": "20"
@@ -14753,7 +14777,7 @@
       "quote_status": "收盤價",
       "spread": 16.6,
       "premium": 15.75,
-      "business": null,
+      "business": "新藥研發",
       "industry": "生技醫療",
       "capital": 975311600.0,
       "auditor": "資誠聯合會計師事務所",
@@ -14792,6 +14816,10 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "圓祥生技官方網站－公司基本資料",
+      "business_source_url": "https://www.apbioinc.com/investor-detail2-0-0.htm",
+      "business_source_type": "issuer_official_website",
+      "business_retrieved_at": "2026-12-11",
       "website": "www.apbioinc.com",
       "profile_date": "1151210",
       "industry_code": "22"
@@ -15000,7 +15028,7 @@
       "quote_status": "收盤價",
       "spread": -16.85,
       "premium": -33.37,
-      "business": null,
+      "business": "刷卡機端末設備銷售、租賃及維護、信用卡相關系統建置與維運、第三方支付、線上線下金流服務及電子發票加值服務",
       "industry": "資訊服務業",
       "capital": 252635000.0,
       "auditor": "勤業眾信聯合會計師事務所",
@@ -15054,6 +15082,11 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "精誠金融科技官方網站及公司營業報告書",
+      "business_source_url": "https://www.systexfintech.com/",
+      "business_source_type": "issuer_official_website_and_annual_report",
+      "business_retrieved_at": "2026-12-11",
+      "business_document_date": "2025",
       "website": "https://www.systexfintech.com/",
       "profile_date": "1151210",
       "industry_code": "30"

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 04:22:05 UTC+08:00",
+  "updated_at": "2026-12-11 04:40:05 UTC+08:00",
   "profiles": {
     "000104": {
       "name": "臺銀綜合證券股份有限公司",
@@ -11418,9 +11418,14 @@
       "shares_outstanding": 220300865.0,
       "auditor": "勤業眾信聯合會計師事務所",
       "website": "www.eoi.com.tw",
-      "business": null,
+      "business": "LED 車燈模組及元件、LED 號誌燈與路燈、節能照明產品及模組、LED 背光源元件及模組",
       "profile_date": "1151209",
-      "profile_source": "TWSE 上市公司基本資料"
+      "profile_source": "TWSE 上市公司基本資料",
+      "business_source": "臺灣證券交易所個股資訊－聯嘉光電投資控股公司基本資料",
+      "business_source_url": "https://www.twse.com.tw/pdf/ch/3717_ch.pdf",
+      "business_source_type": "TWSE_company_profile",
+      "business_document_date": "2026-11-01",
+      "business_retrieved_at": "2026-12-11"
     },
     "4104": {
       "name": "佳醫健康事業股份有限公司",
@@ -15679,9 +15684,14 @@
       "shares_outstanding": 164629775.0,
       "auditor": "國富浩華聯合會計師事務所",
       "website": "www.thundertiger.com",
-      "business": null,
+      "business": "精密醫療器材製造與買賣；中大型無人載具、無線電遙控模型及其零配件製造與買賣；無菌包材產品製造與買賣",
       "profile_date": "1151209",
-      "profile_source": "TWSE 上市公司基本資料"
+      "profile_source": "TWSE 上市公司基本資料",
+      "business_source": "臺灣證券交易所個股資訊－雷虎科技公司基本資料",
+      "business_source_url": "https://www.twse.com.tw/pdf/ch/8033_ch.pdf",
+      "business_source_type": "TWSE_company_profile",
+      "business_document_date": "2026-11-02",
+      "business_retrieved_at": "2026-12-11"
     },
     "8039": {
       "name": "台虹科技股份有限公司",
@@ -25787,9 +25797,14 @@
       "shares_outstanding": 97531160.0,
       "auditor": "資誠聯合會計師事務所",
       "website": "www.apbioinc.com",
-      "business": null,
+      "business": "新藥研發",
       "profile_date": "1151210",
-      "profile_source": "TPEx 上櫃公司基本資料"
+      "profile_source": "TPEx 上櫃公司基本資料",
+      "business_source": "圓祥生技官方網站－公司基本資料",
+      "business_source_url": "https://www.apbioinc.com/investor-detail2-0-0.htm",
+      "business_source_type": "issuer_official_website",
+      "business_document_date": "",
+      "business_retrieved_at": "2026-12-11"
     },
     "6953": {
       "name": null,
@@ -25888,9 +25903,14 @@
       "shares_outstanding": 52134000.0,
       "auditor": "安侯建業聯合會計師事務所",
       "website": "https://www.hexunbio.com/",
-      "business": null,
+      "business": "細胞新藥研發及授權、細胞治療相關委託開發暨製造（CMO/CDMO）服務、細胞製劑與外泌體等檢測服務",
       "profile_date": "1151210",
-      "profile_source": "TPEx 上櫃公司基本資料"
+      "profile_source": "TPEx 上櫃公司基本資料",
+      "business_source": "和迅生命科學官方網站－公司股東會資料及委託製造、儀器設備介紹",
+      "business_source_url": "https://www.hexunbio.com/commissioned_manufacturing/",
+      "business_source_type": "issuer_official_website",
+      "business_document_date": "2025-06-03",
+      "business_retrieved_at": "2026-12-11"
     },
     "6996": {
       "name": null,
@@ -26395,9 +26415,14 @@
       "shares_outstanding": 25263500.0,
       "auditor": "勤業眾信聯合會計師事務所",
       "website": "https://www.systexfintech.com/",
-      "business": null,
+      "business": "刷卡機端末設備銷售、租賃及維護、信用卡相關系統建置與維運、第三方支付、線上線下金流服務及電子發票加值服務",
       "profile_date": "1151210",
-      "profile_source": "TPEx 上櫃公司基本資料"
+      "profile_source": "TPEx 上櫃公司基本資料",
+      "business_source": "精誠金融科技官方網站及公司營業報告書",
+      "business_source_url": "https://www.systexfintech.com/",
+      "business_source_type": "issuer_official_website_and_annual_report",
+      "business_document_date": "2025",
+      "business_retrieved_at": "2026-12-11"
     },
     "7820": {
       "name": null,
@@ -26448,9 +26473,14 @@
       "shares_outstanding": 15096025.0,
       "auditor": "安侯建業聯合會計師事務所",
       "website": "https://www.pro360.com.tw/",
-      "business": null,
+      "business": "經營 PRO360 專業服務媒合平台，透過網站及 App 連結服務需求者與專業人士，提供報價、推薦、溝通及客源媒合服務",
       "profile_date": "1151210",
-      "profile_source": "TPEx 上櫃公司基本資料"
+      "profile_source": "TPEx 上櫃公司基本資料",
+      "business_source": "櫃檯買賣中心興櫃公司公開說明資料－達人網公司簡介及公司官方投資人關係網站",
+      "business_source_url": "https://www.tpex.org.tw/storage/emerging_register/2025/05/1746782383_5572_CH_7839.pdf",
+      "business_source_type": "TPEx_company_profile_and_issuer_IR",
+      "business_document_date": "2025-05",
+      "business_retrieved_at": "2026-12-11"
     },
     "7842": {
       "name": null,
@@ -26802,9 +26832,14 @@
       "shares_outstanding": 86974466.0,
       "auditor": "勤業眾信聯合會計師事務所",
       "website": "https://www.aurona.com.tw/",
-      "business": null,
+      "business": "印刷電路板（PCB）製程用材料及絕緣材料之產品開發與供應，產品包括 PCB 蓋板、墊板、輔助材料及絕緣材料",
       "profile_date": "1151210",
-      "profile_source": "TPEx 上櫃公司基本資料"
+      "profile_source": "TPEx 上櫃公司基本資料",
+      "business_source": "鉅橡企業官方網站－產品介紹",
+      "business_source_url": "https://www.aurona.com.tw/product",
+      "business_source_type": "issuer_official_website",
+      "business_document_date": "",
+      "business_retrieved_at": "2026-12-11"
     },
     "8076": {
       "name": null,
