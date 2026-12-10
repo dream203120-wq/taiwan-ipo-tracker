@@ -1,7 +1,7 @@
 name: Update IPO data and deploy site
 on:
   schedule:
-    - cron: "17 */4 * * *"
+    - cron: "20 11 * * 1-5"
   workflow_dispatch:
   push:
     branches: [main]
