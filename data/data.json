@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 03:38:16 UTC+08:00",
+  "updated_at": "2026-12-11 03:43:00 UTC+08:00",
   "source": "公開申購承銷價：TWSE；上市收盤行情：TWSE OpenAPI；上櫃及興櫃行情：TPEx OpenAPI；主要經營業務及基本面：公開資訊觀測站／TWSE／TPEx",
   "items": [
     {
@@ -2433,7 +2433,7 @@
       "quote_status": "收盤價",
       "spread": -15.8,
       "premium": -16.12,
-      "business": null,
+      "business": "鋁質電解電容器、高分子固態鋁質電容器及高分子固液混合鋁質電容器之研發、製造與銷售",
       "industry": "電子零組件業",
       "capital": 1314799540.0,
       "auditor": "資誠聯合會計師事務所",
@@ -2670,6 +2670,11 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "臺灣金山電子官方網站－集團資料及2023永續報告書",
+      "business_source_url": "https://www.chinsan.com/tw/about-chinsan/company-profile/",
+      "business_source_type": "issuer_official_website",
+      "business_retrieved_at": "2026-12-11",
+      "business_document_date": "2024-08",
       "website": "www.chinsan.com",
       "profile_date": "1151210",
       "industry_code": "28"
@@ -3594,7 +3599,7 @@
       "quote_status": "收盤價",
       "spread": 28.0,
       "premium": 14.36,
-      "business": null,
+      "business": "嵌入式微處理器核心矽智財（CPU IP）及相關硬體、軟體發展平台與工具鏈之研究、設計、開發、製造及銷售",
       "industry": "半導體業",
       "capital": 574509110.0,
       "auditor": "安永聯合會計師事務所",
@@ -3725,6 +3730,11 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "臺灣證券交易所個股資訊－晶心科技公司基本資料；晶心科技2024永續報告書",
+      "business_source_url": "https://www.twse.com.tw/pdf/ch/6533_ch.pdf",
+      "business_source_type": "TWSE_company_profile_and_issuer_ESG_report",
+      "business_retrieved_at": "2026-12-11",
+      "business_document_date": "2026-11-02",
       "website": "http://www.andestech.com",
       "profile_date": "1151209",
       "industry_code": "24"
@@ -4694,7 +4704,7 @@
       "quote_status": "收盤價",
       "spread": -15.85,
       "premium": -28.82,
-      "business": null,
+      "business": "健康及保健食品之生產、銷售與代工服務",
       "industry": "食品工業",
       "capital": 322530000.0,
       "auditor": "勤業眾信聯合會計師事務所",
@@ -4742,6 +4752,10 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "精華生醫官方網站－公司基本資料",
+      "business_source_url": "https://www.gin-hwa.com/basic-info",
+      "business_source_type": "issuer_official_website",
+      "business_retrieved_at": "2026-12-11",
       "website": "https://www.gin-hwa.com/",
       "profile_date": "1151210",
       "industry_code": "02"
@@ -5147,7 +5161,7 @@
       "quote_status": "收盤價",
       "spread": 1.9,
       "premium": 7.45,
-      "business": null,
+      "business": "高精細金屬遮罩之研發、製造與銷售，並提供面板設備及其零組件的精密洗淨與再生處理服務，應用於 OLED 面板蒸鍍、光電及半導體製程",
       "industry": "其他電子業",
       "capital": 713897530.0,
       "auditor": "資誠聯合會計師事務所",
@@ -5246,6 +5260,11 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "旭暉應用材料官方網站－關於旭暉及公司產品介紹",
+      "business_source_url": "https://www.fine-mat.com/about/",
+      "business_source_type": "issuer_official_website",
+      "business_retrieved_at": "2026-12-11",
+      "business_document_date": "2019-11",
       "website": "www.fine-mat.com",
       "profile_date": "1151209",
       "industry_code": "31"
@@ -5470,7 +5489,7 @@
       "quote_status": "收盤價",
       "spread": -1.65,
       "premium": -6.87,
-      "business": null,
+      "business": "汽機車及商用車車燈系統、電子開關、光源控制模組、PCB模組組件及模具之設計開發、製造與組裝，提供車用 OEM／ODM 服務",
       "industry": "電機機械",
       "capital": 507310390.0,
       "auditor": "安永聯合會計師事務所",
@@ -5505,6 +5524,10 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "儒億科技官方網站－公司簡介及全球佈局",
+      "business_source_url": "https://www.juoku.com.tw/index.php/about-juoku/",
+      "business_source_type": "issuer_official_website",
+      "business_retrieved_at": "2026-12-11",
       "website": "www.juoku.com.tw",
       "profile_date": "1151210",
       "industry_code": "05"
@@ -6176,7 +6199,7 @@
       "quote_status": "收盤價",
       "spread": -545.0,
       "premium": -24.22,
-      "business": null,
+      "business": "半導體測試及檢測設備、探針卡與相關零組件之研發及製造，並提供設備銷售、安裝、製程開發、技術支援及客製化工程服務",
       "industry": "半導體業",
       "capital": 330000000.0,
       "auditor": "資誠聯合會計師事務所",
@@ -6211,6 +6234,10 @@
         "date": "11510"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
+      "business_source": "漢民測試系統官方網站－關於我們及產品與服務",
+      "business_source_url": "https://www.hermes-testing.com.tw/about/",
+      "business_source_type": "issuer_official_website",
+      "business_retrieved_at": "2026-12-11",
       "website": "https://www.hermes-testing.com.tw/",
       "profile_date": "1151210",
       "industry_code": "24"

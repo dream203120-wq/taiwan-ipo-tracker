@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 03:37:50 UTC+08:00",
+  "updated_at": "2026-12-11 03:42:44 UTC+08:00",
   "profiles": {
     "000104": {
       "name": "臺銀綜合證券股份有限公司",
@@ -13840,9 +13840,14 @@
       "shares_outstanding": 57450911.0,
       "auditor": "安永聯合會計師事務所",
       "website": "http://www.andestech.com",
-      "business": null,
+      "business": "嵌入式微處理器核心矽智財（CPU IP）及相關硬體、軟體發展平台與工具鏈之研究、設計、開發、製造及銷售",
       "profile_date": "1151209",
-      "profile_source": "TWSE 上市公司基本資料"
+      "profile_source": "TWSE 上市公司基本資料",
+      "business_source": "臺灣證券交易所個股資訊－晶心科技公司基本資料；晶心科技2024永續報告書",
+      "business_source_url": "https://www.twse.com.tw/pdf/ch/6533_ch.pdf",
+      "business_source_type": "TWSE_company_profile_and_issuer_ESG_report",
+      "business_document_date": "2026-11-02",
+      "business_retrieved_at": "2026-12-11"
     },
     "6534": {
       "name": "正瀚生技股份有限公司",
@@ -14248,9 +14253,14 @@
       "shares_outstanding": 71389753.0,
       "auditor": "資誠聯合會計師事務所",
       "website": "www.fine-mat.com",
-      "business": null,
+      "business": "高精細金屬遮罩之研發、製造與銷售，並提供面板設備及其零組件的精密洗淨與再生處理服務，應用於 OLED 面板蒸鍍、光電及半導體製程",
       "profile_date": "1151209",
-      "profile_source": "TWSE 上市公司基本資料"
+      "profile_source": "TWSE 上市公司基本資料",
+      "business_source": "旭暉應用材料官方網站－關於旭暉及公司產品介紹",
+      "business_source_url": "https://www.fine-mat.com/about/",
+      "business_source_type": "issuer_official_website",
+      "business_document_date": "2019-11",
+      "business_retrieved_at": "2026-12-11"
     },
     "6706": {
       "name": "惠特科技股份有限公司",
@@ -24464,9 +24474,14 @@
       "shares_outstanding": 50731039.0,
       "auditor": "安永聯合會計師事務所",
       "website": "www.juoku.com.tw",
-      "business": null,
+      "business": "汽機車及商用車車燈系統、電子開關、光源控制模組、PCB模組組件及模具之設計開發、製造與組裝，提供車用 OEM／ODM 服務",
       "profile_date": "1151210",
-      "profile_source": "TPEx 上櫃公司基本資料"
+      "profile_source": "TPEx 上櫃公司基本資料",
+      "business_source": "儒億科技官方網站－公司簡介及全球佈局",
+      "business_source_url": "https://www.juoku.com.tw/index.php/about-juoku/",
+      "business_source_type": "issuer_official_website",
+      "business_document_date": "",
+      "business_retrieved_at": "2026-12-11"
     },
     "6609": {
       "name": null,
@@ -26092,9 +26107,14 @@
       "shares_outstanding": 32253000.0,
       "auditor": "勤業眾信聯合會計師事務所",
       "website": "https://www.gin-hwa.com/",
-      "business": null,
+      "business": "健康及保健食品之生產、銷售與代工服務",
       "profile_date": "1151210",
-      "profile_source": "TPEx 上櫃公司基本資料"
+      "profile_source": "TPEx 上櫃公司基本資料",
+      "business_source": "精華生醫官方網站－公司基本資料",
+      "business_source_url": "https://www.gin-hwa.com/basic-info",
+      "business_source_type": "issuer_official_website",
+      "business_document_date": "",
+      "business_retrieved_at": "2026-12-11"
     },
     "7810": {
       "name": null,
@@ -26229,9 +26249,14 @@
       "shares_outstanding": 33000000.0,
       "auditor": "資誠聯合會計師事務所",
       "website": "https://www.hermes-testing.com.tw/",
-      "business": null,
+      "business": "半導體測試及檢測設備、探針卡與相關零組件之研發及製造，並提供設備銷售、安裝、製程開發、技術支援及客製化工程服務",
       "profile_date": "1151210",
-      "profile_source": "TPEx 上櫃公司基本資料"
+      "profile_source": "TPEx 上櫃公司基本資料",
+      "business_source": "漢民測試系統官方網站－關於我們及產品與服務",
+      "business_source_url": "https://www.hermes-testing.com.tw/about/",
+      "business_source_type": "issuer_official_website",
+      "business_document_date": "",
+      "business_retrieved_at": "2026-12-11"
     },
     "7869": {
       "name": null,
@@ -26347,9 +26372,14 @@
       "shares_outstanding": 131479954.0,
       "auditor": "資誠聯合會計師事務所",
       "website": "www.chinsan.com",
-      "business": null,
+      "business": "鋁質電解電容器、高分子固態鋁質電容器及高分子固液混合鋁質電容器之研發、製造與銷售",
       "profile_date": "1151210",
-      "profile_source": "TPEx 上櫃公司基本資料"
+      "profile_source": "TPEx 上櫃公司基本資料",
+      "business_source": "臺灣金山電子官方網站－集團資料及2023永續報告書",
+      "business_source_url": "https://www.chinsan.com/tw/about-chinsan/company-profile/",
+      "business_source_type": "issuer_official_website",
+      "business_document_date": "2024-08",
+      "business_retrieved_at": "2026-12-11"
     },
     "8043": {
       "name": null,
