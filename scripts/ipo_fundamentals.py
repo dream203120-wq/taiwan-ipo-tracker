@@ -1147,10 +1147,17 @@ def enrich_items(items):
     profile_cache = cache.setdefault("profiles", {})
     for code, profile in profiles.items():
         previous = profile_cache.get(code, {})
-        profile_cache[code] = {
-            key: (value if value not in (None, "") else previous.get(key))
-            for key, value in profile.items()
-        }
+        # Keep metadata added by other enrichment stages (for example the
+        # verified MOPS business source URL and retrieval timestamp). Replacing
+        # the cache with only profile_records() fields silently discarded those
+        # extra keys on the next scheduled run.
+        merged_profile = dict(previous)
+        for key, value in profile.items():
+            if value not in (None, ""):
+                merged_profile[key] = value
+            elif key not in merged_profile:
+                merged_profile[key] = value
+        profile_cache[code] = merged_profile
 
     # Retrieve each IPO candidate's self-reported primary business from official MOPS company basic data.
     fetch_mops_business(session, items, cache, max_requests=160)
