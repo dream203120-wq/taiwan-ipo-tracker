@@ -351,6 +351,8 @@ def fetch_mops_business(session, items, cache, max_requests=220):
                 profile = profiles.setdefault(code, {})
                 profile["business"] = business
                 profile["business_source"] = "公開資訊觀測站（公司基本資料／主要經營業務）"
+                profile["business_source_url"] = "https://mops.twse.com.tw/mops/web/t05st03"
+                profile["business_source_type"] = "MOPS_company_profile"
                 profile["business_retrieved_at"] = now
                 processed[key] = {
                     "status": "ok",
@@ -1174,7 +1176,7 @@ def enrich_items(items):
         if not code:
             continue
         profile = cache.get("profiles", {}).get(code, {})
-        for field in ("business", "business_source", "business_retrieved_at", "industry", "capital", "auditor", "website", "profile_date", "industry_code"):
+        for field in ("business", "business_source", "business_source_url", "business_source_type", "business_retrieved_at", "industry", "capital", "auditor", "website", "profile_date", "industry_code"):
             if profile.get(field) not in (None, ""):
                 item[field] = profile[field]
         issued = profile.get("shares_outstanding")
