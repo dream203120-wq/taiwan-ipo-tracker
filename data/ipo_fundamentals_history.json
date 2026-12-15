@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 20:49:14 UTC+08:00",
+  "updated_at": "2026-12-16 00:19:23 UTC+08:00",
   "profiles": {
     "000104": {
       "name": "臺銀綜合證券股份有限公司",
@@ -87662,7 +87662,7 @@
     "finmind:dividends_v2:2237": {
       "status": "empty",
       "rows": 8,
-      "attempted_at": "2026-12-08T20:53:48+08:00"
+      "attempted_at": "2026-12-16T00:19:11+08:00"
     },
     "finmind:dividends_v2:2249": {
       "status": "ok",
@@ -88418,7 +88418,7 @@
     "finmind:dividends_v2:4178": {
       "status": "empty",
       "rows": 0,
-      "attempted_at": "2026-12-08T20:54:03+08:00"
+      "attempted_at": "2026-12-16T00:19:11+08:00"
     },
     "finmind:dividends_v2:4195": {
       "status": "ok",
@@ -88642,7 +88642,7 @@
     "finmind:dividends_v2:5227": {
       "status": "empty",
       "rows": 6,
-      "attempted_at": "2026-12-08T20:54:09+08:00"
+      "attempted_at": "2026-12-16T00:19:11+08:00"
     },
     "finmind:dividends_v2:5263": {
       "status": "ok",
@@ -88948,12 +88948,12 @@
     "finmind:dividends_v2:6467": {
       "status": "empty",
       "rows": 1,
-      "attempted_at": "2026-12-08T20:54:17+08:00"
+      "attempted_at": "2026-12-16T00:19:12+08:00"
     },
     "finmind:dividends_v2:6492": {
       "status": "empty",
       "rows": 2,
-      "attempted_at": "2026-12-08T20:54:17+08:00"
+      "attempted_at": "2026-12-16T00:19:12+08:00"
     },
     "finmind:dividends_v2:6533": {
       "status": "ok",
@@ -89065,7 +89065,7 @@
     "finmind:dividends_v2:6733": {
       "status": "empty",
       "rows": 3,
-      "attempted_at": "2026-12-08T20:54:21+08:00"
+      "attempted_at": "2026-12-16T00:19:12+08:00"
     },
     "finmind:dividends_v2:6796": {
       "status": "ok",
@@ -89161,7 +89161,7 @@
     "finmind:dividends_v2:6934": {
       "status": "empty",
       "rows": 1,
-      "attempted_at": "2026-12-08T20:54:24+08:00"
+      "attempted_at": "2026-12-16T00:19:13+08:00"
     },
     "finmind:dividends_v2:6938": {
       "status": "ok",
@@ -89176,7 +89176,7 @@
     "finmind:dividends_v2:6945": {
       "status": "empty",
       "rows": 1,
-      "attempted_at": "2026-12-08T20:54:25+08:00"
+      "attempted_at": "2026-12-16T00:19:13+08:00"
     },
     "finmind:dividends_v2:6947": {
       "status": "ok",
@@ -89192,7 +89192,7 @@
     "finmind:dividends_v2:6949": {
       "status": "empty",
       "rows": 1,
-      "attempted_at": "2026-12-08T20:54:26+08:00"
+      "attempted_at": "2026-12-16T00:19:14+08:00"
     },
     "finmind:dividends_v2:6961": {
       "status": "ok",
@@ -89217,7 +89217,7 @@
     "finmind:dividends_v2:6969": {
       "status": "empty",
       "rows": 1,
-      "attempted_at": "2026-12-08T20:54:27+08:00"
+      "attempted_at": "2026-12-16T00:19:14+08:00"
     },
     "finmind:dividends_v2:6983": {
       "status": "ok",
@@ -89345,7 +89345,7 @@
     "finmind:dividends_v2:7814": {
       "status": "empty",
       "rows": 0,
-      "attempted_at": "2026-12-08T20:54:34+08:00"
+      "attempted_at": "2026-12-16T00:19:14+08:00"
     },
     "finmind:dividends_v2:7818": {
       "status": "ok",
@@ -89494,7 +89494,7 @@
     "finmind:dividends_v2:7874": {
       "status": "empty",
       "rows": 0,
-      "attempted_at": "2026-12-08T20:54:41+08:00"
+      "attempted_at": "2026-12-16T00:19:15+08:00"
     },
     "finmind:dividends_v2:7889": {
       "status": "ok",
