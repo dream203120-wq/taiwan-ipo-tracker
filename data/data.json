@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 19:58:38 UTC+08:00",
+  "updated_at": "2026-12-17 01:29:43 UTC+08:00",
   "source": "公開申購承銷價：TWSE；上市收盤行情：TWSE OpenAPI；上櫃及興櫃行情：TPEx OpenAPI；主要經營業務及基本面：公開資訊觀測站／TWSE／TPEx",
   "items": [
     {
@@ -2536,8 +2536,8 @@
       "ownership": {
         "directors": 48.83,
         "directors_shares": 49748937.0,
-        "foreign": 6.47,
-        "other": 44.7,
+        "foreign": 6.52,
+        "other": 44.65,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -5444,8 +5444,8 @@
       "ownership": {
         "directors": 5.32,
         "directors_shares": 18963275.0,
-        "foreign": 14.5,
-        "other": 80.18,
+        "foreign": 14.52,
+        "other": 80.16,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -6242,8 +6242,8 @@
       "ownership": {
         "directors": 12.12,
         "directors_shares": 8803705.0,
-        "foreign": 10.44,
-        "other": 77.44,
+        "foreign": 10.46,
+        "other": 77.42,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -6965,8 +6965,8 @@
       "ownership": {
         "directors": 11.99,
         "directors_shares": 15253244.0,
-        "foreign": 4.35,
-        "other": 83.66,
+        "foreign": 4.36,
+        "other": 83.65,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -7029,8 +7029,8 @@
       "ownership": {
         "directors": 25.55,
         "directors_shares": 8430844.0,
-        "foreign": 19.53,
-        "other": 54.92,
+        "foreign": 19.54,
+        "other": 54.91,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -7296,8 +7296,8 @@
       "ownership": {
         "directors": 5.29,
         "directors_shares": 3680000.0,
-        "foreign": null,
-        "other": null,
+        "foreign": 3.16,
+        "other": 91.55,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -7899,8 +7899,8 @@
       "ownership": {
         "directors": 13.65,
         "directors_shares": 7298051.0,
-        "foreign": 6.86,
-        "other": 79.49,
+        "foreign": 6.87,
+        "other": 79.48,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -8194,8 +8194,8 @@
       "ownership": {
         "directors": 43.68,
         "directors_shares": 88505381.0,
-        "foreign": 0.64,
-        "other": 55.68,
+        "foreign": 0.65,
+        "other": 55.67,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -10190,8 +10190,8 @@
       "ownership": {
         "directors": 20.29,
         "directors_shares": 22063094.0,
-        "foreign": 7.19,
-        "other": 72.52,
+        "foreign": 7.21,
+        "other": 72.5,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -11252,8 +11252,8 @@
       "ownership": {
         "directors": 11.83,
         "directors_shares": 11205380.0,
-        "foreign": 14.53,
-        "other": 73.64,
+        "foreign": 15.01,
+        "other": 73.16,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -13958,8 +13958,8 @@
       "ownership": {
         "directors": 10.22,
         "directors_shares": 22676152.0,
-        "foreign": 7.52,
-        "other": 82.26,
+        "foreign": 7.58,
+        "other": 82.2,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -14802,8 +14802,8 @@
       "ownership": {
         "directors": 10.84,
         "directors_shares": 9429524.0,
-        "foreign": 6.66,
-        "other": 82.5,
+        "foreign": 6.67,
+        "other": 82.49,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -15492,8 +15492,8 @@
       "ownership": {
         "directors": 3.41,
         "directors_shares": 21860032.0,
-        "foreign": 25.89,
-        "other": 70.7,
+        "foreign": 24.0,
+        "other": 72.59,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -15748,8 +15748,8 @@
       "ownership": {
         "directors": 14.13,
         "directors_shares": 20837789.0,
-        "foreign": 7.89,
-        "other": 77.98,
+        "foreign": 7.9,
+        "other": 77.97,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -15827,8 +15827,8 @@
       "ownership": {
         "directors": 55.4,
         "directors_shares": 13996500.0,
-        "foreign": 1.01,
-        "other": 43.59,
+        "foreign": 1.02,
+        "other": 43.58,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -17048,8 +17048,8 @@
       "ownership": {
         "directors": 16.63,
         "directors_shares": 6402067.0,
-        "foreign": 0.51,
-        "other": 82.86,
+        "foreign": 0.52,
+        "other": 82.85,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -20723,8 +20723,8 @@
       "ownership": {
         "directors": 6.2,
         "directors_shares": 11000726.0,
-        "foreign": 14.41,
-        "other": 79.39,
+        "foreign": 14.42,
+        "other": 79.38,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -21093,8 +21093,8 @@
       "ownership": {
         "directors": 24.69,
         "directors_shares": 48446920.0,
-        "foreign": 24.38,
-        "other": 50.93,
+        "foreign": 24.39,
+        "other": 50.92,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -21569,8 +21569,8 @@
       "ownership": {
         "directors": 9.34,
         "directors_shares": 10613482.0,
-        "foreign": 28.76,
-        "other": 61.9,
+        "foreign": 28.78,
+        "other": 61.88,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -24145,8 +24145,8 @@
       "ownership": {
         "directors": 0.02,
         "directors_shares": 20843.0,
-        "foreign": 26.34,
-        "other": 73.64,
+        "foreign": 26.36,
+        "other": 73.62,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
