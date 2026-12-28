@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 19:52:25 UTC+08:00",
+  "updated_at": "2026-12-28 20:01:13 UTC+08:00",
   "source": "公開申購承銷價：TWSE；上市收盤行情：TWSE OpenAPI；上櫃及興櫃行情：TPEx OpenAPI；主要經營業務及基本面：公開資訊觀測站／TWSE／TPEx",
   "items": [
     {
@@ -20,7 +20,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": 6.0,
       "premium": 3.75,
       "business": null,
@@ -110,13 +110,13 @@
       "ownership": {
         "directors": 24.42,
         "directors_shares": 9065771.0,
-        "foreign": 4.83,
-        "other": 70.75,
+        "foreign": 4.91,
+        "other": 70.67,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "www.cicahuntek.com.tw",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "31"
     },
     {
@@ -186,7 +186,7 @@
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "https://www.starlux-airlines.com/",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "15"
     },
     {
@@ -207,7 +207,7 @@
       "quote_time": "2026-12-24 163005",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心興櫃股票當日行情表",
-      "quote_status": "興櫃最後成交價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": 44.45,
       "premium": 23.57,
       "business": null,
@@ -252,7 +252,7 @@
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "http://www.feastogether.com",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "16"
     },
     {
@@ -273,7 +273,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": 9.9,
       "premium": 17.52,
       "business": null,
@@ -514,7 +514,7 @@
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "www.jyd.com.tw",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "35"
     },
     {
@@ -725,7 +725,7 @@
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "www.mitac.com",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "25"
     },
     {
@@ -746,7 +746,7 @@
       "quote_time": "2026-12-24 163005",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心興櫃股票當日行情表",
-      "quote_status": "興櫃最後成交價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": 6.87,
       "premium": 18.88,
       "business": "PIC/S GMP無菌製劑及分子影像藥物（放射性藥物）製造銷售暨新藥研發",
@@ -810,7 +810,7 @@
       "business_retrieved_at": "2026-12-11",
       "business_document_date": "2025-09-23",
       "website": "https://www.petpharmbio.com",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "22"
     },
     {
@@ -831,7 +831,7 @@
       "quote_time": "2026-12-24 163005",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心興櫃股票當日行情表",
-      "quote_status": "興櫃最後成交價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": 6.66,
       "premium": 31.28,
       "business": "端點銷售系統（POS）、自助服務機（Kiosk）、工業電腦及商用顯示器等商用運算設備之設計、製造與銷售",
@@ -999,7 +999,7 @@
       "quote_time": "2026-12-24 163005",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心興櫃股票當日行情表",
-      "quote_status": "興櫃最後成交價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": 10.05,
       "premium": 22.26,
       "business": "眼科醫療設備及耗材代理經銷、銷售與租賃，主要包括人工水晶體、飛秒雷射白內障手術設備、眼科診斷及手術設備、屈光雷射設備，並提供屈光中心規劃與營運服務",
@@ -1043,7 +1043,7 @@
       "business_retrieved_at": "2026-12-11",
       "business_document_date": "2025-11",
       "website": "https://www.eyecaretech.com.tw",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "22"
     },
     {
@@ -1064,7 +1064,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": 0.35,
       "premium": 3.5,
       "business": null,
@@ -1254,7 +1254,7 @@
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "http://www.cipherlab.com.tw",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "25"
     },
     {
@@ -1298,7 +1298,7 @@
       "business_retrieved_at": "2026-12-11",
       "business_document_date": "2026-04-29",
       "website": "https://npic-group.com/",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "20"
     },
     {
@@ -1364,7 +1364,7 @@
       "business_retrieved_at": "2026-12-11",
       "business_document_date": "2025-07",
       "website": "http://www.embestor.com",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "24"
     },
     {
@@ -1385,7 +1385,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": 22.0,
       "premium": 30.56,
       "business": "客用及貨用電梯、電扶梯、汽車昇降梯、防爆電梯、無塵電梯、無機房電梯與自動輸送機等設備之設計、製造、買賣、安裝、修繕及保養，另涵蓋高低壓配電盤及自動門等設備",
@@ -1535,8 +1535,8 @@
       "ownership": {
         "directors": 24.97,
         "directors_shares": 15419157.0,
-        "foreign": 6.98,
-        "other": 68.05,
+        "foreign": 7.07,
+        "other": 67.96,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -1546,7 +1546,7 @@
       "business_retrieved_at": "2026-12-11",
       "business_document_date": "2016 (約)",
       "website": "http://www.volbin.com",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "05"
     },
     {
@@ -1567,7 +1567,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": 9.87,
       "premium": 52.28,
       "business": "電源管理IC之設計、研發及銷售，產品包括線性穩壓器、PWM控制器、電池保護及驅動器IC等",
@@ -1606,7 +1606,7 @@
       "ownership": {
         "directors": null,
         "directors_shares": null,
-        "foreign": 7.21,
+        "foreign": 7.23,
         "other": null,
         "date": null
       },
@@ -1617,7 +1617,7 @@
       "business_retrieved_at": "2026-12-11",
       "business_document_date": "2025-12",
       "website": "http://www.gstekic.com",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "24"
     },
     {
@@ -1683,7 +1683,7 @@
       "business_retrieved_at": "2026-12-11",
       "business_document_date": "2025-12",
       "website": "https://www.dadabroadband.com/",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "27"
     },
     {
@@ -1704,7 +1704,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": 30.8,
       "premium": 68.14,
       "business": "網路儲存裝置（NAS）設計，以及相關網路軟體、韌體、硬體與應用程式之研發及整合，提供私有雲儲存解決方案",
@@ -1750,8 +1750,8 @@
       "ownership": {
         "directors": 41.61,
         "directors_shares": 8654649.0,
-        "foreign": 12.08,
-        "other": 46.31,
+        "foreign": 12.12,
+        "other": 46.27,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -1761,7 +1761,7 @@
       "business_retrieved_at": "2026-12-11",
       "business_document_date": "2024-11",
       "website": "https://www.asustor.com/",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "30"
     },
     {
@@ -1827,7 +1827,7 @@
       "business_retrieved_at": "2026-12-11",
       "business_document_date": "2025-11",
       "website": "www.bellwether-corp.com",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "28"
     },
     {
@@ -1899,7 +1899,7 @@
       "business_retrieved_at": "2026-12-11",
       "business_document_date": "2025-07",
       "website": "https://www.nytex.com.tw",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "31"
     },
     {
@@ -2163,7 +2163,7 @@
       "business_source_type": "issuer_official_website",
       "business_retrieved_at": "2026-12-11",
       "website": "https://www.unitech.com.tw/",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "29"
     },
     {
@@ -2419,7 +2419,7 @@
       "business_source_type": "issuer_official_website",
       "business_retrieved_at": "2026-12-11",
       "website": "https://www.ecic.com/",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "21"
     },
     {
@@ -2440,7 +2440,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": -3.84,
       "premium": -8.14,
       "business": "保健食品研發、銷售及品牌經營，並經營寵物食品、用品等相關產品",
@@ -2484,7 +2484,7 @@
       "business_retrieved_at": "2026-12-11",
       "business_document_date": "2025-12",
       "website": "https://tsagroup.com.tw/",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "02"
     },
     {
@@ -2505,7 +2505,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": -27.61,
       "premium": -13.73,
       "business": "配電盤設備研發、製造及銷售，並提供智能配電系統整合、電力監測與設計安裝服務",
@@ -2549,7 +2549,7 @@
       "business_retrieved_at": "2026-12-11",
       "business_document_date": "2025-12",
       "website": "https://www.horngyu.com",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "05"
     },
     {
@@ -2570,7 +2570,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": 38.0,
       "premium": 47.5,
       "business": "太陽能電池導電漿料及鋰電池材料之研發、製造與銷售",
@@ -2727,8 +2727,8 @@
       "ownership": {
         "directors": 48.83,
         "directors_shares": 49748937.0,
-        "foreign": 6.13,
-        "other": 45.04,
+        "foreign": 6.3,
+        "other": 44.87,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -2737,7 +2737,7 @@
       "business_source_type": "issuer_official_website",
       "business_retrieved_at": "2026-12-11",
       "website": "www.gigasolar.com.tw",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "26"
     },
     {
@@ -2847,7 +2847,7 @@
       "business_source_type": "issuer_official_website",
       "business_retrieved_at": "2026-12-11",
       "website": "http://www.everohms.com",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "28"
     },
     {
@@ -2868,7 +2868,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": 4.0,
       "premium": 4.44,
       "business": "客用及貨用電梯、電扶梯、汽車昇降梯、防爆電梯、無塵電梯、無機房電梯與自動輸送機等設備之設計、製造、買賣、安裝、修繕及保養，另涵蓋高低壓配電盤及自動門等設備",
@@ -3018,8 +3018,8 @@
       "ownership": {
         "directors": 24.97,
         "directors_shares": 15419157.0,
-        "foreign": 6.98,
-        "other": 68.05,
+        "foreign": 7.07,
+        "other": 67.96,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -3029,7 +3029,7 @@
       "business_retrieved_at": "2026-12-11",
       "business_document_date": "2016 (約)",
       "website": "http://www.volbin.com",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "05"
     },
     {
@@ -3101,7 +3101,7 @@
       "business_retrieved_at": "2026-12-11",
       "business_document_date": "2025-07",
       "website": "https://www.nytex.com.tw",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "31"
     },
     {
@@ -3366,7 +3366,7 @@
       "business_retrieved_at": "2026-12-11",
       "business_document_date": "2026-04",
       "website": "https://www.sinopac.com/index.html",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "17"
     },
     {
@@ -3387,7 +3387,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": -28.6,
       "premium": -29.18,
       "business": "鋁質電解電容器、高分子固態鋁質電容器及高分子固液混合鋁質電容器之研發、製造與銷售",
@@ -3622,8 +3622,8 @@
       "ownership": {
         "directors": 10.11,
         "directors_shares": 14449565.0,
-        "foreign": 6.65,
-        "other": 83.24,
+        "foreign": 6.77,
+        "other": 83.12,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -3633,7 +3633,7 @@
       "business_retrieved_at": "2026-12-11",
       "business_document_date": "2024-08",
       "website": "www.chinsan.com",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "28"
     },
     {
@@ -3654,7 +3654,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": 0.35,
       "premium": 0.14,
       "business": "高科技廠房廠務系統工程與整合，包含主系統機電工程、Hook-Up系統管路工程，並提供相關材料、型鋼、機具租賃及零組件開發",
@@ -3694,8 +3694,8 @@
       "ownership": {
         "directors": 13.36,
         "directors_shares": 5060166.0,
-        "foreign": 0.11,
-        "other": 86.53,
+        "foreign": 0.07,
+        "other": 86.57,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -3704,7 +3704,7 @@
       "business_source_type": "issuer_official_website",
       "business_retrieved_at": "2026-12-11",
       "website": "https://www.chiyihsin.com/",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "31"
     },
     {
@@ -3906,7 +3906,7 @@
       "business_retrieved_at": "2026-12-11",
       "business_document_date": "2025-12-26",
       "website": "http://www.emic.com.tw",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "20"
     },
     {
@@ -3927,7 +3927,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": -1.2,
       "premium": -10.21,
       "business": "專業 IC 設計，產品涵蓋顯示器驅動 IC、LED 照明驅動 IC、馬達驅動 IC、多媒體語音 IC、射頻 IC、客製化 IC 及微控制器等",
@@ -4082,8 +4082,8 @@
       "ownership": {
         "directors": 11.56,
         "directors_shares": 20868331.0,
-        "foreign": 1.0,
-        "other": 87.44,
+        "foreign": 0.92,
+        "other": 87.52,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -4092,7 +4092,7 @@
       "business_source_type": "issuer_official_website",
       "business_retrieved_at": "2026-12-11",
       "website": "http://www.princeton.com.tw",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "24"
     },
     {
@@ -4356,7 +4356,7 @@
       "business_source_type": "issuer_official_website",
       "business_retrieved_at": "2026-12-11",
       "website": "http://www.topoint.tw/",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "31"
     },
     {
@@ -4377,7 +4377,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": -4.11,
       "premium": -18.02,
       "business": "ARM 架構工業電腦與智慧終端設備之研發、設計及製造，產品涵蓋智慧面板電腦、工業電腦、設施管理設備、家庭自動化、嵌入式系統、數位看板及 AIoT，並提供客製化設計製造服務",
@@ -4461,8 +4461,8 @@
       "ownership": {
         "directors": 38.77,
         "directors_shares": 17287361.0,
-        "foreign": 0.32,
-        "other": 60.91,
+        "foreign": 0.31,
+        "other": 60.92,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -4471,7 +4471,7 @@
       "business_source_type": "issuer_official_website",
       "business_retrieved_at": "2026-12-11",
       "website": "https://www.qbictechnology.com",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "25"
     },
     {
@@ -4537,7 +4537,7 @@
       "business_retrieved_at": "2026-12-11",
       "business_document_date": "2025-10",
       "website": "www.trplus.com.tw",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "38"
     },
     {
@@ -4698,7 +4698,7 @@
       "business_retrieved_at": "2026-12-11",
       "business_document_date": "2026-11-02",
       "website": "http://www.andestech.com",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "24"
     },
     {
@@ -4770,7 +4770,7 @@
       "business_retrieved_at": "2026-12-11",
       "business_document_date": "2025-10",
       "website": "https://www.asrockind.com/zh-tw/",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "25"
     },
     {
@@ -4791,7 +4791,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": 20.0,
       "premium": 33.33,
       "business": "企業客服委外營運、講習訓練服務、客服系統建置與租賃及數位行銷服務",
@@ -4863,8 +4863,8 @@
       "ownership": {
         "directors": 13.89,
         "directors_shares": 4567615.0,
-        "foreign": 0.33,
-        "other": 85.78,
+        "foreign": 0.27,
+        "other": 85.84,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -4874,7 +4874,7 @@
       "business_retrieved_at": "2026-12-11",
       "business_document_date": "2026-04-30",
       "website": "https://www.chainsea.com.tw/",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "30"
     },
     {
@@ -4895,7 +4895,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": 41.5,
       "premium": 61.03,
       "business": "資訊系統整合服務，依客戶需求規劃系統解決方案與技術支援，涵蓋企業核心系統、雲端運算、大數據、人工智慧基礎建設、資訊安全及相關軟硬體整合",
@@ -4954,8 +4954,8 @@
       "ownership": {
         "directors": 47.52,
         "directors_shares": 6957224.0,
-        "foreign": 0.91,
-        "other": 51.57,
+        "foreign": 1.44,
+        "other": 51.04,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -4965,7 +4965,7 @@
       "business_retrieved_at": "2026-12-11",
       "business_document_date": "2024-01",
       "website": "http://www.newebinfo.com.tw",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "30"
     },
     {
@@ -4986,7 +4986,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": -7.6,
       "premium": -11.52,
       "business": "汽車空調壓縮機、熱交換器及相關零部件之製造與銷售",
@@ -5097,8 +5097,8 @@
       "ownership": {
         "directors": 18.84,
         "directors_shares": 5968204.0,
-        "foreign": 10.07,
-        "other": 71.09,
+        "foreign": 10.06,
+        "other": 71.1,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -5107,7 +5107,7 @@
       "business_source_type": "issuer_official_website",
       "business_retrieved_at": "2026-12-11",
       "website": "https://www.young-shine.com.tw/",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "05"
     },
     {
@@ -5280,7 +5280,7 @@
       "business_retrieved_at": "2026-12-11",
       "business_document_date": "2025-11-21",
       "website": "www.sdti.com.tw",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "35"
     },
     {
@@ -5373,7 +5373,7 @@
       "business_retrieved_at": "2026-12-11",
       "business_document_date": "2024-12",
       "website": "www.tahopharma.com",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "22"
     },
     {
@@ -5394,7 +5394,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": 48.0,
       "premium": 16.55,
       "business": "記憶體模組及快閃記憶體應用產品之研發、製造與銷售，產品涵蓋DRAM模組、SSD固態硬碟、記憶卡、USB隨身碟、外接式儲存裝置及工業級儲存方案",
@@ -5636,8 +5636,8 @@
       "ownership": {
         "directors": 5.32,
         "directors_shares": 18963275.0,
-        "foreign": 12.1,
-        "other": 82.58,
+        "foreign": 12.06,
+        "other": 82.62,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -5646,7 +5646,7 @@
       "business_source_type": "issuer_official_website",
       "business_retrieved_at": "2026-12-11",
       "website": "www.adata.com",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "24"
     },
     {
@@ -5667,7 +5667,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": -15.0,
       "premium": -27.27,
       "business": "健康及保健食品之生產、銷售與代工服務",
@@ -5723,7 +5723,7 @@
       "business_source_type": "issuer_official_website",
       "business_retrieved_at": "2026-12-11",
       "website": "https://www.gin-hwa.com/",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "02"
     },
     {
@@ -5847,7 +5847,7 @@
       "business_source_type": "issuer_official_website",
       "business_retrieved_at": "2026-12-11",
       "website": "www.msscorps.com",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "31"
     },
     {
@@ -6112,7 +6112,7 @@
       "business_retrieved_at": "2026-12-11",
       "business_document_date": "2025-08",
       "website": "www.zenitron.com.tw",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "29"
     },
     {
@@ -6241,7 +6241,7 @@
       "business_retrieved_at": "2026-12-11",
       "business_document_date": "2019-11",
       "website": "www.fine-mat.com",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "31"
     },
     {
@@ -6262,7 +6262,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": 2.4,
       "premium": 4.8,
       "business": "航太及精密機械零組件之精密製造，專精於高精度超合金加工與特殊製程，提供製程開發、精密加工及整合性製造服務",
@@ -6434,8 +6434,8 @@
       "ownership": {
         "directors": 12.12,
         "directors_shares": 8803705.0,
-        "foreign": 11.4,
-        "other": 76.48,
+        "foreign": 11.29,
+        "other": 76.59,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -6444,7 +6444,7 @@
       "business_source_type": "issuer_official_website",
       "business_retrieved_at": "2026-12-11",
       "website": "www.maicl.com",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "20"
     },
     {
@@ -6465,7 +6465,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": -1.9,
       "premium": -7.92,
       "business": "汽機車及商用車車燈系統、電子開關、光源控制模組、PCB模組組件及模具之設計開發、製造與組裝，提供車用 OEM／ODM 服務",
@@ -6498,8 +6498,8 @@
       "ownership": {
         "directors": 52.71,
         "directors_shares": 26738891.0,
-        "foreign": 0.08,
-        "other": 47.21,
+        "foreign": 0.09,
+        "other": 47.2,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -6508,7 +6508,7 @@
       "business_source_type": "issuer_official_website",
       "business_retrieved_at": "2026-12-11",
       "website": "www.juoku.com.tw",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "05"
     },
     {
@@ -6765,7 +6765,7 @@
       "business_source_type": "issuer_official_website_and_corporate_charter",
       "business_retrieved_at": "2026-12-11",
       "website": "http://www.mirle.com.tw",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "31"
     },
     {
@@ -6988,7 +6988,7 @@
       "business_retrieved_at": "2026-12-11",
       "business_document_date": "2023-03-31",
       "website": "www.pcltech.com",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "27"
     },
     {
@@ -7009,7 +7009,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": -0.5,
       "premium": -0.45,
       "business": "光通訊及光電元件之研發、製造與銷售，產品涵蓋雷射發射元件、光接收元件、光收發次模組及光纖通訊相關產品，並提供客製化 OEM／ODM 服務",
@@ -7157,8 +7157,8 @@
       "ownership": {
         "directors": 11.99,
         "directors_shares": 15253244.0,
-        "foreign": 3.04,
-        "other": 84.97,
+        "foreign": 3.17,
+        "other": 84.84,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -7167,7 +7167,7 @@
       "business_source_type": "issuer_official_website",
       "business_retrieved_at": "2026-12-11",
       "website": "http://www.truelight.com.tw",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "27"
     },
     {
@@ -7188,7 +7188,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": -765.0,
       "premium": -34.0,
       "business": "半導體測試及檢測設備、探針卡與相關零組件之研發及製造，並提供設備銷售、安裝、製程開發、技術支援及客製化工程服務",
@@ -7221,8 +7221,8 @@
       "ownership": {
         "directors": 25.55,
         "directors_shares": 8430844.0,
-        "foreign": 18.96,
-        "other": 55.49,
+        "foreign": 19.05,
+        "other": 55.4,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -7231,7 +7231,7 @@
       "business_source_type": "issuer_official_website",
       "business_retrieved_at": "2026-12-11",
       "website": "https://www.hermes-testing.com.tw/",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "24"
     },
     {
@@ -7361,7 +7361,7 @@
       "business_source_type": "issuer_official_website",
       "business_retrieved_at": "2026-12-11",
       "website": "www.aiplex.ai",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "26"
     },
     {
@@ -7488,8 +7488,8 @@
       "ownership": {
         "directors": 5.29,
         "directors_shares": 3680000.0,
-        "foreign": 3.16,
-        "other": 91.55,
+        "foreign": null,
+        "other": null,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -7498,7 +7498,7 @@
       "business_source_type": "issuer_official_website",
       "business_retrieved_at": "2026-12-11",
       "website": "www.chiphope.com",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "29"
     },
     {
@@ -7721,7 +7721,7 @@
       "business_retrieved_at": "2026-12-11",
       "business_document_date": "2026-05-12",
       "website": "www.epi.episil.com",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "24"
     },
     {
@@ -7930,7 +7930,7 @@
       "business_retrieved_at": "2026-12-11",
       "business_document_date": "2023-03-31",
       "website": "https://www.jppholding.com",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "20"
     },
     {
@@ -7951,7 +7951,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": 82.5,
       "premium": 50.0,
       "business": "高科技及半導體廠務系統整合，提供廠務主系統、製程支援系統、特氣與特化、純水及排水系統之設計、設備製造、工程規劃施工、安裝測試與維運服務",
@@ -8091,8 +8091,8 @@
       "ownership": {
         "directors": 13.65,
         "directors_shares": 7298051.0,
-        "foreign": 6.87,
-        "other": 79.48,
+        "foreign": 6.99,
+        "other": 79.36,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -8102,7 +8102,7 @@
       "business_retrieved_at": "2026-12-11",
       "business_document_date": "2025-08",
       "website": "http://www.trusval.com.tw",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "31"
     },
     {
@@ -8123,7 +8123,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": 2.15,
       "premium": 7.54,
       "business": "住宅及商用不動產之開發、興建與銷售，並提供建築規劃及相關售後服務",
@@ -8316,8 +8316,8 @@
       "ownership": {
         "directors": 26.1,
         "directors_shares": 59221112.0,
-        "foreign": 4.56,
-        "other": 69.34,
+        "foreign": 4.6,
+        "other": 69.3,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -8326,7 +8326,7 @@
       "business_source_type": "issuer_official_website",
       "business_retrieved_at": "2026-12-11",
       "website": "http://www.shinruenn.com",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "14"
     },
     {
@@ -8347,7 +8347,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": 0.15,
       "premium": 0.52,
       "business": "專業創業投資及股權投資業務，聚焦高科技、航太、新能源車、生技醫材、民生消費及傳統產業，並提供企業投資、策略合作與資源整合服務",
@@ -8386,8 +8386,8 @@
       "ownership": {
         "directors": 43.68,
         "directors_shares": 88505381.0,
-        "foreign": 0.7,
-        "other": 55.62,
+        "foreign": 1.32,
+        "other": 55.0,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -8396,7 +8396,7 @@
       "business_source_type": "issuer_official_website",
       "business_retrieved_at": "2026-12-11",
       "website": "https://www.abicoasia.com.tw/",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "20"
     },
     {
@@ -8417,7 +8417,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": -3.15,
       "premium": -17.5,
       "business": "床墊及寢具之製造、銷售與通路經營，提供自有品牌及多品牌床墊寢具商品，並發展智能床墊及健康睡眠相關產品",
@@ -8577,7 +8577,7 @@
       "business_source_type": "issuer_official_website",
       "business_retrieved_at": "2026-12-11",
       "website": "www.beddingworld.com.tw",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "38"
     },
     {
@@ -8745,7 +8745,7 @@
       "business_source_type": "issuer_official_website",
       "business_retrieved_at": "2026-12-11",
       "website": "http://www.dbc.com.tw/",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "21"
     },
     {
@@ -8926,7 +8926,7 @@
       "business_retrieved_at": "2026-12-11",
       "business_document_date": "2026-11-02",
       "website": "http://www.luxe.com.tw",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "05"
     },
     {
@@ -9088,7 +9088,7 @@
       "business_source_type": "issuer_official_website",
       "business_retrieved_at": "2026-12-11",
       "website": "www.lintestech.com",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "28"
     },
     {
@@ -9345,7 +9345,7 @@
       "business_source_type": "issuer_official_website",
       "business_retrieved_at": "2026-12-11",
       "website": "www.century.com.tw",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "10"
     },
     {
@@ -9366,7 +9366,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": 2.35,
       "premium": 11.75,
       "business": "房地產開發及維護服務，涵蓋住宅與大樓開發、興建及相關不動產服務",
@@ -9538,8 +9538,8 @@
       "ownership": {
         "directors": 6.37,
         "directors_shares": 12806640.0,
-        "foreign": 6.45,
-        "other": 87.18,
+        "foreign": 6.44,
+        "other": 87.19,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -9548,7 +9548,7 @@
       "business_source_type": "issuer_official_website",
       "business_retrieved_at": "2026-12-11",
       "website": "www.kunyue.com.tw",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "14"
     },
     {
@@ -9569,7 +9569,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": -10.48,
       "premium": -21.44,
       "business": "光學影像產品及服務之技術開發，涵蓋光學產品、車用電子、自動化設備、AI視覺檢測軟體、半導體檢測設備、系統整合及技術顧問服務",
@@ -9609,8 +9609,8 @@
       "ownership": {
         "directors": 13.77,
         "directors_shares": 3527000.0,
-        "foreign": 1.35,
-        "other": 84.88,
+        "foreign": 1.4,
+        "other": 84.83,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -9620,7 +9620,7 @@
       "business_retrieved_at": "2026-12-11",
       "business_document_date": "2025",
       "website": "https://www.newsmart.com.tw/",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "31"
     },
     {
@@ -9641,7 +9641,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": 7.8,
       "premium": 14.18,
       "business": "電子功能性材料之設計、製造與供應，產品涵蓋導電、散熱、電磁屏蔽、絕緣、網紗、透氣膜、連接、緩衝及保護膜等材料，並提供客製化材料整合方案",
@@ -9706,8 +9706,8 @@
       "ownership": {
         "directors": 18.82,
         "directors_shares": 5722538.0,
-        "foreign": 1.68,
-        "other": 79.5,
+        "foreign": 1.66,
+        "other": 79.52,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -9716,7 +9716,7 @@
       "business_source_type": "issuer_official_website",
       "business_retrieved_at": "2026-12-11",
       "website": "https://www.trans-sun.com.tw/",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "28"
     },
     {
@@ -9737,7 +9737,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": 3.8,
       "premium": 34.55,
       "business": "收縮套標貼標設備之研發與製造，並生產收縮膜、客製化收縮標籤、複合膜及軟性包裝產品，提供包裝設備與包裝材料整合方案",
@@ -9879,8 +9879,8 @@
       "ownership": {
         "directors": 32.99,
         "directors_shares": 21053851.0,
-        "foreign": 5.57,
-        "other": 61.44,
+        "foreign": 5.56,
+        "other": 61.45,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -9889,7 +9889,7 @@
       "business_source_type": "issuer_official_website",
       "business_retrieved_at": "2026-12-11",
       "website": "www.xuyuanpack.com",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "20"
     },
     {
@@ -9910,7 +9910,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": 10.9,
       "premium": 14.83,
       "business": "期貨經紀、期貨自營、期貨顧問及槓桿交易商業務，提供國內外期貨與選擇權交易、研究分析及相關金融商品服務",
@@ -10148,7 +10148,7 @@
       "business_source_type": "issuer_official_website",
       "business_retrieved_at": "2026-12-11",
       "website": "http://www.yuantafutures.com.tw/",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "17"
     },
     {
@@ -10169,7 +10169,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": -18.6,
       "premium": -24.16,
       "business": "特殊應用積體電路（ASIC）、系統單晶片（SoC）及矽智財（IP）之設計服務，並提供相關軟硬體整合解決方案",
@@ -10382,8 +10382,8 @@
       "ownership": {
         "directors": 20.29,
         "directors_shares": 22063094.0,
-        "foreign": 6.93,
-        "other": 72.78,
+        "foreign": 6.84,
+        "other": 72.87,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -10392,7 +10392,7 @@
       "business_source_type": "issuer_official_website",
       "business_retrieved_at": "2026-12-11",
       "website": "www.alcormicro.com",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "24"
     },
     {
@@ -10413,7 +10413,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": 6.2,
       "premium": 7.23,
       "business": "體感模擬遊樂設備及其關鍵組件之研發、設計、生產與銷售，並提供軟硬體系統整合、體感劇院設計建置及數位內容製作",
@@ -10584,8 +10584,8 @@
       "ownership": {
         "directors": 11.83,
         "directors_shares": 9341338.0,
-        "foreign": 13.49,
-        "other": 74.68,
+        "foreign": 13.44,
+        "other": 74.73,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -10594,7 +10594,7 @@
       "business_source_type": "issuer_official_website",
       "business_retrieved_at": "2026-12-11",
       "website": "https://www.brogent.com/",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "32"
     },
     {
@@ -10615,7 +10615,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": -4.2,
       "premium": -12.35,
       "business": "以專案開發及臨床研究為核心之新藥研發，聚焦小分子抗癌新藥之探索、臨床試驗及授權合作",
@@ -10700,8 +10700,8 @@
       "ownership": {
         "directors": 7.94,
         "directors_shares": 9121583.0,
-        "foreign": 8.56,
-        "other": 83.5,
+        "foreign": 8.51,
+        "other": 83.55,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -10711,7 +10711,7 @@
       "business_retrieved_at": "2026-12-11",
       "business_document_date": "2025-06-25",
       "website": "http://www.senhwabio.com",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "22"
     },
     {
@@ -10732,7 +10732,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": -6.6,
       "premium": -14.67,
       "business": "乳酸菌菌粉、發酵劑及發酵液、益生菌飲品等微生物發酵相關產品之研發、生產與銷售",
@@ -10791,8 +10791,8 @@
       "ownership": {
         "directors": 15.65,
         "directors_shares": 5883033.0,
-        "foreign": 1.42,
-        "other": 82.93,
+        "foreign": 1.41,
+        "other": 82.94,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -10801,7 +10801,7 @@
       "business_source_type": "issuer_official_website",
       "business_retrieved_at": "2026-12-11",
       "website": "http://www.synbiotech.com",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "02"
     },
     {
@@ -10822,7 +10822,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": -10.6,
       "premium": -12.05,
       "business": null,
@@ -10988,7 +10988,7 @@
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "http://www.onyx-healthcare.com/",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "22"
     },
     {
@@ -11054,7 +11054,7 @@
       "business_retrieved_at": "2026-12-11",
       "business_document_date": "2026-08-11",
       "website": "https://www.hotaileasing.com.tw",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "20"
     },
     {
@@ -11170,7 +11170,7 @@
       "business_source_type": "issuer_official_website",
       "business_retrieved_at": "2026-12-11",
       "website": "www.racev.com",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "12"
     },
     {
@@ -11314,7 +11314,7 @@
       "business_source_type": "issuer_official_website",
       "business_retrieved_at": "2026-12-11",
       "website": "www.gtoc.com.tw",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "26"
     },
     {
@@ -11335,7 +11335,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": -109.0,
       "premium": -14.63,
       "business": "半導體及顯示器製程用特用化學材料之研發、合成、純化、配方設計與製造，涵蓋先進製程、先進封裝及光學材料",
@@ -11444,8 +11444,8 @@
       "ownership": {
         "directors": 11.83,
         "directors_shares": 11205380.0,
-        "foreign": 15.27,
-        "other": 72.9,
+        "foreign": 15.15,
+        "other": 73.02,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -11454,7 +11454,7 @@
       "business_source_type": "issuer_official_website",
       "business_retrieved_at": "2026-12-11",
       "website": "http://www.aemc.com.tw",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "24"
     },
     {
@@ -11475,7 +11475,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": -8.15,
       "premium": -27.17,
       "business": "揚聲器及音響組合之設計、研發、製造與買賣",
@@ -11619,7 +11619,7 @@
       "business_source_type": "issuer_official_website",
       "business_retrieved_at": "2026-12-11",
       "website": "https://www.naeaudio.com",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "31"
     },
     {
@@ -11884,7 +11884,7 @@
       "business_retrieved_at": "2026-12-11",
       "business_document_date": "2026-11-02",
       "website": "https://www.supreme.com.tw/",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "29"
     },
     {
@@ -12044,7 +12044,7 @@
       "business_retrieved_at": "2026-12-11",
       "business_document_date": "2025-09-30",
       "website": "https://lcyt.lcycic.com/",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "28"
     },
     {
@@ -12109,7 +12109,7 @@
       "business_source_type": "issuer_official_website",
       "business_retrieved_at": "2026-12-11",
       "website": "https://www.climax.com.tw/",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "27"
     },
     {
@@ -12352,7 +12352,7 @@
       "business_source_type": "issuer_official_website",
       "business_retrieved_at": "2026-12-11",
       "website": "www.compeq.com.tw",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "28"
     },
     {
@@ -12450,7 +12450,7 @@
       "business_source_type": "issuer_official_website",
       "business_retrieved_at": "2026-12-11",
       "website": "www.tech-zone.com.tw",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "35"
     },
     {
@@ -12715,7 +12715,7 @@
       "business_retrieved_at": "2026-12-11",
       "business_document_date": "2024",
       "website": "https://www.eternal-group.com/Home",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "21"
     },
     {
@@ -12736,7 +12736,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": -5.65,
       "premium": -33.63,
       "business": "積體電路（IC）封裝及測試服務",
@@ -12880,7 +12880,7 @@
       "business_source_type": "issuer_official_website",
       "business_retrieved_at": "2026-12-11",
       "website": "http://www.ticp.com.tw",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "24"
     },
     {
@@ -12901,7 +12901,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": -6.05,
       "premium": -12.96,
       "business": "衛星定位監控器之研發、製造及銷售，提供車載資通訊與車隊、資產管理相關產品及服務",
@@ -13030,8 +13030,8 @@
       "ownership": {
         "directors": 24.72,
         "directors_shares": 14603771.0,
-        "foreign": 1.8,
-        "other": 73.48,
+        "foreign": 1.7,
+        "other": 73.58,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -13040,7 +13040,7 @@
       "business_source_type": "issuer_official_website",
       "business_retrieved_at": "2026-12-11",
       "website": "http://www.atrack.com.tw",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "27"
     },
     {
@@ -13061,7 +13061,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": -4.45,
       "premium": -16.79,
       "business": "磷酸系鋰電池正極材料之研發、製造與銷售",
@@ -13152,8 +13152,8 @@
       "ownership": {
         "directors": 0.59,
         "directors_shares": 564574.0,
-        "foreign": 15.29,
-        "other": 84.12,
+        "foreign": 15.31,
+        "other": 84.1,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -13162,7 +13162,7 @@
       "business_source_type": "issuer_official_website",
       "business_retrieved_at": "2026-12-11",
       "website": "www.aleees.com",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "28"
     },
     {
@@ -13183,7 +13183,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": -21.25,
       "premium": -29.93,
       "business": "多元化投資控股及企業併購整合，透過子公司經營電子通路與相關產業，並尋求跨產業投資及企業轉型機會",
@@ -13327,7 +13327,7 @@
       "business_source_type": "issuer_official_website",
       "business_retrieved_at": "2026-12-11",
       "website": "www.TrigoldHoldings.com",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "25"
     },
     {
@@ -13348,7 +13348,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": -0.05,
       "premium": -0.29,
       "business": "精密沖壓及精沖金屬零件之研發、製造與銷售，產品應用於電腦硬碟、汽車、手機電池殼及自行車等產業，並提供模具加工服務",
@@ -13541,8 +13541,8 @@
       "ownership": {
         "directors": 10.04,
         "directors_shares": 13000000.0,
-        "foreign": 2.47,
-        "other": 87.49,
+        "foreign": 2.46,
+        "other": 87.5,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -13551,7 +13551,7 @@
       "business_source_type": "issuer_official_website",
       "business_retrieved_at": "2026-12-11",
       "website": "http://www.cftc.tw",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "05"
     },
     {
@@ -13572,7 +13572,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": -3.37,
       "premium": -11.84,
       "business": "膠原蛋白醫療器材之研發與製造，產品包括外科及牙科用膠原蛋白基質、人工骨替代物、牙科基質、再生薄膜及骨填料",
@@ -13613,7 +13613,7 @@
       "business_source_type": "issuer_official_website",
       "business_retrieved_at": "2026-12-11",
       "website": "https://www.biohorien.com",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "22"
     },
     {
@@ -13634,7 +13634,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": -16.6,
       "premium": -31.32,
       "business": "印刷電路板（PCB）之研發與製造，產品包括雙層、多層、高階HDI、厚銅板及特殊材料板，另經營LED移動照明與電動輔助自行車相關產品",
@@ -13784,8 +13784,8 @@
       "ownership": {
         "directors": 13.91,
         "directors_shares": 5824922.0,
-        "foreign": 10.53,
-        "other": 75.56,
+        "foreign": 10.48,
+        "other": 75.61,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -13795,7 +13795,7 @@
       "business_retrieved_at": "2026-12-11",
       "business_document_date": "2025-08",
       "website": "http://www.eiso.com.tw",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "28"
     },
     {
@@ -13952,7 +13952,7 @@
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "http://www.sincere-group.com.tw",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "20"
     },
     {
@@ -13973,7 +13973,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": -2.03,
       "premium": -18.45,
       "business": "PU合成樹脂、PU接著劑、表面處理劑、溶劑、尼龍樹脂、聚酯多元醇、複合材料、水性樹脂及熱塑性聚氨酯彈性體等產品之研發與製造，並涉及住宅及大樓開發租賃",
@@ -14150,8 +14150,8 @@
       "ownership": {
         "directors": 10.22,
         "directors_shares": 22676152.0,
-        "foreign": 7.62,
-        "other": 82.16,
+        "foreign": 7.6,
+        "other": 82.18,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -14160,7 +14160,7 @@
       "business_source_type": "issuer_official_website",
       "business_retrieved_at": "2026-12-11",
       "website": "http://www.u-best-inno.com/",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "21"
     },
     {
@@ -14181,7 +14181,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": -1.55,
       "premium": -7.38,
       "business": "電腦機殼、散熱器、電源供應器、記憶體及電競週邊產品之設計、品牌經營與銷售，並經營模擬賽車設備及單車相關產品與服務",
@@ -14395,8 +14395,8 @@
       "ownership": {
         "directors": 17.62,
         "directors_shares": 14883847.0,
-        "foreign": 4.3,
-        "other": 78.08,
+        "foreign": 4.29,
+        "other": 78.09,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -14406,7 +14406,7 @@
       "business_retrieved_at": "2026-12-11",
       "business_document_date": "2026-05-15",
       "website": "www.thermaltake.com",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "25"
     },
     {
@@ -14606,7 +14606,7 @@
       "business_source_type": "issuer_official_website",
       "business_retrieved_at": "2026-12-11",
       "website": "http://www.gppc.com.tw",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "03"
     },
     {
@@ -14627,7 +14627,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": -6.9,
       "premium": -21.56,
       "business": "膠原蛋白醫療器材之研發與製造，產品包括外科及牙科用膠原蛋白基質、人工骨替代物、牙科基質、再生薄膜及骨填料",
@@ -14668,7 +14668,7 @@
       "business_source_type": "issuer_official_website",
       "business_retrieved_at": "2026-12-11",
       "website": "https://www.biohorien.com",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "22"
     },
     {
@@ -14689,7 +14689,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": -11.71,
       "premium": -26.67,
       "business": "細胞新藥研發及授權、細胞治療相關委託開發暨製造（CMO/CDMO）服務、細胞製劑與外泌體等檢測服務",
@@ -14734,8 +14734,8 @@
       "ownership": {
         "directors": 15.72,
         "directors_shares": 8197200.0,
-        "foreign": 1.8,
-        "other": 82.48,
+        "foreign": 1.79,
+        "other": 82.49,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -14745,7 +14745,7 @@
       "business_retrieved_at": "2026-12-11",
       "business_document_date": "2025-06-03",
       "website": "https://www.hexunbio.com/",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "22"
     },
     {
@@ -14766,7 +14766,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": -12.05,
       "premium": -24.1,
       "business": "印刷電路板（PCB）製程用材料及絕緣材料之產品開發與供應，產品包括 PCB 蓋板、墊板、輔助材料及絕緣材料",
@@ -15004,7 +15004,7 @@
       "business_source_type": "issuer_official_website",
       "business_retrieved_at": "2026-12-11",
       "website": "https://www.aurona.com.tw/",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "28"
     },
     {
@@ -15025,7 +15025,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": 6.42,
       "premium": 34.0,
       "business": null,
@@ -15194,13 +15194,13 @@
       "ownership": {
         "directors": 32.3,
         "directors_shares": 35236721.0,
-        "foreign": 0.8,
-        "other": 66.9,
+        "foreign": 0.79,
+        "other": 66.91,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "www.altratene.com/tw",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "02"
     },
     {
@@ -15260,7 +15260,7 @@
       "business_retrieved_at": "2026-12-11",
       "business_document_date": "2026-11-01",
       "website": "www.eoi.com.tw",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "12"
     },
     {
@@ -15281,7 +15281,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": 2.75,
       "premium": 7.64,
       "business": "經營 PRO360 專業服務媒合平台，透過網站及 App 連結服務需求者與專業人士，提供報價、推薦、溝通及客源媒合服務",
@@ -15332,7 +15332,7 @@
       "business_retrieved_at": "2026-12-11",
       "business_document_date": "2025-05",
       "website": "https://www.pro360.com.tw/",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "36"
     },
     {
@@ -15484,7 +15484,7 @@
       "business_retrieved_at": "2026-12-11",
       "business_document_date": "2026-11-02",
       "website": "www.thundertiger.com",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "20"
     },
     {
@@ -15505,7 +15505,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": 28.5,
       "premium": 102.52,
       "business": "半導體級拋光矽晶圓及半導體級磊晶圓之研發、製造與銷售",
@@ -15684,8 +15684,8 @@
       "ownership": {
         "directors": 3.41,
         "directors_shares": 21860032.0,
-        "foreign": 24.47,
-        "other": 72.12,
+        "foreign": 24.59,
+        "other": 72.0,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -15695,7 +15695,7 @@
       "business_retrieved_at": "2026-12-11",
       "business_document_date": "2025-12-23",
       "website": "Http://www.waferworks.com",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "24"
     },
     {
@@ -15716,7 +15716,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": 12.1,
       "premium": 11.48,
       "business": "新藥研發",
@@ -15753,8 +15753,8 @@
       "ownership": {
         "directors": 27.8,
         "directors_shares": 27110573.0,
-        "foreign": 3.0,
-        "other": 69.2,
+        "foreign": 2.76,
+        "other": 69.44,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -15763,7 +15763,7 @@
       "business_source_type": "issuer_official_website",
       "business_retrieved_at": "2026-12-11",
       "website": "www.apbioinc.com",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "22"
     },
     {
@@ -15784,7 +15784,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": -4.8,
       "premium": -5.22,
       "business": null,
@@ -15946,7 +15946,7 @@
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "www.aoet.com.tw",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "26"
     },
     {
@@ -15967,7 +15967,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": 9.8,
       "premium": 19.41,
       "business": "刷卡機端末設備銷售、租賃及維護、信用卡相關系統建置與維運、第三方支付、線上線下金流服務及電子發票加值服務",
@@ -16019,8 +16019,8 @@
       "ownership": {
         "directors": 55.4,
         "directors_shares": 13996500.0,
-        "foreign": 1.54,
-        "other": 43.06,
+        "foreign": 1.55,
+        "other": 43.05,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
@@ -16030,7 +16030,7 @@
       "business_retrieved_at": "2026-12-11",
       "business_document_date": "2025",
       "website": "https://www.systexfintech.com/",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "30"
     },
     {
@@ -16051,7 +16051,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": 134.5,
       "premium": 158.24,
       "business": null,
@@ -16110,13 +16110,13 @@
       "ownership": {
         "directors": 22.14,
         "directors_shares": 3990517.0,
-        "foreign": 0.91,
-        "other": 76.95,
+        "foreign": 0.89,
+        "other": 76.97,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "https://www.hua-yang.com.tw",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "31"
     },
     {
@@ -16376,7 +16376,7 @@
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "www.cogen.com.tw",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "23"
     },
     {
@@ -16608,7 +16608,7 @@
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "www.acesconn.com",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "28"
     },
     {
@@ -16682,7 +16682,7 @@
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "https://www.kemflogroup.com",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "35"
     },
     {
@@ -16822,7 +16822,7 @@
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "www.genomics.com.tw",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "22"
     },
     {
@@ -16843,7 +16843,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": -26.4,
       "premium": -24.44,
       "business": null,
@@ -16889,7 +16889,7 @@
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "https://greenet.com.tw/",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "35"
     },
     {
@@ -16910,7 +16910,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": 15.1,
       "premium": 28.49,
       "business": null,
@@ -16950,13 +16950,13 @@
       "ownership": {
         "directors": 27.89,
         "directors_shares": 7389737.0,
-        "foreign": 2.65,
-        "other": 69.46,
+        "foreign": 2.68,
+        "other": 69.43,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "http://www.moe.com.tw",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "24"
     },
     {
@@ -17036,7 +17036,7 @@
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "https://www.pvichem.com.tw/",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "24"
     },
     {
@@ -17057,7 +17057,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": 22.5,
       "premium": 17.58,
       "business": null,
@@ -17240,13 +17240,13 @@
       "ownership": {
         "directors": 16.63,
         "directors_shares": 6402067.0,
-        "foreign": 0.52,
-        "other": 82.85,
+        "foreign": 0.51,
+        "other": 82.86,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "https://www.efm.com.tw/",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "28"
     },
     {
@@ -17304,7 +17304,7 @@
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "https://stemcytebio.com/",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "22"
     },
     {
@@ -17378,7 +17378,7 @@
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "https://www.sws.com.tw/",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "16"
     },
     {
@@ -17399,7 +17399,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": -44.4,
       "premium": -37.0,
       "business": null,
@@ -17457,7 +17457,7 @@
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "https://www.lept.com.tw",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "35"
     },
     {
@@ -17478,7 +17478,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": 547.0,
       "premium": 87.1,
       "business": null,
@@ -17518,13 +17518,13 @@
       "ownership": {
         "directors": 30.08,
         "directors_shares": 12193349.0,
-        "foreign": 28.05,
-        "other": 41.87,
+        "foreign": 28.06,
+        "other": 41.86,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "https://www.inno-stars.com/",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "24"
     },
     {
@@ -17591,7 +17591,7 @@
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "https://www.mitacmdt.com",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "12"
     },
     {
@@ -17612,7 +17612,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": -5.5,
       "premium": -17.74,
       "business": null,
@@ -17658,13 +17658,13 @@
       "ownership": {
         "directors": 50.49,
         "directors_shares": 14138000.0,
-        "foreign": 1.57,
-        "other": 47.94,
+        "foreign": 1.58,
+        "other": 47.93,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "https://www.acerpure.com/tw",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "38"
     },
     {
@@ -17685,7 +17685,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": -2.25,
       "premium": -21.84,
       "business": null,
@@ -17834,13 +17834,13 @@
       "ownership": {
         "directors": 13.51,
         "directors_shares": 11862908.0,
-        "foreign": 2.43,
-        "other": 84.06,
+        "foreign": 2.41,
+        "other": 84.08,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "www.atechoem.com",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "27"
     },
     {
@@ -17861,7 +17861,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": 0.5,
       "premium": 0.31,
       "business": null,
@@ -18068,13 +18068,13 @@
       "ownership": {
         "directors": 19.97,
         "directors_shares": 14312992.0,
-        "foreign": 15.92,
-        "other": 64.11,
+        "foreign": 15.94,
+        "other": 64.09,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "http://www.ma-tek.com",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "31"
     },
     {
@@ -18285,7 +18285,7 @@
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "http://www.tcmbio.com/",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "22"
     },
     {
@@ -18306,7 +18306,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": -3.83,
       "premium": -34.41,
       "business": null,
@@ -18469,13 +18469,13 @@
       "ownership": {
         "directors": 8.35,
         "directors_shares": 11487309.0,
-        "foreign": 4.18,
-        "other": 87.47,
+        "foreign": 4.17,
+        "other": 87.48,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "http://www.jem.com.tw",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "28"
     },
     {
@@ -18496,7 +18496,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": 26.7,
       "premium": 37.08,
       "business": null,
@@ -18626,7 +18626,7 @@
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "http://www.goldennet.com.tw/",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "17"
     },
     {
@@ -18693,7 +18693,7 @@
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "https://www.v5.com.tw/",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "24"
     },
     {
@@ -18848,7 +18848,7 @@
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "http://www.regaljewelrygroup.com",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "18"
     },
     {
@@ -18981,7 +18981,7 @@
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "www.cwptw.com",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "35"
     },
     {
@@ -19081,7 +19081,7 @@
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "https:// www.acergaming.com",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "29"
     },
     {
@@ -19102,7 +19102,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": -20.33,
       "premium": -21.78,
       "business": null,
@@ -19160,7 +19160,7 @@
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "www.minson.com.tw",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "37"
     },
     {
@@ -19420,7 +19420,7 @@
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "http://www.chonghong.com.tw",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "14"
     },
     {
@@ -19441,7 +19441,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": -11.75,
       "premium": -32.64,
       "business": null,
@@ -19508,7 +19508,7 @@
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "https://www.biogend.com.tw/",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "22"
     },
     {
@@ -19761,7 +19761,7 @@
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "www.abilitycorp.com.tw",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "26"
     },
     {
@@ -20021,7 +20021,7 @@
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "www.sunon.com",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "28"
     },
     {
@@ -20042,7 +20042,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": 1.3,
       "premium": 2.6,
       "business": null,
@@ -20197,13 +20197,13 @@
       "ownership": {
         "directors": 34.61,
         "directors_shares": 53312728.0,
-        "foreign": 52.71,
-        "other": 12.68,
+        "foreign": 52.84,
+        "other": 12.55,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "www.al-alloy.com.tw",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "05"
     },
     {
@@ -20427,7 +20427,7 @@
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "http://www.tmcnet.com.tw",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "24"
     },
     {
@@ -20687,7 +20687,7 @@
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "www.kinsus.com.tw",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "24"
     },
     {
@@ -20708,7 +20708,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": 4.55,
       "premium": 20.22,
       "business": null,
@@ -20915,13 +20915,13 @@
       "ownership": {
         "directors": 6.2,
         "directors_shares": 11000726.0,
-        "foreign": 14.86,
-        "other": 78.94,
+        "foreign": 14.79,
+        "other": 79.01,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "www.ateenergy.com.tw",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "20"
     },
     {
@@ -20942,7 +20942,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": 11.05,
       "premium": 31.57,
       "business": null,
@@ -21101,13 +21101,13 @@
       "ownership": {
         "directors": 19.49,
         "directors_shares": 8142905.0,
-        "foreign": 3.25,
-        "other": 77.26,
+        "foreign": 3.22,
+        "other": 77.29,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "http://www.ccm3s.com/",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "05"
     },
     {
@@ -21128,7 +21128,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": -8.05,
       "premium": -24.39,
       "business": null,
@@ -21285,13 +21285,13 @@
       "ownership": {
         "directors": 24.69,
         "directors_shares": 48446920.0,
-        "foreign": 23.99,
-        "other": 51.32,
+        "foreign": 24.18,
+        "other": 51.13,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "www.speedtech.com.tw",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "28"
     },
     {
@@ -21355,7 +21355,7 @@
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "https://www.transcene.com.tw",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "35"
     },
     {
@@ -21376,7 +21376,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": -8.1,
       "premium": -40.5,
       "business": null,
@@ -21541,13 +21541,13 @@
       "ownership": {
         "directors": 16.56,
         "directors_shares": 6067198.0,
-        "foreign": 3.32,
-        "other": 80.12,
+        "foreign": 3.31,
+        "other": 80.13,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "www.lifestyle-global.com",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "38"
     },
     {
@@ -21568,7 +21568,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": -98.0,
       "premium": -31.01,
       "business": null,
@@ -21761,13 +21761,13 @@
       "ownership": {
         "directors": 9.34,
         "directors_shares": 10613482.0,
-        "foreign": 28.12,
-        "other": 62.54,
+        "foreign": 28.16,
+        "other": 62.5,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "www.foci.com.tw",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "27"
     },
     {
@@ -22031,7 +22031,7 @@
       "business_source_type": "issuer_official_website",
       "business_retrieved_at": "2026-12-11",
       "website": "http://www.topoint.tw/",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "31"
     },
     {
@@ -22052,7 +22052,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": -1.5,
       "premium": -8.93,
       "business": null,
@@ -22156,13 +22156,13 @@
       "ownership": {
         "directors": 15.81,
         "directors_shares": 7509293.0,
-        "foreign": 4.53,
-        "other": 79.66,
+        "foreign": 4.52,
+        "other": 79.67,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "www.axman.com.tw",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "37"
     },
     {
@@ -22386,7 +22386,7 @@
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "www.bionime.com",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "22"
     },
     {
@@ -22546,7 +22546,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": -0.15,
       "premium": -0.74,
       "business": null,
@@ -22657,13 +22657,13 @@
       "ownership": {
         "directors": 15.83,
         "directors_shares": 8073275.0,
-        "foreign": 0.06,
-        "other": 84.11,
+        "foreign": 0.07,
+        "other": 84.1,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "http://www.jioushun.com.tw",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "14"
     },
     {
@@ -22684,7 +22684,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": -6.02,
       "premium": -38.84,
       "business": null,
@@ -22825,13 +22825,13 @@
       "ownership": {
         "directors": 12.4,
         "directors_shares": 12907664.0,
-        "foreign": 0.31,
-        "other": 87.29,
+        "foreign": 0.3,
+        "other": 87.3,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "www.toplusglobal.com",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "16"
     },
     {
@@ -22895,7 +22895,7 @@
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "www.hcmed-inno.com",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "22"
     },
     {
@@ -23155,7 +23155,7 @@
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "www.excelsiormedical.com.tw",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "22"
     },
     {
@@ -23176,7 +23176,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": 99.5,
       "premium": 331.67,
       "business": null,
@@ -23209,13 +23209,13 @@
       "ownership": {
         "directors": 58.29,
         "directors_shares": 36489000.0,
-        "foreign": 53.06,
+        "foreign": 53.15,
         "other": 0.0,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "https://www.arterychip.com/tw/",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "24"
     },
     {
@@ -23419,7 +23419,7 @@
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "http://www.jean.com.tw",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "14"
     },
     {
@@ -23440,7 +23440,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": 89.7,
       "premium": 67.04,
       "business": null,
@@ -23486,13 +23486,13 @@
       "ownership": {
         "directors": 29.11,
         "directors_shares": 13584884.0,
-        "foreign": 20.73,
-        "other": 50.16,
+        "foreign": 20.69,
+        "other": 50.2,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "https://www.ampower.com.tw/",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "31"
     },
     {
@@ -23513,7 +23513,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": -1.1,
       "premium": -5.0,
       "business": null,
@@ -23726,7 +23726,7 @@
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "http://www.hotelroyal.com.tw/chihpen/",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "16"
     },
     {
@@ -23846,7 +23846,7 @@
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "https://www.miis.com.tw",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "22"
     },
     {
@@ -23938,7 +23938,7 @@
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "https://www.gounitravel.com",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "16"
     },
     {
@@ -23959,7 +23959,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": 55.5,
       "premium": 92.5,
       "business": null,
@@ -24086,13 +24086,13 @@
       "ownership": {
         "directors": 17.69,
         "directors_shares": 5487669.0,
-        "foreign": 6.93,
-        "other": 75.38,
+        "foreign": 6.64,
+        "other": 75.67,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "www.ymc.com.tw",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "24"
     },
     {
@@ -24166,7 +24166,7 @@
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "http://tewc.com.tw/",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "06"
     },
     {
@@ -24187,7 +24187,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": 78.5,
       "premium": 59.92,
       "business": null,
@@ -24337,13 +24337,13 @@
       "ownership": {
         "directors": 0.02,
         "directors_shares": 20843.0,
-        "foreign": 26.42,
-        "other": 73.56,
+        "foreign": 26.47,
+        "other": 73.51,
         "date": "11511"
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "http://gcsincorp.com",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "24"
     },
     {
@@ -24568,7 +24568,7 @@
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "http://www.coremaxcorp.com",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "21"
     },
     {
@@ -24589,7 +24589,7 @@
       "quote_time": "2026-12-24",
       "quote_date": "2026-12-24",
       "quote_source": "櫃買中心上櫃每日收盤行情",
-      "quote_status": "收盤價",
+      "quote_status": "沿用前次報價（本次未取得新報價）",
       "spread": -3.41,
       "premium": -26.23,
       "business": null,
@@ -24759,7 +24759,7 @@
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "https://www.casing.com.tw",
-      "profile_date": "1151225",
+      "profile_date": "1151228",
       "industry_code": "25"
     },
     {
@@ -24870,7 +24870,7 @@
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "www.whetron.com",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "31"
     },
     {
@@ -24950,7 +24950,7 @@
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "https://www.eternal-epm.com",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "28"
     },
     {
@@ -25203,7 +25203,7 @@
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "www.unimicron.com",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "28"
     },
     {
@@ -25449,7 +25449,7 @@
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "http://www.jochu.com/",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "26"
     },
     {
@@ -25513,7 +25513,7 @@
       },
       "source_url": "https://www.twse.com.tw/zh/announcement/public.html",
       "website": "https://www.pellbmt.com",
-      "profile_date": "1151224",
+      "profile_date": "1151227",
       "industry_code": "22"
     }
   ]
